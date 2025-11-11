@@ -1,0 +1,2756 @@
+{
+  "timestamp": "2025-10-25T14:22:03.547228",
+  "osint_intelligence": {
+    "knowledge_graph_nodes": [
+      {
+        "id": "SPX",
+        "name": "S&P 500 Index",
+        "type": "index",
+        "description": "Broad U.S. equity benchmark; constructive 12-month outlook with soft-landing base case but valuation above long-term averages.",
+        "importance_score": 0.95,
+        "confidence": 0.9,
+        "sources": [
+          "Index provider methodology and historical data",
+          "Market consensus outlooks (sell-side strategy reports)",
+          "FOMC statements and macroeconomic releases"
+        ]
+      },
+      {
+        "id": "SPY",
+        "name": "SPDR S&P 500 ETF Trust",
+        "type": "ETF",
+        "description": "Primary vehicle for core equity exposure and hedging overlays in the portfolio architecture.",
+        "importance_score": 0.85,
+        "confidence": 0.95,
+        "sources": [
+          "SPY prospectus and factsheet",
+          "Options market data (CBOE)",
+          "Portfolio policy statement"
+        ]
+      },
+      {
+        "id": "QualityFactor",
+        "name": "Quality Factor Tilt",
+        "type": "factor",
+        "description": "High ROIC, stable margins, low leverage; late-cycle defensive growth characteristics.",
+        "importance_score": 0.75,
+        "confidence": 0.85,
+        "sources": [
+          "Academic factor literature (Fama-French, Asness et al.)",
+          "Factor ETF issuer research",
+          "Historical backtests of quality factor vs. business cycle"
+        ]
+      },
+      {
+        "id": "LowVolFactor",
+        "name": "Low Volatility Factor Tilt",
+        "type": "factor",
+        "description": "Reduces drawdowns; used to balance equity beta within core sleeve.",
+        "importance_score": 0.65,
+        "confidence": 0.85,
+        "sources": [
+          "Factor ETF issuer research",
+          "Academic studies on low-volatility anomaly",
+          "Historical index data"
+        ]
+      },
+      {
+        "id": "EqualWeightExposure",
+        "name": "Equal-Weight Exposure",
+        "type": "allocation",
+        "description": "Partial equal-weight exposure to reduce mega-cap concentration risk.",
+        "importance_score": 0.6,
+        "confidence": 0.8,
+        "sources": [
+          "Index provider methodology",
+          "Breadth and concentration studies",
+          "Historical relative performance of equal-weight vs cap-weight"
+        ]
+      },
+      {
+        "id": "TBills",
+        "name": "Short-Duration Treasuries/T-bills",
+        "type": "asset",
+        "description": "Safety ballast and liquidity reserve (10–15%) to fund volatility and opportunistic entries.",
+        "importance_score": 0.8,
+        "confidence": 0.95,
+        "sources": [
+          "U.S. Treasury data",
+          "Money market and T-bill yields",
+          "Portfolio policy statement"
+        ]
+      },
+      {
+        "id": "PutSpreads",
+        "name": "SPY Put Spreads",
+        "type": "hedge",
+        "description": "Rolling 3–6 month 5–10% OTM SPY put spreads with annual premium ≤2% (flex to 3–4% if recession risk rises).",
+        "importance_score": 0.7,
+        "confidence": 0.9,
+        "sources": [
+          "Options pricing data",
+          "Hedging best practices from risk management literature",
+          "Portfolio risk budget"
+        ]
+      },
+      {
+        "id": "Collars",
+        "name": "Collars on Core",
+        "type": "hedge",
+        "description": "Covered call sales 5–7% OTM to fund 5–10% OTM puts on a portion of SPY; caps upside on that sleeve.",
+        "importance_score": 0.55,
+        "confidence": 0.85,
+        "sources": [
+          "Options strategy primers",
+          "ETF options chain data",
+          "Portfolio guidelines"
+        ]
+      },
+      {
+        "id": "AI_Cloud_Capex_Cycle",
+        "name": "AI and Cloud Capex Cycle",
+        "type": "industry",
+        "description": "Secular multi-year compute, networking, and software investment cycle driven by AI workloads and cloud adoption.",
+        "importance_score": 0.95,
+        "confidence": 0.85,
+        "sources": [
+          "Hyperscaler earnings calls (MSFT, AMZN, GOOGL, META)",
+          "Industry research (Synergy Research, Dell’Oro, TrendForce)",
+          "Company investor days and capex guidance"
+        ]
+      },
+      {
+        "id": "DataCenterCapex",
+        "name": "Data Center Capex",
+        "type": "metric",
+        "description": "Hyperscaler and enterprise data center spending on compute, networking, and facilities.",
+        "importance_score": 0.9,
+        "confidence": 0.85,
+        "sources": [
+          "Company earnings/capex guides",
+          "Dell’Oro/Synergy Research data",
+          "Press releases on new data center builds"
+        ]
+      },
+      {
+        "id": "AI_Compute",
+        "name": "AI Compute (Accelerators/GPUs)",
+        "type": "industry",
+        "description": "High-performance accelerators for training/inference; key beneficiaries include NVDA and AMD.",
+        "importance_score": 0.95,
+        "confidence": 0.9,
+        "sources": [
+          "NVIDIA and AMD product roadmaps (GTC, Computex, earnings)",
+          "Cloud provider instance launches (Azure, AWS, Google Cloud)",
+          "MLPerf benchmarks (MLCommons)"
+        ]
+      },
+      {
+        "id": "AI_Networking",
+        "name": "AI Networking (Ethernet/InfiniBand/Optics)",
+        "type": "industry",
+        "description": "High-bandwidth, low-latency interconnects enabling AI cluster scaling; AVGO a key supplier.",
+        "importance_score": 0.8,
+        "confidence": 0.8,
+        "sources": [
+          "Broadcom product briefs (Tomahawk, Jericho)",
+          "NVIDIA networking updates",
+          "OCP Summit presentations"
+        ]
+      },
+      {
+        "id": "Custom_Silicon",
+        "name": "Custom Silicon/ASICs",
+        "type": "industry",
+        "description": "Hyperscaler-specific accelerators and offload chips; AVGO participates; impacts merchant silicon demand.",
+        "importance_score": 0.7,
+        "confidence": 0.75,
+        "sources": [
+          "Company disclosures (Broadcom custom silicon business)",
+          "Press reporting on hyperscaler ASIC programs",
+          "Earnings calls"
+        ]
+      },
+      {
+        "id": "Cybersecurity_Consolidation",
+        "name": "Cybersecurity Platform Consolidation",
+        "type": "industry",
+        "description": "Enterprises consolidating point products into platforms; PANW positioned as consolidator.",
+        "importance_score": 0.75,
+        "confidence": 0.85,
+        "sources": [
+          "CISO surveys (Gartner, IDC)",
+          "Palo Alto Networks earnings/investor day",
+          "RSA Conference coverage"
+        ]
+      },
+      {
+        "id": "Enterprise_Cloud_Software",
+        "name": "Enterprise Cloud Software",
+        "type": "industry",
+        "description": "Cloud-delivered applications with AI augmentation; CRM benefits via monetization and margin discipline.",
+        "importance_score": 0.7,
+        "confidence": 0.85,
+        "sources": [
+          "Salesforce earnings and investor presentations",
+          "Gartner Magic Quadrants",
+          "Customer case studies"
+        ]
+      },
+      {
+        "id": "GLP1_Metabolic",
+        "name": "GLP-1/Metabolic Disease",
+        "type": "industry",
+        "description": "Strong demand for obesity/diabetes treatments; LLY pipeline leadership; manufacturing capacity critical.",
+        "importance_score": 0.9,
+        "confidence": 0.85,
+        "sources": [
+          "Eli Lilly clinical updates and manufacturing expansions",
+          "FDA approvals and safety data",
+          "Major medical conferences (ASCO, ADA)"
+        ]
+      },
+      {
+        "id": "Healthcare_Innovation",
+        "name": "Healthcare Innovation",
+        "type": "theme",
+        "description": "Long-duration cash flows from inelastic demand categories like metabolic disease; pipeline optionality.",
+        "importance_score": 0.7,
+        "confidence": 0.8,
+        "sources": [
+          "Pharma R&D pipelines",
+          "Payer coverage and reimbursement trends",
+          "Clinical trial registries"
+        ]
+      },
+      {
+        "id": "Earnings_Breadth",
+        "name": "Earnings Breadth Improvement",
+        "type": "market_dynamics",
+        "description": "Improving earnings breadth beyond mega-caps if soft-landing persists; supports equal-weight tilt.",
+        "importance_score": 0.65,
+        "confidence": 0.75,
+        "sources": [
+          "Earnings revision breadth data (FactSet, Bloomberg)",
+          "Advance-decline statistics",
+          "Sector EPS contribution analyses"
+        ]
+      },
+      {
+        "id": "Inflation_Trend",
+        "name": "Inflation Trend",
+        "type": "macro",
+        "description": "Disinflation drift in base case; key driver of multiples and rate policy.",
+        "importance_score": 0.8,
+        "confidence": 0.85,
+        "sources": [
+          "BLS CPI/PCE releases",
+          "Federal Reserve commentary",
+          "Inflation swaps market"
+        ]
+      },
+      {
+        "id": "Credit_Spreads",
+        "name": "Credit Spreads",
+        "type": "macro",
+        "description": "Widening spreads signal rising recession risk and hedge budget increase.",
+        "importance_score": 0.7,
+        "confidence": 0.85,
+        "sources": [
+          "ICE BofA credit indices",
+          "Fed Financial Stability reports",
+          "Bloomberg Barclays credit data"
+        ]
+      },
+      {
+        "id": "ISM_PMI",
+        "name": "ISM Manufacturing PMI",
+        "type": "macro",
+        "description": "Threshold <47 as a recession risk trigger.",
+        "importance_score": 0.6,
+        "confidence": 0.8,
+        "sources": [
+          "ISM monthly releases",
+          "Macro research on PMI thresholds",
+          "Historical recession dating (NBER)"
+        ]
+      },
+      {
+        "id": "Unemployment_Rate",
+        "name": "Unemployment Rate",
+        "type": "macro",
+        "description": "0.5–0.7ppt rise from trough signals deteriorating labor market.",
+        "importance_score": 0.6,
+        "confidence": 0.8,
+        "sources": [
+          "BLS unemployment data",
+          "Sahm Rule research",
+          "FOMC projections"
+        ]
+      },
+      {
+        "id": "Rate_Cuts_Path",
+        "name": "Policy Rate Path",
+        "type": "macro",
+        "description": "Modest cuts in base case; impacts equity multiples and discount rates.",
+        "importance_score": 0.55,
+        "confidence": 0.75,
+        "sources": [
+          "Fed dot plots",
+          "Fed funds futures",
+          "Macro strategist notes"
+        ]
+      },
+      {
+        "id": "Geopolitics",
+        "name": "Geopolitics and Supply Chain",
+        "type": "risk",
+        "description": "Geopolitical tensions (e.g., U.S.-China) and supply chain concentration (semis, Taiwan).",
+        "importance_score": 0.75,
+        "confidence": 0.8,
+        "sources": [
+          "Policy statements",
+          "Think-tank reports on semiconductor supply chains",
+          "Company risk disclosures"
+        ]
+      },
+      {
+        "id": "Export_Controls",
+        "name": "U.S. Export Controls on Advanced Chips",
+        "type": "policy",
+        "description": "Restrictions on advanced AI chip sales to certain regions; potential headwind for NVDA/AMD.",
+        "importance_score": 0.7,
+        "confidence": 0.85,
+        "sources": [
+          "U.S. Commerce Department (BIS) filings",
+          "Company risk disclosures",
+          "Major media coverage"
+        ]
+      },
+      {
+        "id": "AI_Spend_Air_Pocket",
+        "name": "AI Spend Air Pocket Risk",
+        "type": "risk",
+        "description": "Potential digestion phase after accelerated AI capex; could impact semis and infrastructure vendors.",
+        "importance_score": 0.7,
+        "confidence": 0.7,
+        "sources": [
+          "Industry spending cycles history",
+          "Hyperscaler commentary on utilization",
+          "Semiconductor lead-time analytics"
+        ]
+      },
+      {
+        "id": "CIO_Base",
+        "name": "Base Case (50%)",
+        "type": "scenario",
+        "description": "Disinflation drifts, modest rate cuts; S&P 500 +6–12%; quality growth, AI beneficiaries, healthcare lead.",
+        "importance_score": 0.8,
+        "confidence": 0.7,
+        "sources": [
+          "CIO scenario map",
+          "Consensus macro forecasts"
+        ]
+      },
+      {
+        "id": "CIO_Upside",
+        "name": "Upside Case (20%)",
+        "type": "scenario",
+        "description": "Faster productivity, benign inflation; S&P 500 +12–20%; cyclicals participate; beta helps.",
+        "importance_score": 0.5,
+        "confidence": 0.6,
+        "sources": [
+          "CIO scenario map"
+        ]
+      },
+      {
+        "id": "CIO_Downside",
+        "name": "Downside Case (30%)",
+        "type": "scenario",
+        "description": "Sticky inflation or hard landing; S&P 500 −10% to −25%; hedges and defensives preserve capital.",
+        "importance_score": 0.75,
+        "confidence": 0.7,
+        "sources": [
+          "CIO scenario map",
+          "Recession case studies"
+        ]
+      },
+      {
+        "id": "MSFT",
+        "name": "Microsoft",
+        "type": "company",
+        "description": "Cloud + AI platform breadth with top-tier balance sheet; quality core holding.",
+        "importance_score": 0.95,
+        "confidence": 0.95,
+        "sources": [
+          "MSFT 10-K/10-Q",
+          "Earnings calls",
+          "Microsoft Build/Ignite keynotes"
+        ]
+      },
+      {
+        "id": "NVDA",
+        "name": "NVIDIA",
+        "type": "company",
+        "description": "AI compute leader with unparalleled ecosystem; supply, competition, export controls as key variables.",
+        "importance_score": 0.95,
+        "confidence": 0.95,
+        "sources": [
+          "NVIDIA 10-K/10-Q",
+          "GTC keynotes",
+          "Earnings calls"
+        ]
+      },
+      {
+        "id": "GOOGL",
+        "name": "Alphabet",
+        "type": "company",
+        "description": "Search/YouTube cash engine; Cloud operating leverage; balanced growth/valuation.",
+        "importance_score": 0.9,
+        "confidence": 0.95,
+        "sources": [
+          "Alphabet 10-K/10-Q",
+          "Earnings calls",
+          "Google Cloud Next"
+        ]
+      },
+      {
+        "id": "AMZN",
+        "name": "Amazon",
+        "type": "company",
+        "description": "AWS reacceleration, retail margin expansion; ads as third growth leg.",
+        "importance_score": 0.9,
+        "confidence": 0.95,
+        "sources": [
+          "Amazon 10-K/10-Q",
+          "Earnings calls",
+          "AWS re:Invent"
+        ]
+      },
+      {
+        "id": "META",
+        "name": "Meta Platforms",
+        "type": "company",
+        "description": "Strong ad ROI with Reels and AI targeting; regulatory overhang.",
+        "importance_score": 0.85,
+        "confidence": 0.9,
+        "sources": [
+          "Meta 10-K/10-Q",
+          "Earnings calls",
+          "Developer conferences and product updates"
+        ]
+      },
+      {
+        "id": "AVGO",
+        "name": "Broadcom",
+        "type": "company",
+        "description": "AI networking and custom silicon; diversified cash flows; integration execution key.",
+        "importance_score": 0.85,
+        "confidence": 0.9,
+        "sources": [
+          "Broadcom 10-K/10-Q",
+          "Earnings calls",
+          "Product briefs and investor day"
+        ]
+      },
+      {
+        "id": "LLY",
+        "name": "Eli Lilly",
+        "type": "company",
+        "description": "Obesity/diabetes leadership with capacity scaling; premium valuation risk.",
+        "importance_score": 0.9,
+        "confidence": 0.9,
+        "sources": [
+          "Eli Lilly 10-K/10-Q",
+          "Clinical trial updates",
+          "Manufacturing expansion announcements"
+        ]
+      },
+      {
+        "id": "AMD",
+        "name": "Advanced Micro Devices",
+        "type": "company",
+        "description": "AI accelerator ramp and PC/server share gains; execution vs competition.",
+        "importance_score": 0.85,
+        "confidence": 0.9,
+        "sources": [
+          "AMD 10-K/10-Q",
+          "Product launches (MI series)",
+          "Earnings calls"
+        ]
+      },
+      {
+        "id": "PANW",
+        "name": "Palo Alto Networks",
+        "type": "company",
+        "description": "Cybersecurity platform consolidation; durable demand and margins expanding.",
+        "importance_score": 0.8,
+        "confidence": 0.9,
+        "sources": [
+          "Palo Alto Networks 10-K/10-Q",
+          "Earnings calls",
+          "RSA Conference"
+        ]
+      },
+      {
+        "id": "CRM",
+        "name": "Salesforce",
+        "type": "company",
+        "description": "Enterprise cloud with improving margins, AI augmentation, strong FCF.",
+        "importance_score": 0.8,
+        "confidence": 0.9,
+        "sources": [
+          "Salesforce 10-K/10-Q",
+          "Earnings calls",
+          "Dreamforce/Investor Day"
+        ]
+      },
+      {
+        "id": "Azure",
+        "name": "Microsoft Azure",
+        "type": "business_unit",
+        "description": "Microsoft's cloud platform; key AI infrastructure provider.",
+        "importance_score": 0.8,
+        "confidence": 0.95,
+        "sources": [
+          "Microsoft investor relations",
+          "Azure product announcements"
+        ]
+      },
+      {
+        "id": "AWS",
+        "name": "Amazon Web Services",
+        "type": "business_unit",
+        "description": "Amazon's cloud platform; major AI infrastructure consumer and provider.",
+        "importance_score": 0.85,
+        "confidence": 0.95,
+        "sources": [
+          "Amazon investor relations",
+          "AWS re:Invent"
+        ]
+      },
+      {
+        "id": "GCP",
+        "name": "Google Cloud",
+        "type": "business_unit",
+        "description": "Alphabet's cloud platform; growing profitability with AI services.",
+        "importance_score": 0.8,
+        "confidence": 0.95,
+        "sources": [
+          "Alphabet investor relations",
+          "Google Cloud Next"
+        ]
+      },
+      {
+        "id": "TSMC",
+        "name": "Taiwan Semiconductor Manufacturing Co.",
+        "type": "company",
+        "description": "Key foundry for advanced chips used by NVDA and AMD; supply chain concentration risk.",
+        "importance_score": 0.75,
+        "confidence": 0.9,
+        "sources": [
+          "TSMC earnings calls",
+          "Supply chain reports",
+          "Company risk disclosures"
+        ]
+      },
+      {
+        "id": "ASML",
+        "name": "ASML Holding",
+        "type": "company",
+        "description": "Critical lithography supplier enabling advanced node manufacturing.",
+        "importance_score": 0.6,
+        "confidence": 0.85,
+        "sources": [
+          "ASML earnings calls",
+          "Industry equipment reports"
+        ]
+      },
+      {
+        "id": "LinkedIn",
+        "name": "LinkedIn",
+        "type": "platform",
+        "description": "Primary professional networking channel for executives and product leaders.",
+        "importance_score": 0.5,
+        "confidence": 0.95,
+        "sources": [
+          "Executive social media accounts",
+          "Company communications"
+        ]
+      },
+      {
+        "id": "X_Twitter",
+        "name": "X (Twitter)",
+        "type": "platform",
+        "description": "Real-time commentary and product updates from tech leaders and analysts.",
+        "importance_score": 0.5,
+        "confidence": 0.95,
+        "sources": [
+          "Executive social media accounts",
+          "Industry analyst posts"
+        ]
+      },
+      {
+        "id": "NVIDIA_GTC",
+        "name": "NVIDIA GTC",
+        "type": "conference",
+        "description": "Flagship event for AI compute roadmap and ecosystem updates.",
+        "importance_score": 0.7,
+        "confidence": 0.95,
+        "sources": [
+          "Event agenda and keynotes",
+          "Media coverage"
+        ]
+      },
+      {
+        "id": "AWS_reInvent",
+        "name": "AWS re:Invent",
+        "type": "conference",
+        "description": "Major cloud conference with AI infrastructure and services announcements.",
+        "importance_score": 0.65,
+        "confidence": 0.95,
+        "sources": [
+          "Event website",
+          "Keynotes and breakout sessions"
+        ]
+      },
+      {
+        "id": "MSFT_Build",
+        "name": "Microsoft Build/Ignite",
+        "type": "conference",
+        "description": "Developer and enterprise events; Copilot, Azure AI updates.",
+        "importance_score": 0.6,
+        "confidence": 0.95,
+        "sources": [
+          "Event websites",
+          "Keynotes"
+        ]
+      },
+      {
+        "id": "GoogleCloud_Next",
+        "name": "Google Cloud Next",
+        "type": "conference",
+        "description": "Google Cloud AI/ML announcements and customer case studies.",
+        "importance_score": 0.6,
+        "confidence": 0.95,
+        "sources": [
+          "Event website",
+          "Keynotes"
+        ]
+      },
+      {
+        "id": "RSA_Conference",
+        "name": "RSA Conference",
+        "type": "conference",
+        "description": "Key cybersecurity conference; platform consolidation signals.",
+        "importance_score": 0.5,
+        "confidence": 0.9,
+        "sources": [
+          "Event agenda",
+          "Media coverage"
+        ]
+      },
+      {
+        "id": "JPM_Healthcare",
+        "name": "JPMorgan Healthcare Conference",
+        "type": "conference",
+        "description": "Major biopharma investor conference; capacity and pipeline updates.",
+        "importance_score": 0.55,
+        "confidence": 0.9,
+        "sources": [
+          "Event agenda",
+          "Company presentations"
+        ]
+      },
+      {
+        "id": "ASCO",
+        "name": "ASCO Annual Meeting",
+        "type": "conference",
+        "description": "Key medical conference with clinical data disclosures.",
+        "importance_score": 0.45,
+        "confidence": 0.9,
+        "sources": [
+          "Conference abstracts",
+          "Press releases"
+        ]
+      },
+      {
+        "id": "ADA_Conference",
+        "name": "American Diabetes Association Scientific Sessions",
+        "type": "conference",
+        "description": "GLP-1 and metabolic disease data updates.",
+        "importance_score": 0.5,
+        "confidence": 0.9,
+        "sources": [
+          "Conference program",
+          "Clinical updates"
+        ]
+      },
+      {
+        "id": "Computex",
+        "name": "Computex",
+        "type": "conference",
+        "description": "Semiconductor and PC ecosystem announcements; AI hardware roadmaps.",
+        "importance_score": 0.55,
+        "confidence": 0.9,
+        "sources": [
+          "Event website",
+          "Keynote transcripts"
+        ]
+      },
+      {
+        "id": "OCP_Summit",
+        "name": "Open Compute Project Summit",
+        "type": "conference",
+        "description": "Data center hardware and networking innovations.",
+        "importance_score": 0.45,
+        "confidence": 0.9,
+        "sources": [
+          "OCP materials",
+          "Vendor presentations"
+        ]
+      },
+      {
+        "id": "Satya_Nadella",
+        "name": "Satya Nadella",
+        "type": "person",
+        "description": "CEO of Microsoft; central to Azure and AI monetization strategy.",
+        "importance_score": 0.8,
+        "confidence": 0.95,
+        "sources": [
+          "Microsoft leadership page",
+          "Public interviews",
+          "Social media posts"
+        ]
+      },
+      {
+        "id": "Jensen_Huang",
+        "name": "Jensen Huang",
+        "type": "person",
+        "description": "CEO of NVIDIA; sets AI compute roadmap and ecosystem partnerships.",
+        "importance_score": 0.9,
+        "confidence": 0.95,
+        "sources": [
+          "NVIDIA leadership page",
+          "GTC keynotes",
+          "Media interviews"
+        ]
+      },
+      {
+        "id": "Sundar_Pichai",
+        "name": "Sundar Pichai",
+        "type": "person",
+        "description": "CEO of Alphabet; oversees Google Cloud and AI product integration.",
+        "importance_score": 0.75,
+        "confidence": 0.95,
+        "sources": [
+          "Alphabet leadership page",
+          "Public interviews",
+          "Social media posts"
+        ]
+      },
+      {
+        "id": "Andy_Jassy",
+        "name": "Andy Jassy",
+        "type": "person",
+        "description": "CEO of Amazon; strategic oversight of AWS and ads.",
+        "importance_score": 0.7,
+        "confidence": 0.95,
+        "sources": [
+          "Amazon leadership page",
+          "Public interviews",
+          "Social media posts"
+        ]
+      },
+      {
+        "id": "Matt_Garman",
+        "name": "Matt Garman",
+        "type": "person",
+        "description": "CEO of AWS; key voice on AI infra, instances, and DC capex.",
+        "importance_score": 0.75,
+        "confidence": 0.9,
+        "sources": [
+          "AWS leadership announcements",
+          "Event keynotes",
+          "Media coverage"
+        ]
+      },
+      {
+        "id": "Thomas_Kurian",
+        "name": "Thomas Kurian",
+        "type": "person",
+        "description": "CEO, Google Cloud; drives AI services and enterprise adoption.",
+        "importance_score": 0.7,
+        "confidence": 0.95,
+        "sources": [
+          "Google Cloud leadership page",
+          "Public talks",
+          "Social media posts"
+        ]
+      },
+      {
+        "id": "Scott_Guthrie",
+        "name": "Scott Guthrie",
+        "type": "person",
+        "description": "EVP, Cloud + AI, Microsoft; product and go-to-market for Azure AI.",
+        "importance_score": 0.65,
+        "confidence": 0.9,
+        "sources": [
+          "Microsoft leadership page",
+          "Conference talks"
+        ]
+      },
+      {
+        "id": "Mustafa_Suleyman",
+        "name": "Mustafa Suleyman",
+        "type": "person",
+        "description": "Leads Microsoft AI; strategy on consumer and enterprise AI products.",
+        "importance_score": 0.6,
+        "confidence": 0.85,
+        "sources": [
+          "Microsoft announcements",
+          "Media interviews"
+        ]
+      },
+      {
+        "id": "Mark_Zuckerberg",
+        "name": "Mark Zuckerberg",
+        "type": "person",
+        "description": "CEO of Meta; invests heavily in AI infra and product integration.",
+        "importance_score": 0.65,
+        "confidence": 0.95,
+        "sources": [
+          "Meta leadership page",
+          "Public posts",
+          "Earnings calls"
+        ]
+      },
+      {
+        "id": "Hock_Tan",
+        "name": "Hock Tan",
+        "type": "person",
+        "description": "CEO of Broadcom; steward of AI networking and custom silicon strategy.",
+        "importance_score": 0.7,
+        "confidence": 0.95,
+        "sources": [
+          "Broadcom leadership page",
+          "Earnings calls",
+          "Media interviews"
+        ]
+      },
+      {
+        "id": "David_Ricks",
+        "name": "David Ricks",
+        "type": "person",
+        "description": "CEO of Eli Lilly; leads GLP-1 capacity scaling and commercialization.",
+        "importance_score": 0.7,
+        "confidence": 0.95,
+        "sources": [
+          "Eli Lilly leadership page",
+          "Investor conferences",
+          "Media interviews"
+        ]
+      },
+      {
+        "id": "Lisa_Su",
+        "name": "Lisa Su",
+        "type": "person",
+        "description": "CEO of AMD; drives AI accelerator roadmap and datacenter share gains.",
+        "importance_score": 0.8,
+        "confidence": 0.95,
+        "sources": [
+          "AMD leadership page",
+          "Computex/GTC/earnings",
+          "Media interviews"
+        ]
+      },
+      {
+        "id": "Nikesh_Arora",
+        "name": "Nikesh Arora",
+        "type": "person",
+        "description": "CEO of Palo Alto Networks; platform consolidation evangelist.",
+        "importance_score": 0.6,
+        "confidence": 0.95,
+        "sources": [
+          "Palo Alto Networks leadership page",
+          "RSA talks",
+          "Earnings calls"
+        ]
+      },
+      {
+        "id": "Marc_Benioff",
+        "name": "Marc Benioff",
+        "type": "person",
+        "description": "CEO of Salesforce; AI augmentation and margin discipline messaging.",
+        "importance_score": 0.6,
+        "confidence": 0.95,
+        "sources": [
+          "Salesforce leadership page",
+          "Dreamforce keynotes",
+          "Social media posts"
+        ]
+      },
+      {
+        "id": "Colette_Kress",
+        "name": "Colette Kress",
+        "type": "person",
+        "description": "CFO of NVIDIA; provides detailed capex/supply commentary and data center demand signals.",
+        "importance_score": 0.65,
+        "confidence": 0.95,
+        "sources": [
+          "NVIDIA leadership page",
+          "Earnings call transcripts",
+          "Investor conferences"
+        ]
+      },
+      {
+        "id": "Ruth_Porat",
+        "name": "Ruth Porat",
+        "type": "person",
+        "description": "Alphabet executive leadership; capital allocation and Cloud profitability narrative.",
+        "importance_score": 0.55,
+        "confidence": 0.9,
+        "sources": [
+          "Alphabet leadership page",
+          "Earnings calls",
+          "Media interviews"
+        ]
+      },
+      {
+        "id": "CC_Wei",
+        "name": "C.C. Wei",
+        "type": "person",
+        "description": "CEO of TSMC; key voice on advanced node capacity for AI chips.",
+        "importance_score": 0.6,
+        "confidence": 0.95,
+        "sources": [
+          "TSMC leadership page",
+          "Earnings calls",
+          "Media interviews"
+        ]
+      },
+      {
+        "id": "Christophe_Fouquet",
+        "name": "Christophe Fouquet",
+        "type": "person",
+        "description": "CEO of ASML; EUV/High-NA tool availability impacting AI chip supply.",
+        "importance_score": 0.5,
+        "confidence": 0.85,
+        "sources": [
+          "ASML leadership page",
+          "Earnings calls",
+          "Industry media"
+        ]
+      }
+    ],
+    "knowledge_graph_edges": [
+      {
+        "source": "MSFT",
+        "target": "Azure",
+        "relationship_type": "owns",
+        "strength": 0.95,
+        "description": "Azure is Microsoft's cloud platform and a primary AI infrastructure provider.",
+        "evidence": [
+          "Microsoft investor materials",
+          "Azure product documentation"
+        ]
+      },
+      {
+        "source": "AMZN",
+        "target": "AWS",
+        "relationship_type": "owns",
+        "strength": 0.95,
+        "description": "AWS is Amazon's cloud platform; major AI infra consumer and provider.",
+        "evidence": [
+          "Amazon investor materials",
+          "AWS service announcements"
+        ]
+      },
+      {
+        "source": "GOOGL",
+        "target": "GCP",
+        "relationship_type": "owns",
+        "strength": 0.95,
+        "description": "Google Cloud is Alphabet's cloud platform with AI services and growing profitability.",
+        "evidence": [
+          "Alphabet investor materials",
+          "Google Cloud Next"
+        ]
+      },
+      {
+        "source": "Azure",
+        "target": "AI_Compute",
+        "relationship_type": "demands",
+        "strength": 0.8,
+        "description": "Azure deploys large fleets of AI accelerators for customer workloads.",
+        "evidence": [
+          "Azure instance launches",
+          "Earnings commentary on AI infrastructure"
+        ]
+      },
+      {
+        "source": "AWS",
+        "target": "AI_Compute",
+        "relationship_type": "demands",
+        "strength": 0.8,
+        "description": "AWS expands AI instances and managed services leveraging accelerators.",
+        "evidence": [
+          "AWS re:Invent announcements",
+          "Earnings commentary"
+        ]
+      },
+      {
+        "source": "GCP",
+        "target": "AI_Compute",
+        "relationship_type": "demands",
+        "strength": 0.8,
+        "description": "Google Cloud scales AI compute footprint for enterprise AI workloads.",
+        "evidence": [
+          "Google Cloud Next",
+          "Earnings commentary"
+        ]
+      },
+      {
+        "source": "NVDA",
+        "target": "MSFT",
+        "relationship_type": "supplier_to",
+        "strength": 0.8,
+        "description": "NVIDIA supplies AI accelerators to Microsoft for Azure deployments.",
+        "evidence": [
+          "Joint announcements and case studies",
+          "Earnings call references"
+        ]
+      },
+      {
+        "source": "NVDA",
+        "target": "AMZN",
+        "relationship_type": "supplier_to",
+        "strength": 0.8,
+        "description": "NVIDIA supplies AI accelerators to Amazon for AWS instances.",
+        "evidence": [
+          "AWS instance announcements",
+          "Earnings call references"
+        ]
+      },
+      {
+        "source": "NVDA",
+        "target": "GOOGL",
+        "relationship_type": "supplier_to",
+        "strength": 0.75,
+        "description": "NVIDIA supplies AI accelerators to Google Cloud alongside custom silicon efforts.",
+        "evidence": [
+          "GCP instance announcements",
+          "Media reports"
+        ]
+      },
+      {
+        "source": "NVDA",
+        "target": "META",
+        "relationship_type": "supplier_to",
+        "strength": 0.75,
+        "description": "NVIDIA supplies AI accelerators to Meta to support AI model training and inference.",
+        "evidence": [
+          "Meta infra blog posts",
+          "Media reports"
+        ]
+      },
+      {
+        "source": "AMD",
+        "target": "MSFT",
+        "relationship_type": "partner_with",
+        "strength": 0.65,
+        "description": "AMD collaborates with Microsoft on AI accelerator deployments and ecosystem support.",
+        "evidence": [
+          "Joint announcements",
+          "Earnings call references"
+        ]
+      },
+      {
+        "source": "AMD",
+        "target": "AMZN",
+        "relationship_type": "partner_with",
+        "strength": 0.6,
+        "description": "AMD works with AWS on instances featuring AMD accelerators/CPUs.",
+        "evidence": [
+          "AWS instance announcements",
+          "Earnings commentary"
+        ]
+      },
+      {
+        "source": "AMD",
+        "target": "META",
+        "relationship_type": "partner_with",
+        "strength": 0.6,
+        "description": "AMD engaged with Meta on AI infrastructure options.",
+        "evidence": [
+          "Media reports",
+          "Conference remarks"
+        ]
+      },
+      {
+        "source": "AVGO",
+        "target": "AI_Networking",
+        "relationship_type": "supplies",
+        "strength": 0.8,
+        "description": "Broadcom supplies high-speed switching silicon and optics for AI clusters.",
+        "evidence": [
+          "Product briefs",
+          "Earnings commentary"
+        ]
+      },
+      {
+        "source": "AVGO",
+        "target": "Custom_Silicon",
+        "relationship_type": "supplies",
+        "strength": 0.7,
+        "description": "Broadcom designs custom ASICs for hyperscalers, complementing merchant AI silicon.",
+        "evidence": [
+          "Investor day disclosures",
+          "Media coverage of hyperscaler ASIC programs"
+        ]
+      },
+      {
+        "source": "LLY",
+        "target": "GLP1_Metabolic",
+        "relationship_type": "leader_in",
+        "strength": 0.85,
+        "description": "Eli Lilly leads in GLP-1 obesity/diabetes with capacity scaling underway.",
+        "evidence": [
+          "Clinical and manufacturing updates",
+          "Earnings commentary"
+        ]
+      },
+      {
+        "source": "PANW",
+        "target": "Cybersecurity_Consolidation",
+        "relationship_type": "benefits_from",
+        "strength": 0.75,
+        "description": "Palo Alto Networks positioned to gain share from platform consolidation.",
+        "evidence": [
+          "Customer consolidation case studies",
+          "Earnings commentary"
+        ]
+      },
+      {
+        "source": "CRM",
+        "target": "Enterprise_Cloud_Software",
+        "relationship_type": "leader_in",
+        "strength": 0.7,
+        "description": "Salesforce leverages AI augmentation and focuses on margins and FCF.",
+        "evidence": [
+          "Earnings commentary",
+          "Product announcements"
+        ]
+      },
+      {
+        "source": "Export_Controls",
+        "target": "NVDA",
+        "relationship_type": "constrains",
+        "strength": 0.65,
+        "description": "Export controls limit sales of advanced AI chips to certain regions.",
+        "evidence": [
+          "BIS rules",
+          "Company disclosures"
+        ]
+      },
+      {
+        "source": "Export_Controls",
+        "target": "AMD",
+        "relationship_type": "constrains",
+        "strength": 0.6,
+        "description": "Export controls may limit AMD’s advanced accelerator shipments to restricted markets.",
+        "evidence": [
+          "BIS rules",
+          "Company disclosures"
+        ]
+      },
+      {
+        "source": "Geopolitics",
+        "target": "TSMC",
+        "relationship_type": "risk_to",
+        "strength": 0.7,
+        "description": "Concentration of leading-edge manufacturing in Taiwan is a systemic risk.",
+        "evidence": [
+          "Think tank and industry analyses",
+          "Company risk factors"
+        ]
+      },
+      {
+        "source": "Geopolitics",
+        "target": "NVDA",
+        "relationship_type": "indirect_risk_to",
+        "strength": 0.6,
+        "description": "Supply chain and geopolitical tensions could disrupt NVIDIA’s supply.",
+        "evidence": [
+          "Supply chain reports",
+          "Risk disclosures"
+        ]
+      },
+      {
+        "source": "Geopolitics",
+        "target": "AMD",
+        "relationship_type": "indirect_risk_to",
+        "strength": 0.6,
+        "description": "Supply chain dependencies present geopolitical risk for AMD.",
+        "evidence": [
+          "Supply chain reports",
+          "Risk disclosures"
+        ]
+      },
+      {
+        "source": "AI_Spend_Air_Pocket",
+        "target": "NVDA",
+        "relationship_type": "downside_risk_for",
+        "strength": 0.6,
+        "description": "Potential digestion in AI spending could impact accelerator demand.",
+        "evidence": [
+          "Historical capex cycles",
+          "Hyperscaler utilization commentary"
+        ]
+      },
+      {
+        "source": "AI_Spend_Air_Pocket",
+        "target": "AMD",
+        "relationship_type": "downside_risk_for",
+        "strength": 0.55,
+        "description": "AI spend digestion could slow AMD’s accelerator ramp.",
+        "evidence": [
+          "Industry cycles",
+          "Customer commentary"
+        ]
+      },
+      {
+        "source": "AI_Spend_Air_Pocket",
+        "target": "AVGO",
+        "relationship_type": "downside_risk_for",
+        "strength": 0.5,
+        "description": "Networking exposure to AI clusters may face digestion if deployments pause.",
+        "evidence": [
+          "Spending cycle analyses",
+          "Earnings sensitivity discussions"
+        ]
+      },
+      {
+        "source": "AI_Cloud_Capex_Cycle",
+        "target": "DataCenterCapex",
+        "relationship_type": "drives",
+        "strength": 0.9,
+        "description": "AI adoption is a primary driver of elevated data center capex.",
+        "evidence": [
+          "Hyperscaler capex guides",
+          "Industry research"
+        ]
+      },
+      {
+        "source": "DataCenterCapex",
+        "target": "NVDA",
+        "relationship_type": "benefits",
+        "strength": 0.85,
+        "description": "NVIDIA benefits from increasing data center capex on AI.",
+        "evidence": [
+          "Revenue mix disclosures",
+          "Earnings commentary"
+        ]
+      },
+      {
+        "source": "DataCenterCapex",
+        "target": "AMD",
+        "relationship_type": "benefits",
+        "strength": 0.75,
+        "description": "AMD benefits from AI/data center spend through accelerators and CPUs.",
+        "evidence": [
+          "Product launch traction",
+          "Earnings commentary"
+        ]
+      },
+      {
+        "source": "DataCenterCapex",
+        "target": "AVGO",
+        "relationship_type": "benefits",
+        "strength": 0.7,
+        "description": "Broadcom benefits via networking and custom silicon.",
+        "evidence": [
+          "Segment growth disclosures",
+          "Investor day materials"
+        ]
+      },
+      {
+        "source": "Inflation_Trend",
+        "target": "SPX",
+        "relationship_type": "affects_multiple",
+        "strength": 0.7,
+        "description": "Disinflation supports equity multiples; sticky inflation compresses them.",
+        "evidence": [
+          "Historical valuation vs inflation studies",
+          "Macro data"
+        ]
+      },
+      {
+        "source": "Credit_Spreads",
+        "target": "PutSpreads",
+        "relationship_type": "increase_budget_trigger",
+        "strength": 0.7,
+        "description": "Widening spreads prompt higher hedge premium outlay (to 3–4%).",
+        "evidence": [
+          "Risk policy thresholds",
+          "Historical recession signaling"
+        ]
+      },
+      {
+        "source": "ISM_PMI",
+        "target": "PutSpreads",
+        "relationship_type": "increase_budget_trigger",
+        "strength": 0.6,
+        "description": "ISM < 47 triggers hedge budget increase.",
+        "evidence": [
+          "Risk policy",
+          "Historical PMI thresholds"
+        ]
+      },
+      {
+        "source": "Unemployment_Rate",
+        "target": "PutSpreads",
+        "relationship_type": "increase_budget_trigger",
+        "strength": 0.6,
+        "description": "0.5–0.7ppt uptick from trough triggers hedge budget increase.",
+        "evidence": [
+          "Risk policy",
+          "Sahm Rule"
+        ]
+      },
+      {
+        "source": "QualityFactor",
+        "target": "SPY",
+        "relationship_type": "tilt_within",
+        "strength": 0.6,
+        "description": "Blend quality/low-vol sleeves alongside SPY to dampen drawdowns.",
+        "evidence": [
+          "Portfolio architecture",
+          "Factor performance history"
+        ]
+      },
+      {
+        "source": "EqualWeightExposure",
+        "target": "SPY",
+        "relationship_type": "complements",
+        "strength": 0.5,
+        "description": "Partial equal-weight exposure reduces mega-cap concentration risk.",
+        "evidence": [
+          "Breadth metrics",
+          "Historical dispersion analyses"
+        ]
+      },
+      {
+        "source": "Satya_Nadella",
+        "target": "MSFT",
+        "relationship_type": "leads",
+        "strength": 0.95,
+        "description": "CEO leadership on AI monetization and distribution.",
+        "evidence": [
+          "Leadership page",
+          "Earnings calls"
+        ]
+      },
+      {
+        "source": "Jensen_Huang",
+        "target": "NVDA",
+        "relationship_type": "leads",
+        "strength": 0.95,
+        "description": "CEO driving AI compute roadmap and ecosystem strategy.",
+        "evidence": [
+          "GTC keynotes",
+          "Leadership page"
+        ]
+      },
+      {
+        "source": "Lisa_Su",
+        "target": "AMD",
+        "relationship_type": "leads",
+        "strength": 0.95,
+        "description": "CEO leading AI accelerator ramp and datacenter strategy.",
+        "evidence": [
+          "Leadership page",
+          "Earnings calls"
+        ]
+      },
+      {
+        "source": "David_Ricks",
+        "target": "LLY",
+        "relationship_type": "leads",
+        "strength": 0.9,
+        "description": "CEO leading GLP-1 capacity scaling and commercialization.",
+        "evidence": [
+          "Leadership page",
+          "Investor conferences"
+        ]
+      },
+      {
+        "source": "Hock_Tan",
+        "target": "AVGO",
+        "relationship_type": "leads",
+        "strength": 0.9,
+        "description": "CEO overseeing AI networking and custom silicon expansion.",
+        "evidence": [
+          "Leadership page",
+          "Earnings calls"
+        ]
+      },
+      {
+        "source": "Nikesh_Arora",
+        "target": "PANW",
+        "relationship_type": "leads",
+        "strength": 0.9,
+        "description": "CEO steering platform consolidation strategy.",
+        "evidence": [
+          "Leadership page",
+          "RSA talks"
+        ]
+      },
+      {
+        "source": "Marc_Benioff",
+        "target": "CRM",
+        "relationship_type": "leads",
+        "strength": 0.9,
+        "description": "CEO focusing on AI augmentation and disciplined growth.",
+        "evidence": [
+          "Leadership page",
+          "Earnings calls"
+        ]
+      },
+      {
+        "source": "Sundar_Pichai",
+        "target": "GOOGL",
+        "relationship_type": "leads",
+        "strength": 0.9,
+        "description": "CEO steering Cloud profitability and AI integration.",
+        "evidence": [
+          "Leadership page",
+          "Earnings calls"
+        ]
+      },
+      {
+        "source": "Andy_Jassy",
+        "target": "AMZN",
+        "relationship_type": "leads",
+        "strength": 0.9,
+        "description": "CEO driving AWS reacceleration and ads growth.",
+        "evidence": [
+          "Leadership page",
+          "Earnings calls"
+        ]
+      },
+      {
+        "source": "Matt_Garman",
+        "target": "AWS",
+        "relationship_type": "leads",
+        "strength": 0.9,
+        "description": "AWS CEO focusing on AI infra and services.",
+        "evidence": [
+          "Leadership announcements",
+          "Event keynotes"
+        ]
+      },
+      {
+        "source": "Thomas_Kurian",
+        "target": "GCP",
+        "relationship_type": "leads",
+        "strength": 0.9,
+        "description": "Google Cloud CEO driving AI services and enterprise growth.",
+        "evidence": [
+          "Leadership page",
+          "Google Cloud Next"
+        ]
+      },
+      {
+        "source": "TSMC",
+        "target": "NVDA",
+        "relationship_type": "manufactures_for",
+        "strength": 0.85,
+        "description": "Manufactures leading-edge chips used in NVIDIA accelerators.",
+        "evidence": [
+          "Industry teardowns",
+          "Company commentary"
+        ]
+      },
+      {
+        "source": "TSMC",
+        "target": "AMD",
+        "relationship_type": "manufactures_for",
+        "strength": 0.85,
+        "description": "Manufactures leading-edge chips used in AMD accelerators/CPUs.",
+        "evidence": [
+          "Industry teardowns",
+          "Company commentary"
+        ]
+      },
+      {
+        "source": "ASML",
+        "target": "TSMC",
+        "relationship_type": "supplies",
+        "strength": 0.8,
+        "description": "Supplies EUV lithography tools enabling advanced nodes.",
+        "evidence": [
+          "ASML disclosures",
+          "Industry reports"
+        ]
+      },
+      {
+        "source": "NVIDIA_GTC",
+        "target": "NVDA",
+        "relationship_type": "showcases",
+        "strength": 0.9,
+        "description": "Primary venue for NVIDIA roadmap and ecosystem announcements.",
+        "evidence": [
+          "GTC agenda",
+          "Keynotes"
+        ]
+      },
+      {
+        "source": "AWS_reInvent",
+        "target": "AWS",
+        "relationship_type": "showcases",
+        "strength": 0.85,
+        "description": "Major AWS announcements on AI services and instances.",
+        "evidence": [
+          "re:Invent agenda",
+          "Keynotes"
+        ]
+      },
+      {
+        "source": "MSFT_Build",
+        "target": "Azure",
+        "relationship_type": "showcases",
+        "strength": 0.8,
+        "description": "Azure AI and Copilot announcements.",
+        "evidence": [
+          "Build/Ignite agendas",
+          "Keynotes"
+        ]
+      },
+      {
+        "source": "GoogleCloud_Next",
+        "target": "GCP",
+        "relationship_type": "showcases",
+        "strength": 0.8,
+        "description": "Google Cloud AI services and partnerships.",
+        "evidence": [
+          "Event agenda",
+          "Keynotes"
+        ]
+      },
+      {
+        "source": "LinkedIn",
+        "target": "Satya_Nadella",
+        "relationship_type": "active_on",
+        "strength": 0.8,
+        "description": "Shares AI and product updates on LinkedIn.",
+        "evidence": [
+          "Executive social feeds"
+        ]
+      },
+      {
+        "source": "X_Twitter",
+        "target": "Marc_Benioff",
+        "relationship_type": "active_on",
+        "strength": 0.75,
+        "description": "Frequent commentary on product, philanthropy, and industry news.",
+        "evidence": [
+          "Executive social feeds"
+        ]
+      },
+      {
+        "source": "X_Twitter",
+        "target": "Lisa_Su",
+        "relationship_type": "active_on",
+        "strength": 0.8,
+        "description": "Product roadmap highlights and event participation.",
+        "evidence": [
+          "Executive social feeds"
+        ]
+      },
+      {
+        "source": "X_Twitter",
+        "target": "Nikesh_Arora",
+        "relationship_type": "active_on",
+        "strength": 0.6,
+        "description": "Cybersecurity and platform strategy updates.",
+        "evidence": [
+          "Executive social feeds"
+        ]
+      },
+      {
+        "source": "CIO_Base",
+        "target": "SPX",
+        "relationship_type": "implies_return_range",
+        "strength": 0.7,
+        "description": "+6–12% total return expectation in base case.",
+        "evidence": [
+          "CIO scenario map"
+        ]
+      },
+      {
+        "source": "CIO_Upside",
+        "target": "SPX",
+        "relationship_type": "implies_return_range",
+        "strength": 0.6,
+        "description": "+12–20% total return in upside case.",
+        "evidence": [
+          "CIO scenario map"
+        ]
+      },
+      {
+        "source": "CIO_Downside",
+        "target": "SPX",
+        "relationship_type": "implies_return_range",
+        "strength": 0.65,
+        "description": "−10% to −25% total return in downside case.",
+        "evidence": [
+          "CIO scenario map"
+        ]
+      }
+    ],
+    "networking_opportunities": [
+      {
+        "person_name": "Jensen Huang",
+        "company": "NVIDIA",
+        "position": "CEO",
+        "relevance_score": 0.95,
+        "networking_reason": "Primary visibility into AI accelerator cadence, supply constraints, software stack (CUDA), and partner ecosystem.",
+        "approach_strategy": "Engage at NVIDIA GTC (Q&A sessions), follow keynotes and fireside chats; submit targeted questions via IR on supply ramps and product mix."
+      },
+      {
+        "person_name": "Colette Kress",
+        "company": "NVIDIA",
+        "position": "CFO",
+        "relevance_score": 0.9,
+        "networking_reason": "Detailed commentary on datacenter revenue drivers, visibility, and inventory/channel dynamics.",
+        "approach_strategy": "Request 1x1 or small-group at sell-side conferences; monitor transcript language shifts; connect on LinkedIn with specific datapoint requests."
+      },
+      {
+        "person_name": "Lisa Su",
+        "company": "AMD",
+        "position": "CEO",
+        "relevance_score": 0.9,
+        "networking_reason": "Insight into AI accelerator competitive posture vs NVDA and hyperscaler adoption.",
+        "approach_strategy": "Attend Computex and earnings Q&A; engage AMD IR for site visits and reference customer introductions."
+      },
+      {
+        "person_name": "Satya Nadella",
+        "company": "Microsoft",
+        "position": "CEO",
+        "relevance_score": 0.88,
+        "networking_reason": "Top-down view on Copilot monetization and Azure AI services attach rates.",
+        "approach_strategy": "Target Microsoft Build/Ignite sessions; reference customer case studies in outreach; follow and comment on LinkedIn posts with value-added insights."
+      },
+      {
+        "person_name": "Scott Guthrie",
+        "company": "Microsoft",
+        "position": "EVP, Cloud + AI",
+        "relevance_score": 0.85,
+        "networking_reason": "Operational perspective on Azure AI go-to-market and workload mix.",
+        "approach_strategy": "Request briefing at partner events; leverage mutual contacts in partner ecosystem; share curated customer feedback."
+      },
+      {
+        "person_name": "Mustafa Suleyman",
+        "company": "Microsoft",
+        "position": "Head of Microsoft AI",
+        "relevance_score": 0.8,
+        "networking_reason": "Product and strategy alignment for consumer and enterprise AI.",
+        "approach_strategy": "Engage via keynote Q&A; demonstrate understanding of safety/compliance trade-offs in AI deployments."
+      },
+      {
+        "person_name": "Matt Garman",
+        "company": "Amazon Web Services",
+        "position": "CEO of AWS",
+        "relevance_score": 0.88,
+        "networking_reason": "Leads AWS AI infra and services roadmap; critical for DC capex trajectory.",
+        "approach_strategy": "Attend AWS re:Invent leadership sessions; ask about AI instance utilization and customer adoption patterns; connect via AWS analyst relations."
+      },
+      {
+        "person_name": "Thomas Kurian",
+        "company": "Google Cloud",
+        "position": "CEO",
+        "relevance_score": 0.82,
+        "networking_reason": "Visibility into AI services profitability and enterprise adoption hurdles.",
+        "approach_strategy": "Participate in Google Cloud Next analyst tracks; pose questions on AI workload mix and multi-cloud strategies."
+      },
+      {
+        "person_name": "Hock Tan",
+        "company": "Broadcom",
+        "position": "CEO",
+        "relevance_score": 0.85,
+        "networking_reason": "Direct insight into AI networking bottlenecks and custom silicon engagements.",
+        "approach_strategy": "Request small-group meetings at investor conferences; inquire about 800G/1.6T roadmaps and hyperscaler demand signals."
+      },
+      {
+        "person_name": "David Ricks",
+        "company": "Eli Lilly",
+        "position": "CEO",
+        "relevance_score": 0.86,
+        "networking_reason": "Updates on GLP-1 capacity expansions, supply/pharmacovigilance, and payer dynamics.",
+        "approach_strategy": "Engage at JPM Healthcare / ADA meetings; ask targeted questions on fill-finish capacity and ex-U.S. launches."
+      },
+      {
+        "person_name": "Nikesh Arora",
+        "company": "Palo Alto Networks",
+        "position": "CEO",
+        "relevance_score": 0.78,
+        "networking_reason": "Platform consolidation pipeline, pricing strategy, and competitive displacement trends.",
+        "approach_strategy": "Attend RSA keynotes; follow earnings commentary; connect with product leaders on LinkedIn for field-level feedback."
+      },
+      {
+        "person_name": "Marc Benioff",
+        "company": "Salesforce",
+        "position": "CEO",
+        "relevance_score": 0.76,
+        "networking_reason": "AI augmentation adoption in enterprise apps and FCF discipline.",
+        "approach_strategy": "Engage via Dreamforce investor tracks; interact on X/LinkedIn with thoughtful customer ROI examples."
+      },
+      {
+        "person_name": "C.C. Wei",
+        "company": "TSMC",
+        "position": "CEO",
+        "relevance_score": 0.8,
+        "networking_reason": "Capacity availability and lead time expectations for advanced nodes underpinning AI supply.",
+        "approach_strategy": "Attend earnings calls and Asia-based tech conferences; coordinate foundry supply channel checks."
+      },
+      {
+        "person_name": "Christophe Fouquet",
+        "company": "ASML",
+        "position": "CEO",
+        "relevance_score": 0.7,
+        "networking_reason": "EUV/High-NA tool shipments constrain/facilitate AI chip output.",
+        "approach_strategy": "Engage at European investor conferences; request operations briefings via IR on tool lead times."
+      },
+      {
+        "person_name": "Ruth Porat",
+        "company": "Alphabet",
+        "position": "Executive Leadership",
+        "relevance_score": 0.72,
+        "networking_reason": "Capital allocation priorities and Cloud profitability trajectory.",
+        "approach_strategy": "Pursue small-group meetings at sell-side conferences; monitor 10-Q language shifts; follow LinkedIn posts."
+      }
+    ],
+    "key_insights": [
+      "AI and cloud capex is the dominant multi-year demand vector, benefiting compute (NVDA, AMD), networking/custom silicon (AVGO), and hyperscalers (MSFT, AMZN, GOOGL).",
+      "Quality-growth leadership should persist in a soft-landing base case, supporting the CIO’s core tilt and selection of cash-generative secular compounders.",
+      "Concentration risk remains elevated; partial equal-weight and quality/low-vol tilts can mitigate drawdowns and broaden participation.",
+      "Export controls and geopolitical supply chain concentration present material left-tail risks for the AI complex (NVDA, AMD) via TSMC exposure.",
+      "Healthcare innovation, particularly GLP-1s, offers long-duration, inelastic demand but is sensitive to manufacturing capacity and safety data cadence.",
+      "Cybersecurity consolidation (PANW) and enterprise AI augmentation (CRM) are secular, budget-resilient software themes with improving margins.",
+      "A potential AI-spend digestion period is the primary cyclical risk to semis/networking; watch utilization, lead times, and pricing for early signals.",
+      "Hedge budget should be dynamic and data-driven: credit spreads, ISM, and unemployment thresholds map directly to option spend.",
+      "Social and professional channels (LinkedIn, X) plus flagship conferences (GTC, re:Invent, Build, Next, RSA, JPM Healthcare) are high-yield venues for timely, non-public-but-publicly-available context (OSINT) on adoption and roadmaps.",
+      "Earnings breadth improvement beyond mega-caps would validate equal-weight complements and satellite basket diversification."
+    ],
+    "actionable_intelligence": [
+      "Implement satellite 10-stock basket with 1–2% positions across MSFT, NVDA, GOOGL, AMZN, META, AVGO, LLY, AMD, PANW, CRM; cap aggregate AI semi exposure at ≤6–8% at cost.",
+      "Maintain rolling 3–6 month 95/85 SPY put spreads; target ≤2% annual premium; pre-authorize ramp to 3–4% if credit spreads widen materially, ISM < 47, or unemployment rises ≥0.5ppt from trough.",
+      "Blend SPY with quality/low-vol sleeves; consider a 10–20% allocation to equal-weight exposure to reduce mega-cap concentration.",
+      "Hold 10–15% in T-bills/short-duration to fund dislocations and lower portfolio volatility; ladder maturities monthly.",
+      "Set monitoring dashboard: track hyperscaler capex guides, accelerator lead times, AI instance pricing/utilization, GLP-1 capacity updates, software net retention and margins.",
+      "Pre-schedule attendance and analyst tracks at GTC, re:Invent, Build/Ignite, Google Cloud Next, RSA, JPM Healthcare, ASCO/ADA; prepare targeted Q&A for each issuer.",
+      "Establish expert network calls with cloud procurement, data center architects, and pharmacy distribution channels to validate demand signals.",
+      "Use 15–20% trailing stops on satellite names; trigger fundamental reviews on adverse guidance or regulatory changes.",
+      "Scenario hedge overlay: in downside scenario, add collars on a portion of SPY to reduce net delta while keeping dry powder in T-bills.",
+      "Run position-governance checks monthly to enforce single-name cost caps and AI semi aggregate exposure limits."
+    ],
+    "risk_factors": [
+      "Valuation risk: Elevated multiples for mega-cap tech and GLP-1 leaders; sensitivity to rate moves and earnings disappointments.",
+      "Supply constraints: Foundry capacity (TSMC), packaging, and networking components may limit AI accelerator shipments.",
+      "Export controls: Additional restrictions on advanced AI chips could reduce China-related demand and require product derating.",
+      "AI-spend digestion: After rapid buildouts, a pause in hyperscaler capex could depress orders for NVDA/AMD/AVGO.",
+      "Geopolitics: Taiwan/straits tensions and broader U.S.-China tech decoupling risk supply disruption.",
+      "Regulatory overhang: Antitrust and privacy scrutiny for META/GOOGL; content moderation or app store policies may impact revenue.",
+      "Execution risk: AMD’s accelerator ramp, AVGO integration and custom ASIC timelines, LLY manufacturing scale-up.",
+      "Healthcare safety/labeling: Adverse safety data or manufacturing quality events could impair GLP-1 growth and pricing.",
+      "Macro downside: Sticky inflation and higher-for-longer rates compress multiples; hard-landing risk hits cyclicals and risk assets.",
+      "Hedge basis/implementation: Option slippage, skew shifts, and collar cap risk; potential under-hedging in abrupt gap moves.",
+      "Concentration risk: Overexposure to AI semis; enforce aggregate exposure limits and diversification.",
+      "FX risk: Strong USD impacts multinational revenues and margins."
+    ],
+    "growth_opportunities": [
+      "Sustained hyperscaler capex on AI clusters, including second-wave inference deployments, benefiting NVDA/AMD/AVGO.",
+      "AI monetization in software via copilots and usage-based pricing across MSFT and CRM; increased attach in enterprise suites.",
+      "Custom silicon adoption alongside merchant accelerators, expanding TAM for AVGO and enabling differentiated cloud offerings.",
+      "Networking upgrade cycle to 800G/1.6T, optics content growth, and improved cluster efficiency.",
+      "LLY GLP-1 category expansion into obesity-related comorbidities and broader global market penetration.",
+      "Cybersecurity platform consolidation improving net retention, cross-sell, and operating leverage for PANW.",
+      "YouTube/Ads and Cloud operating leverage at GOOGL; AWS reacceleration and ads growth at AMZN; META ads ROI improvements.",
+      "Quality factor outperformance in a late-cycle, lower-growth environment, improving risk-adjusted returns.",
+      "Improving earnings breadth beyond mega-caps if soft-landing persists, supporting equal-weight complements.",
+      "Potential productivity-led upside case enabling multiple expansion and broader cyclical participation."
+    ]
+  },
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "id": "SPX",
+        "name": "S&P 500 Index",
+        "type": "index",
+        "importance_score": 0.95,
+        "confidence": 0.9
+      },
+      {
+        "id": "SPY",
+        "name": "SPDR S&P 500 ETF Trust",
+        "type": "ETF",
+        "importance_score": 0.85,
+        "confidence": 0.95
+      },
+      {
+        "id": "QualityFactor",
+        "name": "Quality Factor Tilt",
+        "type": "factor",
+        "importance_score": 0.75,
+        "confidence": 0.85
+      },
+      {
+        "id": "LowVolFactor",
+        "name": "Low Volatility Factor Tilt",
+        "type": "factor",
+        "importance_score": 0.65,
+        "confidence": 0.85
+      },
+      {
+        "id": "EqualWeightExposure",
+        "name": "Equal-Weight Exposure",
+        "type": "allocation",
+        "importance_score": 0.6,
+        "confidence": 0.8
+      },
+      {
+        "id": "TBills",
+        "name": "Short-Duration Treasuries/T-bills",
+        "type": "asset",
+        "importance_score": 0.8,
+        "confidence": 0.95
+      },
+      {
+        "id": "PutSpreads",
+        "name": "SPY Put Spreads",
+        "type": "hedge",
+        "importance_score": 0.7,
+        "confidence": 0.9
+      },
+      {
+        "id": "Collars",
+        "name": "Collars on Core",
+        "type": "hedge",
+        "importance_score": 0.55,
+        "confidence": 0.85
+      },
+      {
+        "id": "AI_Cloud_Capex_Cycle",
+        "name": "AI and Cloud Capex Cycle",
+        "type": "industry",
+        "importance_score": 0.95,
+        "confidence": 0.85
+      },
+      {
+        "id": "DataCenterCapex",
+        "name": "Data Center Capex",
+        "type": "metric",
+        "importance_score": 0.9,
+        "confidence": 0.85
+      },
+      {
+        "id": "AI_Compute",
+        "name": "AI Compute (Accelerators/GPUs)",
+        "type": "industry",
+        "importance_score": 0.95,
+        "confidence": 0.9
+      },
+      {
+        "id": "AI_Networking",
+        "name": "AI Networking (Ethernet/InfiniBand/Optics)",
+        "type": "industry",
+        "importance_score": 0.8,
+        "confidence": 0.8
+      },
+      {
+        "id": "Custom_Silicon",
+        "name": "Custom Silicon/ASICs",
+        "type": "industry",
+        "importance_score": 0.7,
+        "confidence": 0.75
+      },
+      {
+        "id": "Cybersecurity_Consolidation",
+        "name": "Cybersecurity Platform Consolidation",
+        "type": "industry",
+        "importance_score": 0.75,
+        "confidence": 0.85
+      },
+      {
+        "id": "Enterprise_Cloud_Software",
+        "name": "Enterprise Cloud Software",
+        "type": "industry",
+        "importance_score": 0.7,
+        "confidence": 0.85
+      },
+      {
+        "id": "GLP1_Metabolic",
+        "name": "GLP-1/Metabolic Disease",
+        "type": "industry",
+        "importance_score": 0.9,
+        "confidence": 0.85
+      },
+      {
+        "id": "Healthcare_Innovation",
+        "name": "Healthcare Innovation",
+        "type": "theme",
+        "importance_score": 0.7,
+        "confidence": 0.8
+      },
+      {
+        "id": "Earnings_Breadth",
+        "name": "Earnings Breadth Improvement",
+        "type": "market_dynamics",
+        "importance_score": 0.65,
+        "confidence": 0.75
+      },
+      {
+        "id": "Inflation_Trend",
+        "name": "Inflation Trend",
+        "type": "macro",
+        "importance_score": 0.8,
+        "confidence": 0.85
+      },
+      {
+        "id": "Credit_Spreads",
+        "name": "Credit Spreads",
+        "type": "macro",
+        "importance_score": 0.7,
+        "confidence": 0.85
+      },
+      {
+        "id": "ISM_PMI",
+        "name": "ISM Manufacturing PMI",
+        "type": "macro",
+        "importance_score": 0.6,
+        "confidence": 0.8
+      },
+      {
+        "id": "Unemployment_Rate",
+        "name": "Unemployment Rate",
+        "type": "macro",
+        "importance_score": 0.6,
+        "confidence": 0.8
+      },
+      {
+        "id": "Rate_Cuts_Path",
+        "name": "Policy Rate Path",
+        "type": "macro",
+        "importance_score": 0.55,
+        "confidence": 0.75
+      },
+      {
+        "id": "Geopolitics",
+        "name": "Geopolitics and Supply Chain",
+        "type": "risk",
+        "importance_score": 0.75,
+        "confidence": 0.8
+      },
+      {
+        "id": "Export_Controls",
+        "name": "U.S. Export Controls on Advanced Chips",
+        "type": "policy",
+        "importance_score": 0.7,
+        "confidence": 0.85
+      },
+      {
+        "id": "AI_Spend_Air_Pocket",
+        "name": "AI Spend Air Pocket Risk",
+        "type": "risk",
+        "importance_score": 0.7,
+        "confidence": 0.7
+      },
+      {
+        "id": "CIO_Base",
+        "name": "Base Case (50%)",
+        "type": "scenario",
+        "importance_score": 0.8,
+        "confidence": 0.7
+      },
+      {
+        "id": "CIO_Upside",
+        "name": "Upside Case (20%)",
+        "type": "scenario",
+        "importance_score": 0.5,
+        "confidence": 0.6
+      },
+      {
+        "id": "CIO_Downside",
+        "name": "Downside Case (30%)",
+        "type": "scenario",
+        "importance_score": 0.75,
+        "confidence": 0.7
+      },
+      {
+        "id": "MSFT",
+        "name": "Microsoft",
+        "type": "company",
+        "importance_score": 0.95,
+        "confidence": 0.95
+      },
+      {
+        "id": "NVDA",
+        "name": "NVIDIA",
+        "type": "company",
+        "importance_score": 0.95,
+        "confidence": 0.95
+      },
+      {
+        "id": "GOOGL",
+        "name": "Alphabet",
+        "type": "company",
+        "importance_score": 0.9,
+        "confidence": 0.95
+      },
+      {
+        "id": "AMZN",
+        "name": "Amazon",
+        "type": "company",
+        "importance_score": 0.9,
+        "confidence": 0.95
+      },
+      {
+        "id": "META",
+        "name": "Meta Platforms",
+        "type": "company",
+        "importance_score": 0.85,
+        "confidence": 0.9
+      },
+      {
+        "id": "AVGO",
+        "name": "Broadcom",
+        "type": "company",
+        "importance_score": 0.85,
+        "confidence": 0.9
+      },
+      {
+        "id": "LLY",
+        "name": "Eli Lilly",
+        "type": "company",
+        "importance_score": 0.9,
+        "confidence": 0.9
+      },
+      {
+        "id": "AMD",
+        "name": "Advanced Micro Devices",
+        "type": "company",
+        "importance_score": 0.85,
+        "confidence": 0.9
+      },
+      {
+        "id": "PANW",
+        "name": "Palo Alto Networks",
+        "type": "company",
+        "importance_score": 0.8,
+        "confidence": 0.9
+      },
+      {
+        "id": "CRM",
+        "name": "Salesforce",
+        "type": "company",
+        "importance_score": 0.8,
+        "confidence": 0.9
+      },
+      {
+        "id": "Azure",
+        "name": "Microsoft Azure",
+        "type": "business_unit",
+        "importance_score": 0.8,
+        "confidence": 0.95
+      },
+      {
+        "id": "AWS",
+        "name": "Amazon Web Services",
+        "type": "business_unit",
+        "importance_score": 0.85,
+        "confidence": 0.95
+      },
+      {
+        "id": "GCP",
+        "name": "Google Cloud",
+        "type": "business_unit",
+        "importance_score": 0.8,
+        "confidence": 0.95
+      },
+      {
+        "id": "TSMC",
+        "name": "Taiwan Semiconductor Manufacturing Co.",
+        "type": "company",
+        "importance_score": 0.75,
+        "confidence": 0.9
+      },
+      {
+        "id": "ASML",
+        "name": "ASML Holding",
+        "type": "company",
+        "importance_score": 0.6,
+        "confidence": 0.85
+      },
+      {
+        "id": "LinkedIn",
+        "name": "LinkedIn",
+        "type": "platform",
+        "importance_score": 0.5,
+        "confidence": 0.95
+      },
+      {
+        "id": "X_Twitter",
+        "name": "X (Twitter)",
+        "type": "platform",
+        "importance_score": 0.5,
+        "confidence": 0.95
+      },
+      {
+        "id": "NVIDIA_GTC",
+        "name": "NVIDIA GTC",
+        "type": "conference",
+        "importance_score": 0.7,
+        "confidence": 0.95
+      },
+      {
+        "id": "AWS_reInvent",
+        "name": "AWS re:Invent",
+        "type": "conference",
+        "importance_score": 0.65,
+        "confidence": 0.95
+      },
+      {
+        "id": "MSFT_Build",
+        "name": "Microsoft Build/Ignite",
+        "type": "conference",
+        "importance_score": 0.6,
+        "confidence": 0.95
+      },
+      {
+        "id": "GoogleCloud_Next",
+        "name": "Google Cloud Next",
+        "type": "conference",
+        "importance_score": 0.6,
+        "confidence": 0.95
+      },
+      {
+        "id": "RSA_Conference",
+        "name": "RSA Conference",
+        "type": "conference",
+        "importance_score": 0.5,
+        "confidence": 0.9
+      },
+      {
+        "id": "JPM_Healthcare",
+        "name": "JPMorgan Healthcare Conference",
+        "type": "conference",
+        "importance_score": 0.55,
+        "confidence": 0.9
+      },
+      {
+        "id": "ASCO",
+        "name": "ASCO Annual Meeting",
+        "type": "conference",
+        "importance_score": 0.45,
+        "confidence": 0.9
+      },
+      {
+        "id": "ADA_Conference",
+        "name": "American Diabetes Association Scientific Sessions",
+        "type": "conference",
+        "importance_score": 0.5,
+        "confidence": 0.9
+      },
+      {
+        "id": "Computex",
+        "name": "Computex",
+        "type": "conference",
+        "importance_score": 0.55,
+        "confidence": 0.9
+      },
+      {
+        "id": "OCP_Summit",
+        "name": "Open Compute Project Summit",
+        "type": "conference",
+        "importance_score": 0.45,
+        "confidence": 0.9
+      },
+      {
+        "id": "Satya_Nadella",
+        "name": "Satya Nadella",
+        "type": "person",
+        "importance_score": 0.8,
+        "confidence": 0.95
+      },
+      {
+        "id": "Jensen_Huang",
+        "name": "Jensen Huang",
+        "type": "person",
+        "importance_score": 0.9,
+        "confidence": 0.95
+      },
+      {
+        "id": "Sundar_Pichai",
+        "name": "Sundar Pichai",
+        "type": "person",
+        "importance_score": 0.75,
+        "confidence": 0.95
+      },
+      {
+        "id": "Andy_Jassy",
+        "name": "Andy Jassy",
+        "type": "person",
+        "importance_score": 0.7,
+        "confidence": 0.95
+      },
+      {
+        "id": "Matt_Garman",
+        "name": "Matt Garman",
+        "type": "person",
+        "importance_score": 0.75,
+        "confidence": 0.9
+      },
+      {
+        "id": "Thomas_Kurian",
+        "name": "Thomas Kurian",
+        "type": "person",
+        "importance_score": 0.7,
+        "confidence": 0.95
+      },
+      {
+        "id": "Scott_Guthrie",
+        "name": "Scott Guthrie",
+        "type": "person",
+        "importance_score": 0.65,
+        "confidence": 0.9
+      },
+      {
+        "id": "Mustafa_Suleyman",
+        "name": "Mustafa Suleyman",
+        "type": "person",
+        "importance_score": 0.6,
+        "confidence": 0.85
+      },
+      {
+        "id": "Mark_Zuckerberg",
+        "name": "Mark Zuckerberg",
+        "type": "person",
+        "importance_score": 0.65,
+        "confidence": 0.95
+      },
+      {
+        "id": "Hock_Tan",
+        "name": "Hock Tan",
+        "type": "person",
+        "importance_score": 0.7,
+        "confidence": 0.95
+      },
+      {
+        "id": "David_Ricks",
+        "name": "David Ricks",
+        "type": "person",
+        "importance_score": 0.7,
+        "confidence": 0.95
+      },
+      {
+        "id": "Lisa_Su",
+        "name": "Lisa Su",
+        "type": "person",
+        "importance_score": 0.8,
+        "confidence": 0.95
+      },
+      {
+        "id": "Nikesh_Arora",
+        "name": "Nikesh Arora",
+        "type": "person",
+        "importance_score": 0.6,
+        "confidence": 0.95
+      },
+      {
+        "id": "Marc_Benioff",
+        "name": "Marc Benioff",
+        "type": "person",
+        "importance_score": 0.6,
+        "confidence": 0.95
+      },
+      {
+        "id": "Colette_Kress",
+        "name": "Colette Kress",
+        "type": "person",
+        "importance_score": 0.65,
+        "confidence": 0.95
+      },
+      {
+        "id": "Ruth_Porat",
+        "name": "Ruth Porat",
+        "type": "person",
+        "importance_score": 0.55,
+        "confidence": 0.9
+      },
+      {
+        "id": "CC_Wei",
+        "name": "C.C. Wei",
+        "type": "person",
+        "importance_score": 0.6,
+        "confidence": 0.95
+      },
+      {
+        "id": "Christophe_Fouquet",
+        "name": "Christophe Fouquet",
+        "type": "person",
+        "importance_score": 0.5,
+        "confidence": 0.85
+      }
+    ],
+    "edges": [
+      {
+        "source": "MSFT",
+        "target": "Azure",
+        "relationship_type": "owns",
+        "strength": 0.95
+      },
+      {
+        "source": "AMZN",
+        "target": "AWS",
+        "relationship_type": "owns",
+        "strength": 0.95
+      },
+      {
+        "source": "GOOGL",
+        "target": "GCP",
+        "relationship_type": "owns",
+        "strength": 0.95
+      },
+      {
+        "source": "Azure",
+        "target": "AI_Compute",
+        "relationship_type": "demands",
+        "strength": 0.8
+      },
+      {
+        "source": "AWS",
+        "target": "AI_Compute",
+        "relationship_type": "demands",
+        "strength": 0.8
+      },
+      {
+        "source": "GCP",
+        "target": "AI_Compute",
+        "relationship_type": "demands",
+        "strength": 0.8
+      },
+      {
+        "source": "NVDA",
+        "target": "MSFT",
+        "relationship_type": "supplier_to",
+        "strength": 0.8
+      },
+      {
+        "source": "NVDA",
+        "target": "AMZN",
+        "relationship_type": "supplier_to",
+        "strength": 0.8
+      },
+      {
+        "source": "NVDA",
+        "target": "GOOGL",
+        "relationship_type": "supplier_to",
+        "strength": 0.75
+      },
+      {
+        "source": "NVDA",
+        "target": "META",
+        "relationship_type": "supplier_to",
+        "strength": 0.75
+      },
+      {
+        "source": "AMD",
+        "target": "MSFT",
+        "relationship_type": "partner_with",
+        "strength": 0.65
+      },
+      {
+        "source": "AMD",
+        "target": "AMZN",
+        "relationship_type": "partner_with",
+        "strength": 0.6
+      },
+      {
+        "source": "AMD",
+        "target": "META",
+        "relationship_type": "partner_with",
+        "strength": 0.6
+      },
+      {
+        "source": "AVGO",
+        "target": "AI_Networking",
+        "relationship_type": "supplies",
+        "strength": 0.8
+      },
+      {
+        "source": "AVGO",
+        "target": "Custom_Silicon",
+        "relationship_type": "supplies",
+        "strength": 0.7
+      },
+      {
+        "source": "LLY",
+        "target": "GLP1_Metabolic",
+        "relationship_type": "leader_in",
+        "strength": 0.85
+      },
+      {
+        "source": "PANW",
+        "target": "Cybersecurity_Consolidation",
+        "relationship_type": "benefits_from",
+        "strength": 0.75
+      },
+      {
+        "source": "CRM",
+        "target": "Enterprise_Cloud_Software",
+        "relationship_type": "leader_in",
+        "strength": 0.7
+      },
+      {
+        "source": "Export_Controls",
+        "target": "NVDA",
+        "relationship_type": "constrains",
+        "strength": 0.65
+      },
+      {
+        "source": "Export_Controls",
+        "target": "AMD",
+        "relationship_type": "constrains",
+        "strength": 0.6
+      },
+      {
+        "source": "Geopolitics",
+        "target": "TSMC",
+        "relationship_type": "risk_to",
+        "strength": 0.7
+      },
+      {
+        "source": "Geopolitics",
+        "target": "NVDA",
+        "relationship_type": "indirect_risk_to",
+        "strength": 0.6
+      },
+      {
+        "source": "Geopolitics",
+        "target": "AMD",
+        "relationship_type": "indirect_risk_to",
+        "strength": 0.6
+      },
+      {
+        "source": "AI_Spend_Air_Pocket",
+        "target": "NVDA",
+        "relationship_type": "downside_risk_for",
+        "strength": 0.6
+      },
+      {
+        "source": "AI_Spend_Air_Pocket",
+        "target": "AMD",
+        "relationship_type": "downside_risk_for",
+        "strength": 0.55
+      },
+      {
+        "source": "AI_Spend_Air_Pocket",
+        "target": "AVGO",
+        "relationship_type": "downside_risk_for",
+        "strength": 0.5
+      },
+      {
+        "source": "AI_Cloud_Capex_Cycle",
+        "target": "DataCenterCapex",
+        "relationship_type": "drives",
+        "strength": 0.9
+      },
+      {
+        "source": "DataCenterCapex",
+        "target": "NVDA",
+        "relationship_type": "benefits",
+        "strength": 0.85
+      },
+      {
+        "source": "DataCenterCapex",
+        "target": "AMD",
+        "relationship_type": "benefits",
+        "strength": 0.75
+      },
+      {
+        "source": "DataCenterCapex",
+        "target": "AVGO",
+        "relationship_type": "benefits",
+        "strength": 0.7
+      },
+      {
+        "source": "Inflation_Trend",
+        "target": "SPX",
+        "relationship_type": "affects_multiple",
+        "strength": 0.7
+      },
+      {
+        "source": "Credit_Spreads",
+        "target": "PutSpreads",
+        "relationship_type": "increase_budget_trigger",
+        "strength": 0.7
+      },
+      {
+        "source": "ISM_PMI",
+        "target": "PutSpreads",
+        "relationship_type": "increase_budget_trigger",
+        "strength": 0.6
+      },
+      {
+        "source": "Unemployment_Rate",
+        "target": "PutSpreads",
+        "relationship_type": "increase_budget_trigger",
+        "strength": 0.6
+      },
+      {
+        "source": "QualityFactor",
+        "target": "SPY",
+        "relationship_type": "tilt_within",
+        "strength": 0.6
+      },
+      {
+        "source": "EqualWeightExposure",
+        "target": "SPY",
+        "relationship_type": "complements",
+        "strength": 0.5
+      },
+      {
+        "source": "Satya_Nadella",
+        "target": "MSFT",
+        "relationship_type": "leads",
+        "strength": 0.95
+      },
+      {
+        "source": "Jensen_Huang",
+        "target": "NVDA",
+        "relationship_type": "leads",
+        "strength": 0.95
+      },
+      {
+        "source": "Lisa_Su",
+        "target": "AMD",
+        "relationship_type": "leads",
+        "strength": 0.95
+      },
+      {
+        "source": "David_Ricks",
+        "target": "LLY",
+        "relationship_type": "leads",
+        "strength": 0.9
+      },
+      {
+        "source": "Hock_Tan",
+        "target": "AVGO",
+        "relationship_type": "leads",
+        "strength": 0.9
+      },
+      {
+        "source": "Nikesh_Arora",
+        "target": "PANW",
+        "relationship_type": "leads",
+        "strength": 0.9
+      },
+      {
+        "source": "Marc_Benioff",
+        "target": "CRM",
+        "relationship_type": "leads",
+        "strength": 0.9
+      },
+      {
+        "source": "Sundar_Pichai",
+        "target": "GOOGL",
+        "relationship_type": "leads",
+        "strength": 0.9
+      },
+      {
+        "source": "Andy_Jassy",
+        "target": "AMZN",
+        "relationship_type": "leads",
+        "strength": 0.9
+      },
+      {
+        "source": "Matt_Garman",
+        "target": "AWS",
+        "relationship_type": "leads",
+        "strength": 0.9
+      },
+      {
+        "source": "Thomas_Kurian",
+        "target": "GCP",
+        "relationship_type": "leads",
+        "strength": 0.9
+      },
+      {
+        "source": "TSMC",
+        "target": "NVDA",
+        "relationship_type": "manufactures_for",
+        "strength": 0.85
+      },
+      {
+        "source": "TSMC",
+        "target": "AMD",
+        "relationship_type": "manufactures_for",
+        "strength": 0.85
+      },
+      {
+        "source": "ASML",
+        "target": "TSMC",
+        "relationship_type": "supplies",
+        "strength": 0.8
+      },
+      {
+        "source": "NVIDIA_GTC",
+        "target": "NVDA",
+        "relationship_type": "showcases",
+        "strength": 0.9
+      },
+      {
+        "source": "AWS_reInvent",
+        "target": "AWS",
+        "relationship_type": "showcases",
+        "strength": 0.85
+      },
+      {
+        "source": "MSFT_Build",
+        "target": "Azure",
+        "relationship_type": "showcases",
+        "strength": 0.8
+      },
+      {
+        "source": "GoogleCloud_Next",
+        "target": "GCP",
+        "relationship_type": "showcases",
+        "strength": 0.8
+      },
+      {
+        "source": "LinkedIn",
+        "target": "Satya_Nadella",
+        "relationship_type": "active_on",
+        "strength": 0.8
+      },
+      {
+        "source": "X_Twitter",
+        "target": "Marc_Benioff",
+        "relationship_type": "active_on",
+        "strength": 0.75
+      },
+      {
+        "source": "X_Twitter",
+        "target": "Lisa_Su",
+        "relationship_type": "active_on",
+        "strength": 0.8
+      },
+      {
+        "source": "X_Twitter",
+        "target": "Nikesh_Arora",
+        "relationship_type": "active_on",
+        "strength": 0.6
+      },
+      {
+        "source": "CIO_Base",
+        "target": "SPX",
+        "relationship_type": "implies_return_range",
+        "strength": 0.7
+      },
+      {
+        "source": "CIO_Upside",
+        "target": "SPX",
+        "relationship_type": "implies_return_range",
+        "strength": 0.6
+      },
+      {
+        "source": "CIO_Downside",
+        "target": "SPX",
+        "relationship_type": "implies_return_range",
+        "strength": 0.65
+      }
+    ],
+    "metrics": {
+      "nodes_count": 74,
+      "edges_count": 61,
+      "density": 0.011292114031840059,
+      "average_clustering": 0.014134589134589134,
+      "centrality_measures": {
+        "degree_centrality": [
+          [
+            "NVDA",
+            0.1506849315068493
+          ],
+          [
+            "AMD",
+            0.1232876712328767
+          ],
+          [
+            "AVGO",
+            0.0684931506849315
+          ],
+          [
+            "SPX",
+            0.0547945205479452
+          ],
+          [
+            "DataCenterCapex",
+            0.0547945205479452
+          ]
+        ],
+        "betweenness_centrality": [
+          [
+            "NVDA",
+            0.009836377473363776
+          ],
+          [
+            "AMD",
+            0.006145357686453576
+          ],
+          [
+            "MSFT",
+            0.004242770167427701
+          ],
+          [
+            "AMZN",
+            0.0038622526636225268
+          ],
+          [
+            "GOOGL",
+            0.0027397260273972603
+          ]
+        ],
+        "closeness_centrality": [
+          [
+            "AI_Compute",
+            0.12634971796937952
+          ],
+          [
+            "MSFT",
+            0.10273972602739725
+          ],
+          [
+            "NVDA",
+            0.10087173100871731
+          ],
+          [
+            "AMZN",
+            0.0958904109589041
+          ],
+          [
+            "AMD",
+            0.09246575342465753
+          ]
+        ]
+      }
+    }
+  },
+  "networking_plan": "Below is a targeted, OSINT-driven networking plan to systematically surface timely, decision-useful signals across AI/cloud capex, semis/networking/custom silicon, hyperscaler roadmaps, cybersecurity consolidation, and GLP-1 healthcare innovation. The plan blends LinkedIn/X engagement, conference fieldwork, and structured information capture to inform portfolio tilts, hedging cadence, and risk monitoring.\n\n1) Specific networking action plan\nObjectives\n- Map the AI/cloud capex stack end-to-end: compute (GPUs/ASICs), networking/optics, foundry/equipment capacity, hyperscaler buying behavior, enterprise AI adoption, and potential AI-spend air pocket.\n- Add a healthcare stream focused on GLP-1 manufacturing capacity, safety data cadence, and payer dynamics.\n- Capture early warning signals for hedge budget dial-up/down: credit spreads, ISM PMI, unemployment, pricing/lead times/utilization in semis/networking.\n\nCoverage tracks and who to target\n- Hyperscalers and platforms: Satya Nadella, Scott Guthrie; Andy Jassy, Matt Garman; Sundar Pichai, Thomas Kurian; Ruth Porat; Mustafa Suleyman; Mark Zuckerberg. Priority for product/infra lieutenants and IR.\n- Semis, networking, foundry, equipment: Jensen Huang, Colette Kress; Lisa Su; Hock Tan; C.C. Wei; Christophe Fouquet. Add second layer: data center optics, Ethernet/IB vendors, board partners, memory suppliers.\n- Cybersecurity and enterprise software: Nikesh Arora (PANW), Marc Benioff (CRM), key PM/field CTOs and M&A/Corp Dev.\n- Healthcare GLP-1: David Ricks (LLY) and clinical/manufacturing leadership; KOLs tied to ASCO/ADA; CDMO capacity contacts.\n\nQuarterly milestones and KPIs\n- Q1: Build a 150-person curated network across the tracks; secure 15+ 1:1s; publish 8 short LinkedIn notes and 2 deep-dive briefs; 3 onsite conference meetings per event; 20% reply rate to targeted outreach.\n- Q2: Host two virtual roundtables (AI infra; GLP-1 supply chain); lift hit rate to 25%; add 5 trusted “channel check” sources (VARs, ISVs, optics vendors).\n- Q3: Establish quarterly executive brief cadence with at least 6 senior contacts; achieve 30% of signals arriving pre-earnings.\n\nWeekly operating cadence\n- Monday: Update “Signals Dashboard” (utilization, lead times, pricing, hiring velocity, credit spreads, ISM, unemployment). Post 1 OSINT clip on LinkedIn.\n- Tuesday: Targeted outreach (10–15 invites/InMails); comment on 10 executive/PM posts with value-add insights.\n- Wednesday: 2 expert calls/DMs; draft a 300–500 word market microstructure note (AI capex/GLP-1) on LinkedIn.\n- Thursday: Side-channel checks (partners/VARs/optics suppliers); prep event briefings.\n- Friday: Synthesize weekly signals into a 1-pager; queue follow-ups.\n\n2) LinkedIn connection strategies\nProfile and content positioning\n- Headline: Your investing focus and why people should talk with you (AI/cloud infra, semis, healthcare innovation, risk signals).\n- Featured: “AI/Cloud Capex Tracker,” “GLP-1 Capacity Tracker,” “Cybersecurity Consolidation Map.”\n- Content pillars: Post-earnings takeaways; conference micro-notes; hiring/lead-time trackers; policy/export-control watch; GLP-1 manufacturing milestones.\n\nTargeting and lists\n- Build Sales Navigator lists by function: IR, product/infra VPs, supply chain/procurement, field CTOs, ecosystem/partner leads, clinical/manufacturing leads (LLY).\n- Boolean searches: “GPU capacity” OR “accelerator” OR “InfiniBand” OR “EUV” OR “N3/N2” OR “optics/400G/800G,” “custom silicon/ASIC,” “Copilot/Gemini/Bedrock,” “GLP-1 fill-finish,” “CDMO,” “platform consolidation.”\n- Join groups/newsletters: Open Compute, Cloud Native, AI infrastructure, Semiconductor, Healthcare manufacturing/CMC forums.\n\nWarm outreach sequencing\n- Step 1 (comment): Offer a specific, non-generic insight tied to their post or talk. Example: “Your note on Ethernet AI fabrics—are you seeing 800G ZR adoption bottlenecked by Coherent DSP supply or module assembly yield?”\n- Step 2 (invite, <300 chars): “Following your GTC remarks on accelerator supply chains. I publish a weekly AI Capex Tracker read by infra PMs. Would value a 15-min chat to compare notes on optics vs. power bottlenecks.”\n- Step 3 (InMail): Share a 1-page brief with two charts and a specific question; propose two time slots.\n- Step 4 (mutual intro): Identify shared connections for soft intro after any engagement signal (like/comment/reply).\n\nCold outreach examples by persona\n- Colette Kress: “CFO-to-investor dialogue: triangulating GPU supply, lead times, and channel inventory. I maintain a simple tracker of utilization, optics availability, and power/cooling. Happy to share—curious what signals you watch to gauge digestion risk.”\n- Scott Guthrie: “Tracking Azure AI attach, reserved instances vs. on-demand GPU mix, and Copilot NDR. Would love your view on where inference optimization is moving the cost curve fastest.”\n- Matt Garman: “Comparing AWS mix of accelerators vs. EFAI workloads and Nitro/custom silicon momentum. Quick 15-min to trade notes on customer migration patterns?”\n- Thomas Kurian: “Observing GCP’s enterprise AI adoption via partner certifications and hiring velocity. Are you seeing sector-specific momentum where Vertex AI plus data sovereignty wins?”\n- Hock Tan: “Custom silicon engagements—how sticky are design wins vs. merchant accelerators in 2025–26? I track Ethernet 800G/1.6T demand vs. switch silicon availability.”\n- C.C. Wei: “Cross-checking N3/N2 ramp, CoWoS capacity, and geographic diversification signals under export controls. I’d appreciate 10 minutes on how customers are sequencing tape-outs.”\n\nRelationship hygiene\n- Keep a light, helpful ratio: 3 value interactions for every 1 ask.\n- Capture “What they care about” and “How to help” fields in CRM to enable consistent, relevant follow-ups.\n- Quarterly appreciation notes with a personalized insight or lead (conference session tip, candidate referral, relevant data point).\n\n3) Industry event recommendations and field plan\nPriority events and why\n- NVIDIA GTC: Roadmaps for accelerators, networking, and software stacks; prime venue for signals on supply, pricing, and inference trends.\n- AWS re:Invent: Capacity signaling, AI services attach, custom silicon (Trainium/Inferentia) direction; partner ecosystem channel checks.\n- Microsoft Build/Ignite: Azure AI attach, Copilot adoption, enterprise workload migration; infra sessions reveal deployment bottlenecks.\n- Google Cloud Next: Capex outlook, AI platform updates, industry verticals; partner certifications and case studies as adoption proxies.\n- Open Compute Project Summit: Practical signals on data center designs, power/cooling, Ethernet vs. IB momentum, optics constraints.\n- Computex: Semis/networking supply chain, board partners, memory vendors; informal pricing chatter.\n- RSA Conference: Cybersecurity consolidation, platform strategy, SASE/XDR positioning; field pipeline quality.\n- JPMorgan Healthcare Conference; ASCO; ADA Scientific Sessions: GLP-1 efficacy/safety cadence, manufacturing scale-up, payer perspectives.\n\nPre-event prep\n- Build a 1-page brief per event: top 10 sessions, 15 targets (name, role, why), 5 key questions, current thesis.\n- Request 10 short meetings 2–3 weeks ahead via LinkedIn and event apps; offer your one-pager in exchange for 10 minutes at the expo or coffee.\n- Schedule ecosystem side-events: partner meetups, analyst tracks, solution showcases; scan for private but open briefings.\n\nOnsite tactics\n- Prioritize expo floor for vendor channel checks: optics, PSU, liquid cooling, memory, CDMOs. Ask about lead times, pricing moves, utilization, cancellation rates, and mix shift.\n- Attend product breakouts over keynotes for richer signals; live-note salient metrics.\n- Capture verbatim quotes and “directional” color; tag risk/opportunity (e.g., “800G module yields improving,” “AI-spend digestion in Q2–Q3 at Tier-2 CSPs”).\n\nPost-event follow-up\n- Within 48 hours: Send thank-you notes with a timestamped summary and a single follow-up question. Offer to share your consolidated notes.\n- Publish a 500-word LinkedIn “What moved my base/upside/downside case” post; tag participants appropriately.\n\n4) Relationship building timeline\nDays 0–30: Mapping and first value\n- Curate the top 150 contacts; engage weekly with 2–3 posts, 15 targeted invites, and 5 short calls.\n- Ship two 1-pagers: “AI/Cloud Capex Watch” and “GLP-1 Capacity/Regulatory Watch.”\n- Log baseline signals for utilization/lead times/pricing; set alert triggers.\n\nDays 31–60: Warmth and specificity\n- Convert 10+ contacts into recurring sources with tailored check-ins.\n- Coordinate at least one event meet-up; offer intros among your contacts who could benefit from knowing each other.\n- Share a short slide on “AI-spend air pocket risk scenarios and early indicators.”\n\nDays 61–90: Reciprocity and access\n- Host a small virtual roundtable (6–8 people) on “Networking bottlenecks: optics vs. power vs. cooling.”\n- Co-create something with one senior contact (joint note, fireside chat, or Q&A).\n- Ask carefully for directional input ahead of earnings (ethically within public info boundaries).\n\nDays 90–180: Institutionalize\n- Move to quarterly briefings with 6+ senior contacts; create a closed distribution list for your concise signal updates.\n- Offer practical help: recruiting tipoffs, partner leads, or data points that save them time.\n\n5) Information gathering techniques and approaches\nEthical guardrails\n- Only use publicly available information and voluntary insights. Do not solicit or accept material non-public information (MNPI).\n\nOSINT streams and what to extract\n- Earnings calls, investor days, 8-Ks: Capex run-rates, utilization, mix shifts, pricing/discounting, lead times, cancellation rates, backlog, attach metrics, margin commentary, regional exposure.\n- Job postings and hiring velocity: Keywords indicating product ramps (e.g., “CoWoS,” “EUV High-NA,” “800G/1.6T,” “InfiniBand,” “liquid cooling,” “GLP-1 fill-finish,” “CMC,” “pharmacovigilance”).\n- Partner ecosystems: AWS/GCP/Azure marketplace listings, partner badges/cert counts, OCP project contributions, RSA sponsor tiers as budget proxies.\n- Supply chain checks: Optics vendors, PSU/cooling, memory/packaging, board partners; track lead times and price moves.\n- Social signals:\n  - LinkedIn: Engineer/PM posts, demo videos, certification announcements, team expansions, customer wins.\n  - X (Twitter): Executive threads, product teases, real-time conference commentary; maintain curated Lists per theme (AI Infra, Optics, Foundry, Cloud, Cyber, GLP-1).\n- Regulatory/policy watch: U.S. export control updates on advanced chips; read-through to TSMC and customer allocation; monitor BIS updates and major press releases.\n- Macro risk triggers: Track credit spreads (e.g., CDX IG/HY), ISM Manufacturing PMI thresholds, unemployment prints; link to your dynamic hedge budget rules.\n- Alt indicators: Data center REIT commentary (power/capex constraints), utility interconnection queues, campus build-outs, public procurement notices, conference session abstracts.\n\nSignal tracker and CRM\n- Build a lightweight CRM with fields: Contact, Org, Role, Topic, Reliability Score (1–5), Freshness (days), Key Insight, Follow-up Date, Next Ask, How to Help.\n- Dashboard metrics to update weekly: GPU/ASIC availability; optics module lead times; Ethernet vs. IB momentum; CoWoS capacity; High-NA EUV installs; hyperscaler capex commentary; Copilot/Bedrock/Gemini attach; GLP-1 manufacturing milestones and safety data cadence; cybersecurity consolidation pipelines.\n\nConversation starters aligned to key insights\n- AI capex and digestion: “Are you seeing a pause in orders at Tier-2 CSPs, or is demand simply shifting toward inference and optimized serving?”\n- Networking bottlenecks: “Where’s the real friction—800G optics yields, switch silicon availability, or data center power/cooling?”\n- Export controls and supply chain: “How are customers adapting to advanced-node constraints—mix-shift to N4/N5, alternative packaging, or regional diversification?”\n- Custom silicon vs. merchant: “What’s the 2025–26 split you’re seeing between custom accelerators and merchant GPUs for top workloads?”\n- Enterprise AI adoption: “Which patterns drive fastest payback—contact center, code assist, analytics augmentation—and what are you seeing on attach/consumption?”\n- Cybersecurity consolidation: “What tipping point convinces customers to consolidate—agent fatigue, platform ROI, or SASE/XDR integration wins?”\n- GLP-1 capacity: “What’s the gating factor in scale-up—drug substance, fill-finish, devices/pen assembly, or cold-chain?”\n\nPeople to prioritize and why\n- Jensen Huang; Colette Kress (NVDA): Supply/pricing posture, channel inventory, roadmap cadence.\n- Lisa Su (AMD): MI300/MI325 adoption, pricing strategy vs. NVDA, packaging capacity.\n- Satya Nadella; Scott Guthrie (MSFT): Azure AI attach, Copilot adoption, capex trajectory.\n- Mustafa Suleyman (MSFT): Product direction and safety/trust posture for enterprise AI.\n- Andy Jassy; Matt Garman (AWS): Accelerator mix, Bedrock/AI services, customer migration trends.\n- Sundar Pichai; Thomas Kurian; Ruth Porat (GOOGL): Capex plans, AI infra priorities, enterprise momentum.\n- Hock Tan (AVGO): Custom silicon engagements, networking/optics supply signals.\n- C.C. Wei (TSMC); Christophe Fouquet (ASML): Node/packaging capacity, High-NA EUV timelines, geopolitical constraints.\n- David Ricks (LLY): GLP-1 capacity expansion, safety/label updates; watch CDMO partnerships.\n- Nikesh Arora (PANW); Marc Benioff (CRM): Consolidation economics and enterprise AI augmentation adoption.\n\nEvent-specific micro-tactics\n- GTC/Computex/OCP: Visit optics vendors first; ask about 800G/1.6T trajectory, yields, pricing; confirm any shifts from IB to Ethernet for AI.\n- re:Invent/Build/Next: Hit partner showcases; track certifications, marketplace launches, consumption incentives; ask field teams about attach/expansion and budget scrutiny.\n- RSA: Ask about rip-and-replace cycles, consolidation savings realized, and integration timelines.\n- JPM/ASCO/ADA: Probe GLP-1 supply steps, safety readouts, payer coverage; look for device/pen bottlenecks.\n\nRisk-monitoring tie-in to networking\n- Predefine hedge triggers and assign owners to collect inputs from contacts and public sources: e.g., if ISM < 48 with HY spreads +75 bps in 4 weeks, increase collars/put spreads; if utilization/lead times fall sequentially across two suppliers, raise hedge budget temporarily.\n- Use “breadth of earnings beats” tracked across equal-weight indices to validate diversification tilts.\n\nExecution notes\n- Keep interactions short, specific, and useful; offer something first.\n- Time outreach around moments when principals are active: immediately post-earnings, after keynote sessions, or when they publish long-form posts.\n- Maintain strict compliance posture: no MNPI, no pressure; synthesize public insights and voluntary perspectives only.\n\nIf you want, I can generate an initial 150-contact target list with role tags, a first-month content calendar, and a one-page signal dashboard template you can use to run the weekly cadence.",
+  "summary": {
+    "total_entities": 74,
+    "total_relationships": 61,
+    "networking_opportunities": 15,
+    "key_insights_count": 10
+  }
+}

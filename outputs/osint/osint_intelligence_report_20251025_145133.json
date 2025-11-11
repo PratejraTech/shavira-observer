@@ -1,0 +1,3531 @@
+{
+  "timestamp": "2025-10-25T14:51:33.466754",
+  "osint_intelligence": {
+    "knowledge_graph_nodes": [
+      {
+        "id": "SP500",
+        "name": "S&P 500 Index",
+        "type": "index",
+        "description": "Broad U.S. equity benchmark; valuation above long-term averages; sensitive to rates and macro surprises.",
+        "importance_score": 0.95,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Public market data",
+          "Index provider materials"
+        ]
+      },
+      {
+        "id": "SPY",
+        "name": "SPDR S&P 500 ETF Trust (SPY)",
+        "type": "etf",
+        "description": "ETF tracking the S&P 500; used for core beta exposure and index options overlay.",
+        "importance_score": 0.78,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "State Street Global Advisors materials"
+        ]
+      },
+      {
+        "id": "VOO",
+        "name": "Vanguard S&P 500 ETF (VOO)",
+        "type": "etf",
+        "description": "Low-cost S&P 500 ETF; candidate for core exposure.",
+        "importance_score": 0.75,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Vanguard fund materials"
+        ]
+      },
+      {
+        "id": "UST_2_5Y",
+        "name": "U.S. Treasuries (2–5 year)",
+        "type": "fixed_income",
+        "description": "High-grade bonds for defensive ballast and rate hedging.",
+        "importance_score": 0.6,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Treasury market data"
+        ]
+      },
+      {
+        "id": "UST_7_10Y",
+        "name": "U.S. Treasuries (7–10 year)",
+        "type": "fixed_income",
+        "description": "Duration extension hedge considered if growth slows and rates fall.",
+        "importance_score": 0.45,
+        "confidence": 0.9,
+        "sources": [
+          "User Investment Analysis Oct 2024"
+        ]
+      },
+      {
+        "id": "TIPS",
+        "name": "Treasury Inflation-Protected Securities (TIPS)",
+        "type": "fixed_income",
+        "description": "Inflation-hedging bond sleeve as portfolio ballast.",
+        "importance_score": 0.62,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Treasury materials"
+        ]
+      },
+      {
+        "id": "GOLD",
+        "name": "Gold",
+        "type": "commodity",
+        "description": "Diversifier against macro shocks and inflation tails.",
+        "importance_score": 0.45,
+        "confidence": 0.9,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Historical asset allocation literature"
+        ]
+      },
+      {
+        "id": "TBILLS",
+        "name": "Cash/T-Bills (dry powder)",
+        "type": "cash",
+        "description": "Liquidity reserve for tactical adds during pullbacks.",
+        "importance_score": 0.5,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024"
+        ]
+      },
+      {
+        "id": "QUALITY_FACTOR",
+        "name": "Quality Factor",
+        "type": "factor",
+        "description": "Portfolio tilt emphasizing profitability and balance-sheet strength.",
+        "importance_score": 0.7,
+        "confidence": 0.9,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Factor investing literature"
+        ]
+      },
+      {
+        "id": "MIN_VOL_FACTOR",
+        "name": "Minimum Volatility Factor",
+        "type": "factor",
+        "description": "Shock absorber sleeve to cushion drawdowns.",
+        "importance_score": 0.5,
+        "confidence": 0.9,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Factor ETF literature"
+        ]
+      },
+      {
+        "id": "OPTIONS_OVERLAY",
+        "name": "Index Options Overlay",
+        "type": "strategy",
+        "description": "Systematic protective put spreads or collars on SPY/VOO; rolled quarterly; 50–70% coverage of core notional.",
+        "importance_score": 0.8,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Cboe options education"
+        ]
+      },
+      {
+        "id": "PROTECTIVE_PUT_SPREAD",
+        "name": "Protective Put Spread",
+        "type": "derivative",
+        "description": "3–6 month 5–10% OTM put spread to cap downside.",
+        "importance_score": 0.52,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Options strategy primers"
+        ]
+      },
+      {
+        "id": "COLLAR",
+        "name": "Collar",
+        "type": "derivative",
+        "description": "OTM put financed with covered call when volatility is rich.",
+        "importance_score": 0.5,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Options strategy primers"
+        ]
+      },
+      {
+        "id": "COVERED_CALLS",
+        "name": "Covered Calls",
+        "type": "derivative",
+        "description": "Calls written against index or single-name holdings to finance downside hedges.",
+        "importance_score": 0.4,
+        "confidence": 0.9,
+        "sources": [
+          "User Investment Analysis Oct 2024"
+        ]
+      },
+      {
+        "id": "TAIL_RISK_PUT_SPREAD",
+        "name": "Tail-Risk Put Spread",
+        "type": "derivative",
+        "description": "Additional downside protection into known event windows.",
+        "importance_score": 0.35,
+        "confidence": 0.85,
+        "sources": [
+          "User Investment Analysis Oct 2024"
+        ]
+      },
+      {
+        "id": "TECHNOLOGY",
+        "name": "Technology Sector",
+        "type": "industry",
+        "description": "AI, cloud, software, semiconductors drive growth.",
+        "importance_score": 0.9,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Sector research"
+        ]
+      },
+      {
+        "id": "HEALTHCARE",
+        "name": "Healthcare Sector",
+        "type": "industry",
+        "description": "GLP-1 obesity/diabetes therapies as secular driver.",
+        "importance_score": 0.7,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024"
+        ]
+      },
+      {
+        "id": "FIN_SERVICES",
+        "name": "Financial Services Sector",
+        "type": "industry",
+        "description": "Digital payments penetration and cross-border travel recovery support volumes.",
+        "importance_score": 0.6,
+        "confidence": 0.9,
+        "sources": [
+          "User Investment Analysis Oct 2024"
+        ]
+      },
+      {
+        "id": "SEMICONDUCTORS",
+        "name": "Semiconductor Industry",
+        "type": "industry",
+        "description": "AI chips, memory (HBM), packaging, and WFE cycle are key.",
+        "importance_score": 0.8,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Industry reports"
+        ]
+      },
+      {
+        "id": "AI_INFRASTRUCTURE",
+        "name": "AI Infrastructure Build-out",
+        "type": "trend",
+        "description": "Datacenter capex for GPUs, networking, and power to support AI workloads.",
+        "importance_score": 0.95,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Hyperscaler capex disclosures 2023–2024"
+        ]
+      },
+      {
+        "id": "ON_DEVICE_AI",
+        "name": "On-Device AI",
+        "type": "trend",
+        "description": "Edge devices integrating AI accelerators and copilots; potential PC/smartphone refresh.",
+        "importance_score": 0.55,
+        "confidence": 0.8,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "OEM announcements 2023–2024"
+        ]
+      },
+      {
+        "id": "CLOUD_COMPUTING",
+        "name": "Cloud Computing",
+        "type": "trend",
+        "description": "Public cloud growth with AI services; margin inflection at scale.",
+        "importance_score": 0.85,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Hyperscaler earnings 2023–2024"
+        ]
+      },
+      {
+        "id": "WORKFLOW_AUTOMATION",
+        "name": "Workflow Automation",
+        "type": "trend",
+        "description": "Enterprise automation and AI copilots to boost productivity.",
+        "importance_score": 0.75,
+        "confidence": 0.9,
+        "sources": [
+          "User Investment Analysis Oct 2024"
+        ]
+      },
+      {
+        "id": "CYBERSECURITY",
+        "name": "Cybersecurity",
+        "type": "trend",
+        "description": "Durable enterprise spend priority; complements automation.",
+        "importance_score": 0.6,
+        "confidence": 0.85,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Industry surveys"
+        ]
+      },
+      {
+        "id": "DIGITAL_PAYMENTS",
+        "name": "Digital Payments",
+        "type": "trend",
+        "description": "Secular shift from cash to card and digital; new flows and B2B opportunities.",
+        "importance_score": 0.7,
+        "confidence": 0.9,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Payments industry reports"
+        ]
+      },
+      {
+        "id": "CROSS_BORDER_TRAVEL",
+        "name": "Cross-Border Travel",
+        "type": "trend",
+        "description": "Recovery supports high-margin cross-border payment volumes.",
+        "importance_score": 0.55,
+        "confidence": 0.85,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Travel and airline checkpoint data"
+        ]
+      },
+      {
+        "id": "GLP1_THERAPIES",
+        "name": "GLP-1 Obesity/Diabetes Therapies",
+        "type": "trend",
+        "description": "Secular demand for obesity/diabetes treatments; capacity expansions ongoing.",
+        "importance_score": 0.85,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Pharma earnings and Rx data"
+        ]
+      },
+      {
+        "id": "HBM_PACKAGING",
+        "name": "HBM Advanced Packaging",
+        "type": "trend",
+        "description": "High Bandwidth Memory packaging critical to AI accelerator performance; supply constraints notable.",
+        "importance_score": 0.65,
+        "confidence": 0.9,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Memory vendor disclosures 2023–2024"
+        ]
+      },
+      {
+        "id": "WAFER_FAB_EQUIPMENT",
+        "name": "Wafer Fab Equipment (WFE)",
+        "type": "trend",
+        "description": "Equipment cycle supported by AI nodes and advanced packaging investments.",
+        "importance_score": 0.65,
+        "confidence": 0.9,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Semi industry data"
+        ]
+      },
+      {
+        "id": "CUSTOM_SILICON",
+        "name": "Custom Silicon",
+        "type": "trend",
+        "description": "ASIC and semi-custom chips by cloud and networking players to optimize AI workloads.",
+        "importance_score": 0.6,
+        "confidence": 0.85,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Hyperscaler announcements"
+        ]
+      },
+      {
+        "id": "NETWORKING_TREND",
+        "name": "High-Speed Networking",
+        "type": "trend",
+        "description": "Ethernet/InfiniBand switches and interconnects scaling for AI clusters.",
+        "importance_score": 0.6,
+        "confidence": 0.9,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Vendor roadmaps"
+        ]
+      },
+      {
+        "id": "RATES",
+        "name": "Higher-for-Longer Rates",
+        "type": "macro",
+        "description": "Potential multiple compression and financing costs; key downside risk.",
+        "importance_score": 0.8,
+        "confidence": 0.9,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Fed communications 2023–2024"
+        ]
+      },
+      {
+        "id": "INFLATION",
+        "name": "Inflation",
+        "type": "macro",
+        "description": "Benign inflation enables multiple expansion; surprises hedge with TIPS.",
+        "importance_score": 0.7,
+        "confidence": 0.9,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "CPI/PCE data"
+        ]
+      },
+      {
+        "id": "EARNINGS_RECESSION",
+        "name": "Earnings Recession",
+        "type": "macro",
+        "description": "Downside risk if growth stalls or margins compress.",
+        "importance_score": 0.65,
+        "confidence": 0.85,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Consensus earnings data"
+        ]
+      },
+      {
+        "id": "REGULATORY_RISK",
+        "name": "Regulatory/Antitrust Risk",
+        "type": "macro",
+        "description": "Ongoing scrutiny of megacaps (privacy, competition, AI safety).",
+        "importance_score": 0.65,
+        "confidence": 0.9,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Regulatory filings and press"
+        ]
+      },
+      {
+        "id": "US_CONSUMER",
+        "name": "U.S. Consumer Resilience",
+        "type": "macro",
+        "description": "Supports revenue growth across retail, ads, and payments.",
+        "importance_score": 0.55,
+        "confidence": 0.85,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Retail sales data"
+        ]
+      },
+      {
+        "id": "MSFT",
+        "name": "Microsoft (MSFT)",
+        "type": "company",
+        "description": "AI platform leverage across Azure, Copilot; exceptional balance sheet; pricing power.",
+        "importance_score": 0.95,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Microsoft filings and earnings"
+        ]
+      },
+      {
+        "id": "NVDA",
+        "name": "NVIDIA (NVDA)",
+        "type": "company",
+        "description": "Leader in accelerated compute; expanding networking and software; watch AI capex digestion.",
+        "importance_score": 0.95,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "NVIDIA filings and earnings"
+        ]
+      },
+      {
+        "id": "AMZN",
+        "name": "Amazon (AMZN)",
+        "type": "company",
+        "description": "AWS re-acceleration with AI; retail margin expansion via logistics and ads.",
+        "importance_score": 0.92,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Amazon filings and earnings"
+        ]
+      },
+      {
+        "id": "GOOGL",
+        "name": "Alphabet (GOOGL)",
+        "type": "company",
+        "description": "Search/YouTube cash engines; AI-enhanced products; Cloud profitability inflecting.",
+        "importance_score": 0.9,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Alphabet filings and earnings"
+        ]
+      },
+      {
+        "id": "META",
+        "name": "Meta Platforms (META)",
+        "type": "company",
+        "description": "Strong ad ROI; Reels monetization and AI targeting; Reality Labs a swing factor.",
+        "importance_score": 0.88,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Meta filings and earnings"
+        ]
+      },
+      {
+        "id": "AVGO",
+        "name": "Broadcom (AVGO)",
+        "type": "company",
+        "description": "AI custom silicon, networking, and infrastructure software drive growth; integration execution key.",
+        "importance_score": 0.85,
+        "confidence": 0.9,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Broadcom filings and earnings"
+        ]
+      },
+      {
+        "id": "LLY",
+        "name": "Eli Lilly (LLY)",
+        "type": "company",
+        "description": "GLP-1 leadership (obesity/diabetes) with capacity expansions; rich valuation backed by secular demand.",
+        "importance_score": 0.86,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Eli Lilly filings and earnings"
+        ]
+      },
+      {
+        "id": "NOW",
+        "name": "ServiceNow (NOW)",
+        "type": "company",
+        "description": "Workflow automation platform; AI copilots embedded; strong net retention.",
+        "importance_score": 0.82,
+        "confidence": 0.9,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "ServiceNow filings and earnings"
+        ]
+      },
+      {
+        "id": "AMAT",
+        "name": "Applied Materials (AMAT)",
+        "type": "company",
+        "description": "Beneficiary of AI-driven WFE, advanced nodes, and HBM packaging.",
+        "importance_score": 0.83,
+        "confidence": 0.9,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Applied Materials filings and earnings"
+        ]
+      },
+      {
+        "id": "V",
+        "name": "Visa (V)",
+        "type": "company",
+        "description": "Dominant payments network; secular shift to digital; cross-border tailwinds.",
+        "importance_score": 0.84,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024",
+          "Visa filings and earnings"
+        ]
+      },
+      {
+        "id": "AZURE",
+        "name": "Microsoft Azure",
+        "type": "product",
+        "description": "Public cloud with AI services and infrastructure.",
+        "importance_score": 0.7,
+        "confidence": 0.95,
+        "sources": [
+          "Microsoft product pages",
+          "Earnings calls"
+        ]
+      },
+      {
+        "id": "MICROSOFT_COPILOT",
+        "name": "Microsoft Copilot",
+        "type": "product",
+        "description": "AI assistant suite across Microsoft products; potential ARPU tailwind.",
+        "importance_score": 0.58,
+        "confidence": 0.9,
+        "sources": [
+          "Microsoft announcements 2023–2024"
+        ]
+      },
+      {
+        "id": "AWS",
+        "name": "Amazon Web Services (AWS)",
+        "type": "product",
+        "description": "Cloud platform; AI services (e.g., Bedrock) drive re-acceleration.",
+        "importance_score": 0.75,
+        "confidence": 0.95,
+        "sources": [
+          "Amazon earnings",
+          "AWS public materials"
+        ]
+      },
+      {
+        "id": "GOOGLE_CLOUD",
+        "name": "Google Cloud",
+        "type": "product",
+        "description": "Cloud platform showing profitability inflection; AI-enhanced services.",
+        "importance_score": 0.6,
+        "confidence": 0.9,
+        "sources": [
+          "Alphabet earnings",
+          "Google Cloud Next presentations"
+        ]
+      },
+      {
+        "id": "YOUTUBE",
+        "name": "YouTube",
+        "type": "product",
+        "description": "Video platform; key Alphabet revenue engine with AI-enhanced recommendations/ads.",
+        "importance_score": 0.55,
+        "confidence": 0.9,
+        "sources": [
+          "Alphabet earnings"
+        ]
+      },
+      {
+        "id": "SEARCH_ADS",
+        "name": "Search Advertising",
+        "type": "product",
+        "description": "Core Alphabet cash generator; evolving with AI features.",
+        "importance_score": 0.55,
+        "confidence": 0.9,
+        "sources": [
+          "Alphabet earnings",
+          "Industry data"
+        ]
+      },
+      {
+        "id": "REELS",
+        "name": "Reels",
+        "type": "product",
+        "description": "Short-form video product; improving Meta monetization.",
+        "importance_score": 0.5,
+        "confidence": 0.9,
+        "sources": [
+          "Meta earnings"
+        ]
+      },
+      {
+        "id": "REALITY_LABS",
+        "name": "Reality Labs",
+        "type": "product",
+        "description": "Meta AR/VR unit; long-duration optionality and investment swing factor.",
+        "importance_score": 0.4,
+        "confidence": 0.8,
+        "sources": [
+          "Meta filings"
+        ]
+      },
+      {
+        "id": "INFRA_SOFTWARE",
+        "name": "Infrastructure Software",
+        "type": "product",
+        "description": "Broadcom’s software portfolio post acquisitions; stable cash flows.",
+        "importance_score": 0.45,
+        "confidence": 0.85,
+        "sources": [
+          "Broadcom investor materials"
+        ]
+      },
+      {
+        "id": "OBESITY_TREATMENT",
+        "name": "Obesity Treatment Franchise",
+        "type": "product",
+        "description": "Eli Lilly GLP-1 portfolio for obesity and diabetes.",
+        "importance_score": 0.62,
+        "confidence": 0.95,
+        "sources": [
+          "Eli Lilly product materials",
+          "Rx trend data"
+        ]
+      },
+      {
+        "id": "TSMC",
+        "name": "TSMC",
+        "type": "company",
+        "description": "Leading foundry manufacturing advanced AI chips (supplier to NVDA and others).",
+        "importance_score": 0.55,
+        "confidence": 0.95,
+        "sources": [
+          "TSMC filings",
+          "Industry supply chain reports"
+        ]
+      },
+      {
+        "id": "SK_HYNIX",
+        "name": "SK hynix",
+        "type": "company",
+        "description": "HBM memory leader; key supplier into AI accelerators.",
+        "importance_score": 0.5,
+        "confidence": 0.9,
+        "sources": [
+          "Company disclosures",
+          "Industry reports"
+        ]
+      },
+      {
+        "id": "MICRON",
+        "name": "Micron Technology",
+        "type": "company",
+        "description": "DRAM/NAND supplier scaling HBM for AI.",
+        "importance_score": 0.5,
+        "confidence": 0.95,
+        "sources": [
+          "Micron earnings",
+          "Industry reports"
+        ]
+      },
+      {
+        "id": "SATYA_NADELLA",
+        "name": "Satya Nadella",
+        "type": "person",
+        "description": "CEO, Microsoft; driving AI-first strategy across Azure and Copilot.",
+        "importance_score": 0.75,
+        "confidence": 0.95,
+        "sources": [
+          "Microsoft leadership page",
+          "Public interviews"
+        ]
+      },
+      {
+        "id": "JENSEN_HUANG",
+        "name": "Jensen Huang",
+        "type": "person",
+        "description": "Founder and CEO, NVIDIA; leads accelerated computing roadmap.",
+        "importance_score": 0.78,
+        "confidence": 0.95,
+        "sources": [
+          "NVIDIA leadership page",
+          "GTC keynotes"
+        ]
+      },
+      {
+        "id": "ANDY_JASSY",
+        "name": "Andy Jassy",
+        "type": "person",
+        "description": "CEO, Amazon; former AWS CEO; focuses on AI and retail efficiency.",
+        "importance_score": 0.6,
+        "confidence": 0.95,
+        "sources": [
+          "Amazon leadership page"
+        ]
+      },
+      {
+        "id": "MATT_GARMAN",
+        "name": "Matt Garman",
+        "type": "person",
+        "description": "CEO, AWS; leading AI service rollout and partnerships.",
+        "importance_score": 0.58,
+        "confidence": 0.9,
+        "sources": [
+          "AWS leadership announcements 2024",
+          "Press coverage"
+        ]
+      },
+      {
+        "id": "SUNDAR_PICHAI",
+        "name": "Sundar Pichai",
+        "type": "person",
+        "description": "CEO, Alphabet and Google; overseeing AI integration across products.",
+        "importance_score": 0.6,
+        "confidence": 0.95,
+        "sources": [
+          "Alphabet leadership page"
+        ]
+      },
+      {
+        "id": "ANAT_ASHKENAZI",
+        "name": "Anat Ashkenazi",
+        "type": "person",
+        "description": "CFO, Alphabet (joined 2024); formerly CFO at Eli Lilly.",
+        "importance_score": 0.45,
+        "confidence": 0.9,
+        "sources": [
+          "Alphabet press releases 2024",
+          "Eli Lilly press releases 2024"
+        ]
+      },
+      {
+        "id": "MARK_ZUCKERBERG",
+        "name": "Mark Zuckerberg",
+        "type": "person",
+        "description": "Founder and CEO, Meta; driving AI and mixed reality roadmaps.",
+        "importance_score": 0.6,
+        "confidence": 0.95,
+        "sources": [
+          "Meta leadership page"
+        ]
+      },
+      {
+        "id": "HOCK_TAN",
+        "name": "Hock Tan",
+        "type": "person",
+        "description": "CEO, Broadcom; executes on M&A and AI/custom silicon strategy.",
+        "importance_score": 0.55,
+        "confidence": 0.95,
+        "sources": [
+          "Broadcom leadership page"
+        ]
+      },
+      {
+        "id": "DAVID_RICKS",
+        "name": "David Ricks",
+        "type": "person",
+        "description": "CEO, Eli Lilly; overseeing GLP-1 capacity scale-up.",
+        "importance_score": 0.55,
+        "confidence": 0.95,
+        "sources": [
+          "Eli Lilly leadership page"
+        ]
+      },
+      {
+        "id": "BILL_MCDERMOTT",
+        "name": "Bill McDermott",
+        "type": "person",
+        "description": "Chairman and CEO, ServiceNow; expanding workflow automation and AI copilots.",
+        "importance_score": 0.55,
+        "confidence": 0.95,
+        "sources": [
+          "ServiceNow leadership page"
+        ]
+      },
+      {
+        "id": "GARY_DICKERSON",
+        "name": "Gary Dickerson",
+        "type": "person",
+        "description": "CEO, Applied Materials; leading WFE exposure to AI/hybrid bonding/HBM.",
+        "importance_score": 0.55,
+        "confidence": 0.95,
+        "sources": [
+          "Applied Materials leadership page"
+        ]
+      },
+      {
+        "id": "RYAN_MCINERNEY",
+        "name": "Ryan McInerney",
+        "type": "person",
+        "description": "CEO, Visa; focusing on cross-border and new flows.",
+        "importance_score": 0.55,
+        "confidence": 0.95,
+        "sources": [
+          "Visa leadership page"
+        ]
+      },
+      {
+        "id": "COLETTE_KRESS",
+        "name": "Colette Kress",
+        "type": "person",
+        "description": "CFO, NVIDIA; detailed commentary on AI demand, supply, and networking.",
+        "importance_score": 0.5,
+        "confidence": 0.95,
+        "sources": [
+          "NVIDIA earnings calls"
+        ]
+      },
+      {
+        "id": "THOMAS_KURIAN",
+        "name": "Thomas Kurian",
+        "type": "person",
+        "description": "CEO, Google Cloud; driving AI services and profitability.",
+        "importance_score": 0.45,
+        "confidence": 0.95,
+        "sources": [
+          "Google Cloud leadership page"
+        ]
+      },
+      {
+        "id": "SCOTT_GUTHRIE",
+        "name": "Scott Guthrie",
+        "type": "person",
+        "description": "EVP, Microsoft Cloud + AI; responsible for Azure and AI platform.",
+        "importance_score": 0.48,
+        "confidence": 0.95,
+        "sources": [
+          "Microsoft leadership page"
+        ]
+      },
+      {
+        "id": "AMY_HOOD",
+        "name": "Amy Hood",
+        "type": "person",
+        "description": "CFO, Microsoft; provides guidance on AI capex and margins.",
+        "importance_score": 0.42,
+        "confidence": 0.95,
+        "sources": [
+          "Microsoft earnings calls"
+        ]
+      },
+      {
+        "id": "NEAL_MOHAN",
+        "name": "Neal Mohan",
+        "type": "person",
+        "description": "CEO, YouTube; key to Alphabet ad momentum.",
+        "importance_score": 0.4,
+        "confidence": 0.95,
+        "sources": [
+          "YouTube leadership page"
+        ]
+      },
+      {
+        "id": "ANDREW_BOSWORTH",
+        "name": "Andrew Bosworth",
+        "type": "person",
+        "description": "CTO, Meta; oversees Reality Labs and AI initiatives.",
+        "importance_score": 0.4,
+        "confidence": 0.95,
+        "sources": [
+          "Meta leadership page"
+        ]
+      },
+      {
+        "id": "KIRSTEN_SPEARS",
+        "name": "Kirsten Spears",
+        "type": "person",
+        "description": "CFO, Broadcom; commentary on AI custom silicon and software.",
+        "importance_score": 0.35,
+        "confidence": 0.9,
+        "sources": [
+          "Broadcom earnings calls"
+        ]
+      },
+      {
+        "id": "BRICE_HILL",
+        "name": "Brice Hill",
+        "type": "person",
+        "description": "CFO, Applied Materials; insights on WFE and packaging demand.",
+        "importance_score": 0.35,
+        "confidence": 0.95,
+        "sources": [
+          "Applied Materials earnings calls"
+        ]
+      },
+      {
+        "id": "CHRIS_SUH",
+        "name": "Chris Suh",
+        "type": "person",
+        "description": "CFO, Visa; commentary on cross-border and new flows.",
+        "importance_score": 0.35,
+        "confidence": 0.9,
+        "sources": [
+          "Visa earnings calls"
+        ]
+      },
+      {
+        "id": "STACY_RASGON",
+        "name": "Stacy Rasgon",
+        "type": "person",
+        "description": "Senior Semiconductor Analyst, Bernstein; covers NVDA, WFE, memory supply-demand.",
+        "importance_score": 0.4,
+        "confidence": 0.95,
+        "sources": [
+          "Bernstein research commentary",
+          "Media appearances"
+        ]
+      },
+      {
+        "id": "MARK_MAHANEY",
+        "name": "Mark Mahaney",
+        "type": "person",
+        "description": "Head of Internet Research, Evercore ISI; covers AMZN, GOOGL, META.",
+        "importance_score": 0.38,
+        "confidence": 0.95,
+        "sources": [
+          "Evercore ISI materials",
+          "Media appearances"
+        ]
+      },
+      {
+        "id": "KIRK_MATERNE",
+        "name": "Kirk Materne",
+        "type": "person",
+        "description": "Software Analyst, Evercore ISI; covers NOW, MSFT and workflow automation.",
+        "importance_score": 0.35,
+        "confidence": 0.9,
+        "sources": [
+          "Evercore ISI materials"
+        ]
+      },
+      {
+        "id": "DAVID_RISINGER",
+        "name": "David Risinger",
+        "type": "person",
+        "description": "Healthcare/Pharma Analyst (SVB Leerink); covers LLY and GLP-1 landscape.",
+        "importance_score": 0.35,
+        "confidence": 0.9,
+        "sources": [
+          "SVB Leerink research",
+          "Media appearances"
+        ]
+      },
+      {
+        "id": "JOHN_DINSDALE",
+        "name": "John Dinsdale",
+        "type": "person",
+        "description": "Chief Analyst, Synergy Research Group; authoritative tracking of cloud capex and share.",
+        "importance_score": 0.35,
+        "confidence": 0.95,
+        "sources": [
+          "Synergy Research publications"
+        ]
+      },
+      {
+        "id": "MANDY_XU",
+        "name": "Mandy Xu",
+        "type": "person",
+        "description": "Head of Markets Intelligence, Cboe Global Markets; derivatives strategist on index hedging.",
+        "importance_score": 0.33,
+        "confidence": 0.95,
+        "sources": [
+          "Cboe publications",
+          "Media appearances"
+        ]
+      },
+      {
+        "id": "ROCKY_FISHMAN",
+        "name": "Rocky Fishman",
+        "type": "person",
+        "description": "Founder, Asym 500; expert on SPX options and index hedging.",
+        "importance_score": 0.3,
+        "confidence": 0.9,
+        "sources": [
+          "Asym 500 publications",
+          "Media/social commentary"
+        ]
+      },
+      {
+        "id": "C_C_WEI",
+        "name": "C.C. Wei",
+        "type": "person",
+        "description": "CEO, TSMC; commentary on AI foundry capacity and advanced nodes.",
+        "importance_score": 0.35,
+        "confidence": 0.95,
+        "sources": [
+          "TSMC earnings calls"
+        ]
+      },
+      {
+        "id": "SANJAY_MEHROTRA",
+        "name": "Sanjay Mehrotra",
+        "type": "person",
+        "description": "CEO, Micron; visibility into HBM supply and pricing.",
+        "importance_score": 0.33,
+        "confidence": 0.95,
+        "sources": [
+          "Micron earnings calls"
+        ]
+      },
+      {
+        "id": "JACK_FORESTELL",
+        "name": "Jack Forestell",
+        "type": "person",
+        "description": "Chief Product & Strategy Officer, Visa; key for new flows and network strategy.",
+        "importance_score": 0.3,
+        "confidence": 0.9,
+        "sources": [
+          "Visa leadership page"
+        ]
+      },
+      {
+        "id": "MIKE_MASON",
+        "name": "Mike Mason",
+        "type": "person",
+        "description": "EVP, Eli Lilly (Diabetes/Obesity); commercialization and payer strategy for GLP-1s.",
+        "importance_score": 0.32,
+        "confidence": 0.9,
+        "sources": [
+          "Eli Lilly leadership page",
+          "Conference presentations"
+        ]
+      },
+      {
+        "id": "CORE_SATELLITE_STRATEGY",
+        "name": "Core-Satellite Portfolio Architecture",
+        "type": "strategy",
+        "description": "50% core S&P 500 ETF with hedges, 20% alpha satellites (10 names), 20% bond ballast, 10% diversifiers.",
+        "importance_score": 0.85,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024"
+        ]
+      },
+      {
+        "id": "ALPHA_SATELLITE",
+        "name": "Alpha Satellite Sleeve",
+        "type": "strategy",
+        "description": "Equal-weighted positions in 10 high-conviction S&P 500 names with risk caps.",
+        "importance_score": 0.78,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024"
+        ]
+      },
+      {
+        "id": "DEFENSIVE_BALLAST",
+        "name": "Defensive Bond Ballast",
+        "type": "strategy",
+        "description": "High-grade bonds barbell (UST 2–5y and TIPS) to cushion drawdowns.",
+        "importance_score": 0.65,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024"
+        ]
+      },
+      {
+        "id": "DIVERSIFIERS",
+        "name": "Diversifiers Sleeve",
+        "type": "strategy",
+        "description": "Gold and cash/T-bills for diversification and tactical adds.",
+        "importance_score": 0.5,
+        "confidence": 0.95,
+        "sources": [
+          "User Investment Analysis Oct 2024"
+        ]
+      }
+    ],
+    "knowledge_graph_edges": [
+      {
+        "source": "SPY",
+        "target": "SP500",
+        "relationship_type": "tracks",
+        "strength": 0.95,
+        "description": "SPY seeks to track the S&P 500 index.",
+        "evidence": [
+          "Fund prospectus",
+          "ETF provider materials"
+        ]
+      },
+      {
+        "source": "VOO",
+        "target": "SP500",
+        "relationship_type": "tracks",
+        "strength": 0.95,
+        "description": "VOO tracks the S&P 500 index.",
+        "evidence": [
+          "Fund prospectus",
+          "ETF provider materials"
+        ]
+      },
+      {
+        "source": "CORE_SATELLITE_STRATEGY",
+        "target": "SPY",
+        "relationship_type": "uses",
+        "strength": 0.8,
+        "description": "Core exposure implemented with SPY.",
+        "evidence": [
+          "User Investment Analysis Oct 2024"
+        ]
+      },
+      {
+        "source": "CORE_SATELLITE_STRATEGY",
+        "target": "VOO",
+        "relationship_type": "uses",
+        "strength": 0.8,
+        "description": "Core exposure implemented with VOO.",
+        "evidence": [
+          "User Investment Analysis Oct 2024"
+        ]
+      },
+      {
+        "source": "CORE_SATELLITE_STRATEGY",
+        "target": "ALPHA_SATELLITE",
+        "relationship_type": "includes",
+        "strength": 0.95,
+        "description": "Strategy includes a 20% alpha satellite sleeve.",
+        "evidence": [
+          "User Investment Analysis Oct 2024"
+        ]
+      },
+      {
+        "source": "CORE_SATELLITE_STRATEGY",
+        "target": "DEFENSIVE_BALLAST",
+        "relationship_type": "includes",
+        "strength": 0.95,
+        "description": "Strategy includes a 20% bond ballast.",
+        "evidence": [
+          "User Investment Analysis Oct 2024"
+        ]
+      },
+      {
+        "source": "CORE_SATELLITE_STRATEGY",
+        "target": "DIVERSIFIERS",
+        "relationship_type": "includes",
+        "strength": 0.95,
+        "description": "Strategy includes a 10% diversifier sleeve (gold and cash).",
+        "evidence": [
+          "User Investment Analysis Oct 2024"
+        ]
+      },
+      {
+        "source": "CORE_SATELLITE_STRATEGY",
+        "target": "OPTIONS_OVERLAY",
+        "relationship_type": "includes",
+        "strength": 0.9,
+        "description": "Strategy embeds a systematic index options overlay.",
+        "evidence": [
+          "User Investment Analysis Oct 2024"
+        ]
+      },
+      {
+        "source": "OPTIONS_OVERLAY",
+        "target": "PROTECTIVE_PUT_SPREAD",
+        "relationship_type": "composed_of",
+        "strength": 0.8,
+        "description": "Overlay can use 3–6 month 5–10% OTM put spreads.",
+        "evidence": [
+          "User Investment Analysis Oct 2024"
+        ]
+      },
+      {
+        "source": "OPTIONS_OVERLAY",
+        "target": "COLLAR",
+        "relationship_type": "composed_of",
+        "strength": 0.8,
+        "description": "Overlay can use collars when volatility is rich.",
+        "evidence": [
+          "User Investment Analysis Oct 2024"
+        ]
+      },
+      {
+        "source": "OPTIONS_OVERLAY",
+        "target": "COVERED_CALLS",
+        "relationship_type": "composed_of",
+        "strength": 0.6,
+        "description": "Covered calls finance downside hedges.",
+        "evidence": [
+          "Options strategy literature"
+        ]
+      },
+      {
+        "source": "OPTIONS_OVERLAY",
+        "target": "TAIL_RISK_PUT_SPREAD",
+        "relationship_type": "composed_of",
+        "strength": 0.6,
+        "description": "Tail-risk put spreads into event windows.",
+        "evidence": [
+          "User Investment Analysis Oct 2024"
+        ]
+      },
+      {
+        "source": "DEFENSIVE_BALLAST",
+        "target": "UST_2_5Y",
+        "relationship_type": "allocates_to",
+        "strength": 0.85,
+        "description": "10% to 2–5 year Treasuries.",
+        "evidence": [
+          "User Investment Analysis Oct 2024"
+        ]
+      },
+      {
+        "source": "DEFENSIVE_BALLAST",
+        "target": "TIPS",
+        "relationship_type": "allocates_to",
+        "strength": 0.85,
+        "description": "10% to TIPS to hedge inflation surprises.",
+        "evidence": [
+          "User Investment Analysis Oct 2024"
+        ]
+      },
+      {
+        "source": "DIVERSIFIERS",
+        "target": "GOLD",
+        "relationship_type": "allocates_to",
+        "strength": 0.8,
+        "description": "5% allocation to gold.",
+        "evidence": [
+          "User Investment Analysis Oct 2024"
+        ]
+      },
+      {
+        "source": "DIVERSIFIERS",
+        "target": "TBILLS",
+        "relationship_type": "allocates_to",
+        "strength": 0.8,
+        "description": "5% allocation to cash/T-bills for tactical adds.",
+        "evidence": [
+          "User Investment Analysis Oct 2024"
+        ]
+      },
+      {
+        "source": "MSFT",
+        "target": "TECHNOLOGY",
+        "relationship_type": "operates_in",
+        "strength": 0.95,
+        "description": "Microsoft is a technology megacap.",
+        "evidence": [
+          "Company description"
+        ]
+      },
+      {
+        "source": "MSFT",
+        "target": "AI_INFRASTRUCTURE",
+        "relationship_type": "benefits_from",
+        "strength": 0.85,
+        "description": "Azure AI services and Copilot drive AI monetization.",
+        "evidence": [
+          "User Investment Analysis Oct 2024",
+          "Microsoft earnings"
+        ]
+      },
+      {
+        "source": "MSFT",
+        "target": "CLOUD_COMPUTING",
+        "relationship_type": "leader_in",
+        "strength": 0.85,
+        "description": "Azure is a top public cloud provider.",
+        "evidence": [
+          "Industry share trackers",
+          "Microsoft disclosures"
+        ]
+      },
+      {
+        "source": "NVDA",
+        "target": "SEMICONDUCTORS",
+        "relationship_type": "operates_in",
+        "strength": 0.95,
+        "description": "NVIDIA designs GPUs/accelerators for AI.",
+        "evidence": [
+          "Company description"
+        ]
+      },
+      {
+        "source": "NVDA",
+        "target": "AI_INFRASTRUCTURE",
+        "relationship_type": "enables",
+        "strength": 0.95,
+        "description": "NVIDIA accelerators are central to AI datacenter build-out.",
+        "evidence": [
+          "NVIDIA earnings",
+          "Hyperscaler commentary"
+        ]
+      },
+      {
+        "source": "NVDA",
+        "target": "NETWORKING_TREND",
+        "relationship_type": "expanding_into",
+        "strength": 0.7,
+        "description": "NVIDIA growing InfiniBand/Ethernet networking.",
+        "evidence": [
+          "NVIDIA product announcements"
+        ]
+      },
+      {
+        "source": "NVDA",
+        "target": "TSMC",
+        "relationship_type": "manufactured_by",
+        "strength": 0.85,
+        "description": "TSMC foundry manufactures NVIDIA advanced chips.",
+        "evidence": [
+          "Industry supply chain reports",
+          "Company commentary"
+        ]
+      },
+      {
+        "source": "NVDA",
+        "target": "SK_HYNIX",
+        "relationship_type": "supplied_by",
+        "strength": 0.7,
+        "description": "HBM supply relationship for AI accelerators.",
+        "evidence": [
+          "Memory vendor disclosures",
+          "Press reports"
+        ]
+      },
+      {
+        "source": "NVDA",
+        "target": "MICRON",
+        "relationship_type": "supplied_by",
+        "strength": 0.6,
+        "description": "HBM supply ramp supporting AI demand.",
+        "evidence": [
+          "Micron earnings",
+          "Press reports"
+        ]
+      },
+      {
+        "source": "AMZN",
+        "target": "CLOUD_COMPUTING",
+        "relationship_type": "leader_in",
+        "strength": 0.9,
+        "description": "AWS is a leading public cloud platform.",
+        "evidence": [
+          "Industry share trackers",
+          "Amazon earnings"
+        ]
+      },
+      {
+        "source": "AMZN",
+        "target": "AI_INFRASTRUCTURE",
+        "relationship_type": "invests_in",
+        "strength": 0.75,
+        "description": "AWS AI services and chips (Trainium/Inferentia) drive capex.",
+        "evidence": [
+          "AWS announcements",
+          "Amazon earnings"
+        ]
+      },
+      {
+        "source": "GOOGL",
+        "target": "CLOUD_COMPUTING",
+        "relationship_type": "expanding_in",
+        "strength": 0.75,
+        "description": "Google Cloud showing profitability inflection with AI services.",
+        "evidence": [
+          "Alphabet earnings",
+          "Google Cloud Next"
+        ]
+      },
+      {
+        "source": "GOOGL",
+        "target": "SEARCH_ADS",
+        "relationship_type": "owns",
+        "strength": 0.9,
+        "description": "Search ads are Alphabet’s core cash engine.",
+        "evidence": [
+          "Alphabet segment reporting"
+        ]
+      },
+      {
+        "source": "GOOGL",
+        "target": "YOUTUBE",
+        "relationship_type": "owns",
+        "strength": 0.9,
+        "description": "YouTube is a major Alphabet property.",
+        "evidence": [
+          "Alphabet filings"
+        ]
+      },
+      {
+        "source": "META",
+        "target": "REELS",
+        "relationship_type": "owns",
+        "strength": 0.8,
+        "description": "Reels monetization improving ad ARPU.",
+        "evidence": [
+          "Meta earnings"
+        ]
+      },
+      {
+        "source": "META",
+        "target": "REALITY_LABS",
+        "relationship_type": "operates",
+        "strength": 0.6,
+        "description": "Reality Labs is Meta’s AR/VR unit and investment area.",
+        "evidence": [
+          "Meta filings"
+        ]
+      },
+      {
+        "source": "AVGO",
+        "target": "CUSTOM_SILICON",
+        "relationship_type": "leader_in",
+        "strength": 0.7,
+        "description": "Broadcom designs custom AI silicon/ASICs for hyperscalers.",
+        "evidence": [
+          "Broadcom earnings",
+          "Press reports"
+        ]
+      },
+      {
+        "source": "AVGO",
+        "target": "NETWORKING_TREND",
+        "relationship_type": "leader_in",
+        "strength": 0.75,
+        "description": "High-speed networking chips for AI clusters.",
+        "evidence": [
+          "Broadcom product materials"
+        ]
+      },
+      {
+        "source": "AVGO",
+        "target": "INFRA_SOFTWARE",
+        "relationship_type": "owns",
+        "strength": 0.6,
+        "description": "Broadcom infrastructure software portfolio.",
+        "evidence": [
+          "Company filings"
+        ]
+      },
+      {
+        "source": "LLY",
+        "target": "GLP1_THERAPIES",
+        "relationship_type": "leader_in",
+        "strength": 0.9,
+        "description": "LLY leads in GLP-1 obesity/diabetes therapies and scaling capacity.",
+        "evidence": [
+          "Eli Lilly earnings",
+          "Rx data"
+        ]
+      },
+      {
+        "source": "LLY",
+        "target": "OBESITY_TREATMENT",
+        "relationship_type": "owns",
+        "strength": 0.8,
+        "description": "GLP-1 obesity product portfolio.",
+        "evidence": [
+          "Eli Lilly product materials"
+        ]
+      },
+      {
+        "source": "NOW",
+        "target": "WORKFLOW_AUTOMATION",
+        "relationship_type": "leader_in",
+        "strength": 0.85,
+        "description": "ServiceNow’s platform central to enterprise automation and AI copilots.",
+        "evidence": [
+          "ServiceNow earnings",
+          "Customer case studies"
+        ]
+      },
+      {
+        "source": "AMAT",
+        "target": "WAFER_FAB_EQUIPMENT",
+        "relationship_type": "leader_in",
+        "strength": 0.85,
+        "description": "Applied Materials supplies WFE across nodes and packaging.",
+        "evidence": [
+          "Company filings",
+          "Industry reports"
+        ]
+      },
+      {
+        "source": "AMAT",
+        "target": "HBM_PACKAGING",
+        "relationship_type": "benefits_from",
+        "strength": 0.7,
+        "description": "Advanced packaging tools benefit from HBM demand.",
+        "evidence": [
+          "Applied Materials presentations"
+        ]
+      },
+      {
+        "source": "V",
+        "target": "DIGITAL_PAYMENTS",
+        "relationship_type": "leader_in",
+        "strength": 0.9,
+        "description": "Visa dominates global card network volumes.",
+        "evidence": [
+          "Visa filings",
+          "Network statistics"
+        ]
+      },
+      {
+        "source": "V",
+        "target": "CROSS_BORDER_TRAVEL",
+        "relationship_type": "benefits_from",
+        "strength": 0.7,
+        "description": "Cross-border recovery supports high-margin volumes.",
+        "evidence": [
+          "Visa earnings commentary"
+        ]
+      },
+      {
+        "source": "RATES",
+        "target": "SP500",
+        "relationship_type": "negatively_impacts",
+        "strength": 0.7,
+        "description": "Higher-for-longer rates can compress equity multiples.",
+        "evidence": [
+          "Macro-finance literature",
+          "Market behavior 2022–2024"
+        ]
+      },
+      {
+        "source": "INFLATION",
+        "target": "TIPS",
+        "relationship_type": "hedged_by",
+        "strength": 0.8,
+        "description": "TIPS provide inflation-linked principal adjustments.",
+        "evidence": [
+          "Treasury documentation"
+        ]
+      },
+      {
+        "source": "REGULATORY_RISK",
+        "target": "MSFT",
+        "relationship_type": "exposes",
+        "strength": 0.5,
+        "description": "Megacap regulatory scrutiny (competition, AI, privacy).",
+        "evidence": [
+          "Regulatory filings",
+          "Press reports"
+        ]
+      },
+      {
+        "source": "REGULATORY_RISK",
+        "target": "GOOGL",
+        "relationship_type": "exposes",
+        "strength": 0.7,
+        "description": "Search advertising market power scrutiny.",
+        "evidence": [
+          "DOJ and EU cases",
+          "Press reports"
+        ]
+      },
+      {
+        "source": "REGULATORY_RISK",
+        "target": "META",
+        "relationship_type": "exposes",
+        "strength": 0.65,
+        "description": "Privacy, competition, and content policy risks.",
+        "evidence": [
+          "Regulatory actions",
+          "Press reports"
+        ]
+      },
+      {
+        "source": "EARNINGS_RECESSION",
+        "target": "SP500",
+        "relationship_type": "negatively_impacts",
+        "strength": 0.65,
+        "description": "Aggregate earnings contraction risks broad index drawdowns.",
+        "evidence": [
+          "Historical cycles"
+        ]
+      },
+      {
+        "source": "US_CONSUMER",
+        "target": "SP500",
+        "relationship_type": "supports",
+        "strength": 0.6,
+        "description": "Resilient consumption supports earnings growth.",
+        "evidence": [
+          "Retail sales data",
+          "Company commentary"
+        ]
+      },
+      {
+        "source": "MSFT",
+        "target": "AZURE",
+        "relationship_type": "owns",
+        "strength": 0.95,
+        "description": "Azure is Microsoft’s cloud platform.",
+        "evidence": [
+          "Microsoft product materials"
+        ]
+      },
+      {
+        "source": "MSFT",
+        "target": "MICROSOFT_COPILOT",
+        "relationship_type": "owns",
+        "strength": 0.9,
+        "description": "Copilot AI assistants across the Microsoft stack.",
+        "evidence": [
+          "Microsoft announcements"
+        ]
+      },
+      {
+        "source": "AMZN",
+        "target": "AWS",
+        "relationship_type": "owns",
+        "strength": 0.95,
+        "description": "Amazon owns AWS cloud platform.",
+        "evidence": [
+          "Amazon filings"
+        ]
+      },
+      {
+        "source": "GOOGL",
+        "target": "GOOGLE_CLOUD",
+        "relationship_type": "owns",
+        "strength": 0.95,
+        "description": "Alphabet owns Google Cloud.",
+        "evidence": [
+          "Alphabet filings"
+        ]
+      },
+      {
+        "source": "SATYA_NADELLA",
+        "target": "MSFT",
+        "relationship_type": "leads",
+        "strength": 0.95,
+        "description": "Microsoft CEO since 2014.",
+        "evidence": [
+          "Microsoft leadership page"
+        ]
+      },
+      {
+        "source": "JENSEN_HUANG",
+        "target": "NVDA",
+        "relationship_type": "leads",
+        "strength": 0.95,
+        "description": "NVIDIA founder/CEO.",
+        "evidence": [
+          "NVIDIA leadership page"
+        ]
+      },
+      {
+        "source": "ANDY_JASSY",
+        "target": "AMZN",
+        "relationship_type": "leads",
+        "strength": 0.95,
+        "description": "Amazon CEO.",
+        "evidence": [
+          "Amazon leadership page"
+        ]
+      },
+      {
+        "source": "MATT_GARMAN",
+        "target": "AWS",
+        "relationship_type": "leads",
+        "strength": 0.8,
+        "description": "AWS CEO leading AI strategy.",
+        "evidence": [
+          "AWS leadership announcements 2024"
+        ]
+      },
+      {
+        "source": "SUNDAR_PICHAI",
+        "target": "GOOGL",
+        "relationship_type": "leads",
+        "strength": 0.95,
+        "description": "Alphabet/Google CEO.",
+        "evidence": [
+          "Alphabet leadership page"
+        ]
+      },
+      {
+        "source": "ANAT_ASHKENAZI",
+        "target": "GOOGL",
+        "relationship_type": "executive_at",
+        "strength": 0.8,
+        "description": "Alphabet CFO (from 2024).",
+        "evidence": [
+          "Alphabet press releases 2024"
+        ]
+      },
+      {
+        "source": "MARK_ZUCKERBERG",
+        "target": "META",
+        "relationship_type": "leads",
+        "strength": 0.95,
+        "description": "Meta CEO.",
+        "evidence": [
+          "Meta leadership page"
+        ]
+      },
+      {
+        "source": "HOCK_TAN",
+        "target": "AVGO",
+        "relationship_type": "leads",
+        "strength": 0.95,
+        "description": "Broadcom CEO.",
+        "evidence": [
+          "Broadcom leadership page"
+        ]
+      },
+      {
+        "source": "DAVID_RICKS",
+        "target": "LLY",
+        "relationship_type": "leads",
+        "strength": 0.95,
+        "description": "Eli Lilly CEO.",
+        "evidence": [
+          "Eli Lilly leadership page"
+        ]
+      },
+      {
+        "source": "BILL_MCDERMOTT",
+        "target": "NOW",
+        "relationship_type": "leads",
+        "strength": 0.95,
+        "description": "ServiceNow CEO.",
+        "evidence": [
+          "ServiceNow leadership page"
+        ]
+      },
+      {
+        "source": "GARY_DICKERSON",
+        "target": "AMAT",
+        "relationship_type": "leads",
+        "strength": 0.95,
+        "description": "Applied Materials CEO.",
+        "evidence": [
+          "Applied Materials leadership page"
+        ]
+      },
+      {
+        "source": "RYAN_MCINERNEY",
+        "target": "V",
+        "relationship_type": "leads",
+        "strength": 0.95,
+        "description": "Visa CEO.",
+        "evidence": [
+          "Visa leadership page"
+        ]
+      },
+      {
+        "source": "COLETTE_KRESS",
+        "target": "NVDA",
+        "relationship_type": "executive_at",
+        "strength": 0.9,
+        "description": "NVIDIA CFO.",
+        "evidence": [
+          "NVIDIA leadership page"
+        ]
+      },
+      {
+        "source": "THOMAS_KURIAN",
+        "target": "GOOGLE_CLOUD",
+        "relationship_type": "leads",
+        "strength": 0.85,
+        "description": "Google Cloud CEO.",
+        "evidence": [
+          "Google Cloud leadership page"
+        ]
+      },
+      {
+        "source": "SCOTT_GUTHRIE",
+        "target": "AZURE",
+        "relationship_type": "oversees",
+        "strength": 0.85,
+        "description": "EVP, Microsoft Cloud + AI, responsible for Azure.",
+        "evidence": [
+          "Microsoft leadership page"
+        ]
+      },
+      {
+        "source": "AMY_HOOD",
+        "target": "MSFT",
+        "relationship_type": "executive_at",
+        "strength": 0.9,
+        "description": "Microsoft CFO.",
+        "evidence": [
+          "Microsoft leadership page"
+        ]
+      },
+      {
+        "source": "NEAL_MOHAN",
+        "target": "YOUTUBE",
+        "relationship_type": "leads",
+        "strength": 0.85,
+        "description": "YouTube CEO.",
+        "evidence": [
+          "YouTube leadership page"
+        ]
+      },
+      {
+        "source": "ANDREW_BOSWORTH",
+        "target": "REALITY_LABS",
+        "relationship_type": "oversees",
+        "strength": 0.8,
+        "description": "Meta CTO overseeing Reality Labs.",
+        "evidence": [
+          "Meta leadership page"
+        ]
+      },
+      {
+        "source": "KIRSTEN_SPEARS",
+        "target": "AVGO",
+        "relationship_type": "executive_at",
+        "strength": 0.85,
+        "description": "Broadcom CFO.",
+        "evidence": [
+          "Broadcom leadership page"
+        ]
+      },
+      {
+        "source": "BRICE_HILL",
+        "target": "AMAT",
+        "relationship_type": "executive_at",
+        "strength": 0.85,
+        "description": "Applied Materials CFO.",
+        "evidence": [
+          "Applied Materials leadership page"
+        ]
+      },
+      {
+        "source": "CHRIS_SUH",
+        "target": "V",
+        "relationship_type": "executive_at",
+        "strength": 0.85,
+        "description": "Visa CFO.",
+        "evidence": [
+          "Visa leadership page"
+        ]
+      },
+      {
+        "source": "AMAT",
+        "target": "TSMC",
+        "relationship_type": "supplier_to",
+        "strength": 0.7,
+        "description": "AMAT supplies WFE to TSMC fabs used for AI chips.",
+        "evidence": [
+          "Company disclosures",
+          "Industry reports"
+        ]
+      },
+      {
+        "source": "AMAT",
+        "target": "SK_HYNIX",
+        "relationship_type": "supplier_to",
+        "strength": 0.6,
+        "description": "AMAT tools used in HBM manufacturing.",
+        "evidence": [
+          "Industry reports",
+          "Company commentary"
+        ]
+      },
+      {
+        "source": "AMAT",
+        "target": "MICRON",
+        "relationship_type": "supplier_to",
+        "strength": 0.6,
+        "description": "AMAT supplies WFE to Micron for memory production.",
+        "evidence": [
+          "Company disclosures"
+        ]
+      },
+      {
+        "source": "RATES",
+        "target": "OPTIONS_OVERLAY",
+        "relationship_type": "influences",
+        "strength": 0.6,
+        "description": "Rate/volatility regime affects option pricing and hedge selection.",
+        "evidence": [
+          "Options pricing mechanics",
+          "Market practice"
+        ]
+      },
+      {
+        "source": "AI_INFRASTRUCTURE",
+        "target": "SEMICONDUCTORS",
+        "relationship_type": "drives_demand_for",
+        "strength": 0.85,
+        "description": "AI capex drives chip and WFE demand.",
+        "evidence": [
+          "Hyperscaler capex disclosures",
+          "Semi equipment bookings"
+        ]
+      },
+      {
+        "source": "AI_INFRASTRUCTURE",
+        "target": "CLOUD_COMPUTING",
+        "relationship_type": "accelerates",
+        "strength": 0.8,
+        "description": "AI services increase cloud consumption.",
+        "evidence": [
+          "Cloud provider commentary"
+        ]
+      },
+      {
+        "source": "GLP1_THERAPIES",
+        "target": "HEALTHCARE",
+        "relationship_type": "reshapes",
+        "strength": 0.75,
+        "description": "Shifting demand dynamics and payer strategies.",
+        "evidence": [
+          "Pharma earnings",
+          "Payer policy updates"
+        ]
+      },
+      {
+        "source": "DIGITAL_PAYMENTS",
+        "target": "FIN_SERVICES",
+        "relationship_type": "transforms",
+        "strength": 0.7,
+        "description": "Structural growth in electronic payments and new flows.",
+        "evidence": [
+          "Payments industry reports"
+        ]
+      },
+      {
+        "source": "STACY_RASGON",
+        "target": "NVDA",
+        "relationship_type": "analyzes",
+        "strength": 0.6,
+        "description": "Covers NVDA and semi cycle; source for demand/supply checks.",
+        "evidence": [
+          "Bernstein research",
+          "Media"
+        ]
+      },
+      {
+        "source": "MARK_MAHANEY",
+        "target": "AMZN",
+        "relationship_type": "analyzes",
+        "strength": 0.55,
+        "description": "Covers internet megacaps including Amazon.",
+        "evidence": [
+          "Evercore ISI research"
+        ]
+      },
+      {
+        "source": "KIRK_MATERNE",
+        "target": "NOW",
+        "relationship_type": "analyzes",
+        "strength": 0.55,
+        "description": "Covers ServiceNow and enterprise software.",
+        "evidence": [
+          "Evercore ISI research"
+        ]
+      },
+      {
+        "source": "DAVID_RISINGER",
+        "target": "LLY",
+        "relationship_type": "analyzes",
+        "strength": 0.55,
+        "description": "Covers Eli Lilly and GLP-1 landscape.",
+        "evidence": [
+          "SVB Leerink research"
+        ]
+      },
+      {
+        "source": "JOHN_DINSDALE",
+        "target": "CLOUD_COMPUTING",
+        "relationship_type": "tracks",
+        "strength": 0.6,
+        "description": "Tracks cloud share and capex trends.",
+        "evidence": [
+          "Synergy Research Group reports"
+        ]
+      },
+      {
+        "source": "MANDY_XU",
+        "target": "OPTIONS_OVERLAY",
+        "relationship_type": "expert_on",
+        "strength": 0.6,
+        "description": "Provides analysis on index options hedging.",
+        "evidence": [
+          "Cboe publications"
+        ]
+      },
+      {
+        "source": "ROCKY_FISHMAN",
+        "target": "OPTIONS_OVERLAY",
+        "relationship_type": "expert_on",
+        "strength": 0.55,
+        "description": "Publishes insights on SPX options positioning and hedges.",
+        "evidence": [
+          "Asym 500 publications"
+        ]
+      },
+      {
+        "source": "MIKE_MASON",
+        "target": "LLY",
+        "relationship_type": "executive_at",
+        "strength": 0.8,
+        "description": "Leads Lilly diabetes/obesity commercial strategy.",
+        "evidence": [
+          "Eli Lilly leadership page"
+        ]
+      },
+      {
+        "source": "C_C_WEI",
+        "target": "TSMC",
+        "relationship_type": "leads",
+        "strength": 0.9,
+        "description": "TSMC CEO with visibility on AI capacity and nodes.",
+        "evidence": [
+          "TSMC leadership page"
+        ]
+      },
+      {
+        "source": "SANJAY_MEHROTRA",
+        "target": "MICRON",
+        "relationship_type": "leads",
+        "strength": 0.9,
+        "description": "Micron CEO with visibility on HBM ramp.",
+        "evidence": [
+          "Micron leadership page"
+        ]
+      }
+    ],
+    "networking_opportunities": [
+      {
+        "person_name": "Jensen Huang",
+        "company": "NVIDIA",
+        "position": "Founder & CEO",
+        "relevance_score": 0.95,
+        "networking_reason": "Direct visibility into AI accelerator roadmaps, networking strategy, and supply-demand balance.",
+        "approach_strategy": "Attend NVIDIA GTC keynotes/analyst Q&A; request small-group investor meetings via IR; follow and engage with keynote recaps and technical sessions."
+      },
+      {
+        "person_name": "Colette Kress",
+        "company": "NVIDIA",
+        "position": "CFO",
+        "relevance_score": 0.86,
+        "networking_reason": "Granular commentary on datacenter demand, HBM constraints, and margin/capex cadence.",
+        "approach_strategy": "Join quarterly earnings calls and firesides; submit questions through IR; connect at large-cap TMT conferences."
+      },
+      {
+        "person_name": "Scott Guthrie",
+        "company": "Microsoft",
+        "position": "EVP, Cloud + AI",
+        "relevance_score": 0.88,
+        "networking_reason": "Insight into Azure AI monetization, Copilot attach rates, and enterprise AI adoption.",
+        "approach_strategy": "Request 1:1s around Microsoft Ignite/Build; track blog posts/LinkedIn; engage with partner ecosystem leads."
+      },
+      {
+        "person_name": "Matt Garman",
+        "company": "AWS (Amazon)",
+        "position": "CEO, AWS",
+        "relevance_score": 0.82,
+        "networking_reason": "Direct read on AWS AI services (Bedrock), custom silicon traction, and capex trajectory.",
+        "approach_strategy": "Attend AWS re:Invent leadership sessions; connect via AWS analyst relations; network with principal SA and product GMs."
+      },
+      {
+        "person_name": "Thomas Kurian",
+        "company": "Google Cloud",
+        "position": "CEO",
+        "relevance_score": 0.76,
+        "networking_reason": "Cloud profitability inflection and AI service roadmap across industries.",
+        "approach_strategy": "Engage at Google Cloud Next; request sector-specific roundtables; monitor product release notes."
+      },
+      {
+        "person_name": "Bill McDermott",
+        "company": "ServiceNow",
+        "position": "Chairman & CEO",
+        "relevance_score": 0.74,
+        "networking_reason": "Enterprise automation demand signal and AI copilot monetization across IT/HR workflows.",
+        "approach_strategy": "Attend ServiceNow Knowledge and investor events; seek product VP introductions for deeper roadmap insights."
+      },
+      {
+        "person_name": "Hock Tan",
+        "company": "Broadcom",
+        "position": "CEO",
+        "relevance_score": 0.78,
+        "networking_reason": "Visibility into custom silicon programs with hyperscalers and networking supply tightness.",
+        "approach_strategy": "Target Broadcom Analyst Days; coordinate with IR for product GM briefings (networking, ASICs)."
+      },
+      {
+        "person_name": "Gary Dickerson",
+        "company": "Applied Materials",
+        "position": "CEO",
+        "relevance_score": 0.72,
+        "networking_reason": "Forward view on WFE bookings, hybrid bonding, and HBM packaging tool demand.",
+        "approach_strategy": "Set meetings at SEMICON West and industry conferences; follow tech symposium content; engage with CFO for capex color."
+      },
+      {
+        "person_name": "David Ricks",
+        "company": "Eli Lilly",
+        "position": "Chairman & CEO",
+        "relevance_score": 0.7,
+        "networking_reason": "Strategic direction on GLP-1 capacity expansions, pricing, and lifecycle management.",
+        "approach_strategy": "Engage at major healthcare conferences (JPM Health, ADA, EASD); request meetings via IR focused on manufacturing ramp and payer access."
+      },
+      {
+        "person_name": "Jack Forestell",
+        "company": "Visa",
+        "position": "Chief Product & Strategy Officer",
+        "relevance_score": 0.66,
+        "networking_reason": "Insight into cross-border initiatives, new flows, and partnerships that drive volume/ARPU.",
+        "approach_strategy": "Network at Money20/20, Visa Analyst Day; request product roadmap briefings through partner channels."
+      },
+      {
+        "person_name": "Stacy Rasgon",
+        "company": "Bernstein",
+        "position": "Senior Semiconductor Analyst",
+        "relevance_score": 0.73,
+        "networking_reason": "Independent checks on AI chip demand, HBM supply, and WFE cycle.",
+        "approach_strategy": "Subscribe to research; request expert calls; follow social/media appearances."
+      },
+      {
+        "person_name": "Mark Mahaney",
+        "company": "Evercore ISI",
+        "position": "Head of Internet Research",
+        "relevance_score": 0.62,
+        "networking_reason": "Independent perspective on AMZN, GOOGL, META fundamentals and ad/retail trends.",
+        "approach_strategy": "Set research debrief calls; attend Evercore ISI conferences; monitor social and podcast commentary."
+      },
+      {
+        "person_name": "John Dinsdale",
+        "company": "Synergy Research Group",
+        "position": "Chief Analyst",
+        "relevance_score": 0.58,
+        "networking_reason": "Objective data on cloud market share and capex, key to AI infra thesis.",
+        "approach_strategy": "Commission custom data cuts; subscribe to quarterly trackers; schedule analyst briefings."
+      },
+      {
+        "person_name": "Mandy Xu",
+        "company": "Cboe Global Markets",
+        "position": "Head of Markets Intelligence",
+        "relevance_score": 0.56,
+        "networking_reason": "Guidance on cost-effective options overlays and event-driven hedging.",
+        "approach_strategy": "Attend Cboe webinars; request case studies on put spreads/collars; set workshop with overlay PMs."
+      },
+      {
+        "person_name": "C.C. Wei",
+        "company": "TSMC",
+        "position": "CEO",
+        "relevance_score": 0.6,
+        "networking_reason": "Supply-side perspective on advanced nodes and AI capacity timing affecting NVDA/AMAT outlook.",
+        "approach_strategy": "Join TSMC earnings calls; attend technology symposium; request foundry capacity briefings via IR."
+      }
+    ],
+    "key_insights": [
+      "AI infrastructure build-out remains the primary multi-year growth engine for megacap tech and semis; supply of accelerators and HBM is tight but gradually improving.",
+      "Cloud providers (Azure, AWS, Google Cloud) are pivoting from AI capex build to AI service monetization; watch AI attach rates (Copilot, Bedrock workloads) for revenue inflection.",
+      "Workflow automation and AI copilots support durable enterprise software demand; ServiceNow is well positioned for cross-suite expansion.",
+      "GLP-1 therapies reshape healthcare demand; capacity expansion pace and payer coverage determine the slope of Eli Lilly’s revenue curve.",
+      "Digital payments growth is secular; cross-border travel supports Visa’s high-margin volumes, but FX and macro can swing results.",
+      "Index valuations above long-term averages keep the S&P 500 sensitive to rate moves; systematic options overlays and factor tilts improve risk-adjusted participation.",
+      "Supply-chain nodes (TSMC, SK hynix, Micron) are critical leading indicators for NVDA and AMAT; track HBM yields and advanced packaging throughput.",
+      "Regulatory risk toward megacaps persists (antitrust, data privacy, AI safety) and could create headline volatility.",
+      "On-device AI could catalyze refresh cycles in PCs and smartphones, adding an additional leg to the AI demand stack.",
+      "Social and professional signals worth monitoring: cloud job postings in AI/ML, AWS/Azure/Google Cloud product release velocity, weekly GLP-1 prescription trends (IQVIA), Visa cross-border volume updates, and SPX options skew levels."
+    ],
+    "actionable_intelligence": [
+      "Implement a core-satellite structure: 50% SPY/VOO core with a 50–70% notional overlay; 20% equal-weight MSFT, NVDA, AMZN, GOOGL, META, AVGO, LLY, NOW, AMAT, V (~2% each); 20% bond ballast (10% UST 2–5y, 10% TIPS); 10% diversifiers (5% gold, 5% cash/T-bills).",
+      "Overlay design: In low implied volatility regimes, prefer 3–6 month 5–10% OTM SPY put spreads; when IV is rich, shift to zero-/low-cost collars or fund puts with covered calls. Roll quarterly and increase notional when index multiples stretch vs earnings.",
+      "Single-name risk control: For NVDA, AVGO, NOW, AMAT, META, add earnings-window 10–15% OTM put spreads or collars; cap single-name size at ~2% and enforce stop-and-review at −20%.",
+      "Data watchlist cadence (monthly/quarterly): track hyperscaler capex guides (MSFT/AMZN/GOOGL), NVIDIA order backlog/lead times, HBM output from SK hynix/Micron, WFE bookings at AMAT, GLP-1 weekly TRx and capacity updates at Lilly, Visa cross-border volume growth, and credit/rate conditions.",
+      "Scenario hedges: If growth slows and rates fall, extend duration (shift part of UST 2–5y toward 7–10y). If risk spreads widen, add a min-vol/quality ETF sleeve. Into event windows (CPI/Fed/earnings), layer tail-risk SPY put spreads.",
+      "Networking plan: Secure meetings around GTC, re:Invent, Microsoft Ignite/Build, Google Cloud Next, ServiceNow Knowledge, SEMICON West, JPM Healthcare, Money20/20; prioritize product GMs and CFOs for forward-looking KPIs.",
+      "Social/professional monitoring: Follow Jensen Huang, Scott Guthrie, Matt Garman, Thomas Kurian, Bill McDermott, David Ricks, and Stacy Rasgon on LinkedIn/X; set alerts for major product blogs (Azure, AWS, Google Cloud) and for Cboe derivative strategy notes.",
+      "Valuation/risk discipline: Rebalance quarterly; trim names that breach position caps or show crowding extremes; add on 10–15% broad pullbacks in high-quality names.",
+      "Compliance and validation: Re-validate all figures, roles, and guidance with the latest company filings, earnings transcripts, and official IR updates before trading."
+    ],
+    "risk_factors": [
+      "AI capex digestion or pause leading to near-term downside for NVDA, AVGO, AMAT and slower cloud growth.",
+      "Higher-for-longer interest rates compressing equity multiples and tightening financial conditions.",
+      "Regulatory overhang on megacaps (antitrust actions, privacy rules, AI safety frameworks) causing fines, product changes, or constrained M&A.",
+      "US–China tech export controls, supply-chain disruptions, or geopolitical shocks impacting semis (NVDA, AMAT) and advanced packaging.",
+      "HBM yield constraints and substrate/bonding bottlenecks limiting AI accelerator shipments.",
+      "GLP-1 risks: manufacturing scale-up delays, safety signals, or payer pushback on reimbursement reducing uptake; competition from Novo Nordisk.",
+      "Ad market cyclicality affecting META/GOOGL; shifts in ATT/privacy policies dampening targeting efficiency.",
+      "Options overlay execution risk: basis mismatch, theta decay, roll slippage, and liquidity gaps during stress.",
+      "Cross-border travel slowdown from macro/geopolitical events hurting Visa’s high-margin volumes.",
+      "Earnings recession triggered by consumer slowdown or margin compression."
+    ],
+    "growth_opportunities": [
+      "Faster AI monetization: rising Copilot seat attach, AWS Bedrock and Google Cloud AI workload growth, and platform-driven price/mix uplift.",
+      "Custom silicon and high-speed networking share gains for Broadcom as hyperscalers scale AI clusters.",
+      "NVIDIA software/networking monetization (NVLink/InfiniBand, CUDA ecosystem) adding durability beyond hardware cycles.",
+      "Applied Materials upside from hybrid bonding, advanced packaging, and AI-node WFE demand.",
+      "On-device AI stimulating PC and smartphone refresh cycles, expanding total addressable market for AI-enabled software.",
+      "Eli Lilly GLP-1 capacity expansions, label expansions (e.g., comorbidity indications), and international rollouts.",
+      "ServiceNow expansion into security operations and industry workflows with AI copilots increasing ARPU.",
+      "Visa new flows (B2B, remittances, account-to-account partnerships) and ongoing tap-to-pay penetration.",
+      "Portfolio alpha via disciplined rebalancing and buy-the-dip adds during broad market pullbacks with quality tilt."
+    ]
+  },
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "id": "SP500",
+        "name": "S&P 500 Index",
+        "type": "index",
+        "importance_score": 0.95,
+        "confidence": 0.95
+      },
+      {
+        "id": "SPY",
+        "name": "SPDR S&P 500 ETF Trust (SPY)",
+        "type": "etf",
+        "importance_score": 0.78,
+        "confidence": 0.95
+      },
+      {
+        "id": "VOO",
+        "name": "Vanguard S&P 500 ETF (VOO)",
+        "type": "etf",
+        "importance_score": 0.75,
+        "confidence": 0.95
+      },
+      {
+        "id": "UST_2_5Y",
+        "name": "U.S. Treasuries (2–5 year)",
+        "type": "fixed_income",
+        "importance_score": 0.6,
+        "confidence": 0.95
+      },
+      {
+        "id": "UST_7_10Y",
+        "name": "U.S. Treasuries (7–10 year)",
+        "type": "fixed_income",
+        "importance_score": 0.45,
+        "confidence": 0.9
+      },
+      {
+        "id": "TIPS",
+        "name": "Treasury Inflation-Protected Securities (TIPS)",
+        "type": "fixed_income",
+        "importance_score": 0.62,
+        "confidence": 0.95
+      },
+      {
+        "id": "GOLD",
+        "name": "Gold",
+        "type": "commodity",
+        "importance_score": 0.45,
+        "confidence": 0.9
+      },
+      {
+        "id": "TBILLS",
+        "name": "Cash/T-Bills (dry powder)",
+        "type": "cash",
+        "importance_score": 0.5,
+        "confidence": 0.95
+      },
+      {
+        "id": "QUALITY_FACTOR",
+        "name": "Quality Factor",
+        "type": "factor",
+        "importance_score": 0.7,
+        "confidence": 0.9
+      },
+      {
+        "id": "MIN_VOL_FACTOR",
+        "name": "Minimum Volatility Factor",
+        "type": "factor",
+        "importance_score": 0.5,
+        "confidence": 0.9
+      },
+      {
+        "id": "OPTIONS_OVERLAY",
+        "name": "Index Options Overlay",
+        "type": "strategy",
+        "importance_score": 0.8,
+        "confidence": 0.95
+      },
+      {
+        "id": "PROTECTIVE_PUT_SPREAD",
+        "name": "Protective Put Spread",
+        "type": "derivative",
+        "importance_score": 0.52,
+        "confidence": 0.95
+      },
+      {
+        "id": "COLLAR",
+        "name": "Collar",
+        "type": "derivative",
+        "importance_score": 0.5,
+        "confidence": 0.95
+      },
+      {
+        "id": "COVERED_CALLS",
+        "name": "Covered Calls",
+        "type": "derivative",
+        "importance_score": 0.4,
+        "confidence": 0.9
+      },
+      {
+        "id": "TAIL_RISK_PUT_SPREAD",
+        "name": "Tail-Risk Put Spread",
+        "type": "derivative",
+        "importance_score": 0.35,
+        "confidence": 0.85
+      },
+      {
+        "id": "TECHNOLOGY",
+        "name": "Technology Sector",
+        "type": "industry",
+        "importance_score": 0.9,
+        "confidence": 0.95
+      },
+      {
+        "id": "HEALTHCARE",
+        "name": "Healthcare Sector",
+        "type": "industry",
+        "importance_score": 0.7,
+        "confidence": 0.95
+      },
+      {
+        "id": "FIN_SERVICES",
+        "name": "Financial Services Sector",
+        "type": "industry",
+        "importance_score": 0.6,
+        "confidence": 0.9
+      },
+      {
+        "id": "SEMICONDUCTORS",
+        "name": "Semiconductor Industry",
+        "type": "industry",
+        "importance_score": 0.8,
+        "confidence": 0.95
+      },
+      {
+        "id": "AI_INFRASTRUCTURE",
+        "name": "AI Infrastructure Build-out",
+        "type": "trend",
+        "importance_score": 0.95,
+        "confidence": 0.95
+      },
+      {
+        "id": "ON_DEVICE_AI",
+        "name": "On-Device AI",
+        "type": "trend",
+        "importance_score": 0.55,
+        "confidence": 0.8
+      },
+      {
+        "id": "CLOUD_COMPUTING",
+        "name": "Cloud Computing",
+        "type": "trend",
+        "importance_score": 0.85,
+        "confidence": 0.95
+      },
+      {
+        "id": "WORKFLOW_AUTOMATION",
+        "name": "Workflow Automation",
+        "type": "trend",
+        "importance_score": 0.75,
+        "confidence": 0.9
+      },
+      {
+        "id": "CYBERSECURITY",
+        "name": "Cybersecurity",
+        "type": "trend",
+        "importance_score": 0.6,
+        "confidence": 0.85
+      },
+      {
+        "id": "DIGITAL_PAYMENTS",
+        "name": "Digital Payments",
+        "type": "trend",
+        "importance_score": 0.7,
+        "confidence": 0.9
+      },
+      {
+        "id": "CROSS_BORDER_TRAVEL",
+        "name": "Cross-Border Travel",
+        "type": "trend",
+        "importance_score": 0.55,
+        "confidence": 0.85
+      },
+      {
+        "id": "GLP1_THERAPIES",
+        "name": "GLP-1 Obesity/Diabetes Therapies",
+        "type": "trend",
+        "importance_score": 0.85,
+        "confidence": 0.95
+      },
+      {
+        "id": "HBM_PACKAGING",
+        "name": "HBM Advanced Packaging",
+        "type": "trend",
+        "importance_score": 0.65,
+        "confidence": 0.9
+      },
+      {
+        "id": "WAFER_FAB_EQUIPMENT",
+        "name": "Wafer Fab Equipment (WFE)",
+        "type": "trend",
+        "importance_score": 0.65,
+        "confidence": 0.9
+      },
+      {
+        "id": "CUSTOM_SILICON",
+        "name": "Custom Silicon",
+        "type": "trend",
+        "importance_score": 0.6,
+        "confidence": 0.85
+      },
+      {
+        "id": "NETWORKING_TREND",
+        "name": "High-Speed Networking",
+        "type": "trend",
+        "importance_score": 0.6,
+        "confidence": 0.9
+      },
+      {
+        "id": "RATES",
+        "name": "Higher-for-Longer Rates",
+        "type": "macro",
+        "importance_score": 0.8,
+        "confidence": 0.9
+      },
+      {
+        "id": "INFLATION",
+        "name": "Inflation",
+        "type": "macro",
+        "importance_score": 0.7,
+        "confidence": 0.9
+      },
+      {
+        "id": "EARNINGS_RECESSION",
+        "name": "Earnings Recession",
+        "type": "macro",
+        "importance_score": 0.65,
+        "confidence": 0.85
+      },
+      {
+        "id": "REGULATORY_RISK",
+        "name": "Regulatory/Antitrust Risk",
+        "type": "macro",
+        "importance_score": 0.65,
+        "confidence": 0.9
+      },
+      {
+        "id": "US_CONSUMER",
+        "name": "U.S. Consumer Resilience",
+        "type": "macro",
+        "importance_score": 0.55,
+        "confidence": 0.85
+      },
+      {
+        "id": "MSFT",
+        "name": "Microsoft (MSFT)",
+        "type": "company",
+        "importance_score": 0.95,
+        "confidence": 0.95
+      },
+      {
+        "id": "NVDA",
+        "name": "NVIDIA (NVDA)",
+        "type": "company",
+        "importance_score": 0.95,
+        "confidence": 0.95
+      },
+      {
+        "id": "AMZN",
+        "name": "Amazon (AMZN)",
+        "type": "company",
+        "importance_score": 0.92,
+        "confidence": 0.95
+      },
+      {
+        "id": "GOOGL",
+        "name": "Alphabet (GOOGL)",
+        "type": "company",
+        "importance_score": 0.9,
+        "confidence": 0.95
+      },
+      {
+        "id": "META",
+        "name": "Meta Platforms (META)",
+        "type": "company",
+        "importance_score": 0.88,
+        "confidence": 0.95
+      },
+      {
+        "id": "AVGO",
+        "name": "Broadcom (AVGO)",
+        "type": "company",
+        "importance_score": 0.85,
+        "confidence": 0.9
+      },
+      {
+        "id": "LLY",
+        "name": "Eli Lilly (LLY)",
+        "type": "company",
+        "importance_score": 0.86,
+        "confidence": 0.95
+      },
+      {
+        "id": "NOW",
+        "name": "ServiceNow (NOW)",
+        "type": "company",
+        "importance_score": 0.82,
+        "confidence": 0.9
+      },
+      {
+        "id": "AMAT",
+        "name": "Applied Materials (AMAT)",
+        "type": "company",
+        "importance_score": 0.83,
+        "confidence": 0.9
+      },
+      {
+        "id": "V",
+        "name": "Visa (V)",
+        "type": "company",
+        "importance_score": 0.84,
+        "confidence": 0.95
+      },
+      {
+        "id": "AZURE",
+        "name": "Microsoft Azure",
+        "type": "product",
+        "importance_score": 0.7,
+        "confidence": 0.95
+      },
+      {
+        "id": "MICROSOFT_COPILOT",
+        "name": "Microsoft Copilot",
+        "type": "product",
+        "importance_score": 0.58,
+        "confidence": 0.9
+      },
+      {
+        "id": "AWS",
+        "name": "Amazon Web Services (AWS)",
+        "type": "product",
+        "importance_score": 0.75,
+        "confidence": 0.95
+      },
+      {
+        "id": "GOOGLE_CLOUD",
+        "name": "Google Cloud",
+        "type": "product",
+        "importance_score": 0.6,
+        "confidence": 0.9
+      },
+      {
+        "id": "YOUTUBE",
+        "name": "YouTube",
+        "type": "product",
+        "importance_score": 0.55,
+        "confidence": 0.9
+      },
+      {
+        "id": "SEARCH_ADS",
+        "name": "Search Advertising",
+        "type": "product",
+        "importance_score": 0.55,
+        "confidence": 0.9
+      },
+      {
+        "id": "REELS",
+        "name": "Reels",
+        "type": "product",
+        "importance_score": 0.5,
+        "confidence": 0.9
+      },
+      {
+        "id": "REALITY_LABS",
+        "name": "Reality Labs",
+        "type": "product",
+        "importance_score": 0.4,
+        "confidence": 0.8
+      },
+      {
+        "id": "INFRA_SOFTWARE",
+        "name": "Infrastructure Software",
+        "type": "product",
+        "importance_score": 0.45,
+        "confidence": 0.85
+      },
+      {
+        "id": "OBESITY_TREATMENT",
+        "name": "Obesity Treatment Franchise",
+        "type": "product",
+        "importance_score": 0.62,
+        "confidence": 0.95
+      },
+      {
+        "id": "TSMC",
+        "name": "TSMC",
+        "type": "company",
+        "importance_score": 0.55,
+        "confidence": 0.95
+      },
+      {
+        "id": "SK_HYNIX",
+        "name": "SK hynix",
+        "type": "company",
+        "importance_score": 0.5,
+        "confidence": 0.9
+      },
+      {
+        "id": "MICRON",
+        "name": "Micron Technology",
+        "type": "company",
+        "importance_score": 0.5,
+        "confidence": 0.95
+      },
+      {
+        "id": "SATYA_NADELLA",
+        "name": "Satya Nadella",
+        "type": "person",
+        "importance_score": 0.75,
+        "confidence": 0.95
+      },
+      {
+        "id": "JENSEN_HUANG",
+        "name": "Jensen Huang",
+        "type": "person",
+        "importance_score": 0.78,
+        "confidence": 0.95
+      },
+      {
+        "id": "ANDY_JASSY",
+        "name": "Andy Jassy",
+        "type": "person",
+        "importance_score": 0.6,
+        "confidence": 0.95
+      },
+      {
+        "id": "MATT_GARMAN",
+        "name": "Matt Garman",
+        "type": "person",
+        "importance_score": 0.58,
+        "confidence": 0.9
+      },
+      {
+        "id": "SUNDAR_PICHAI",
+        "name": "Sundar Pichai",
+        "type": "person",
+        "importance_score": 0.6,
+        "confidence": 0.95
+      },
+      {
+        "id": "ANAT_ASHKENAZI",
+        "name": "Anat Ashkenazi",
+        "type": "person",
+        "importance_score": 0.45,
+        "confidence": 0.9
+      },
+      {
+        "id": "MARK_ZUCKERBERG",
+        "name": "Mark Zuckerberg",
+        "type": "person",
+        "importance_score": 0.6,
+        "confidence": 0.95
+      },
+      {
+        "id": "HOCK_TAN",
+        "name": "Hock Tan",
+        "type": "person",
+        "importance_score": 0.55,
+        "confidence": 0.95
+      },
+      {
+        "id": "DAVID_RICKS",
+        "name": "David Ricks",
+        "type": "person",
+        "importance_score": 0.55,
+        "confidence": 0.95
+      },
+      {
+        "id": "BILL_MCDERMOTT",
+        "name": "Bill McDermott",
+        "type": "person",
+        "importance_score": 0.55,
+        "confidence": 0.95
+      },
+      {
+        "id": "GARY_DICKERSON",
+        "name": "Gary Dickerson",
+        "type": "person",
+        "importance_score": 0.55,
+        "confidence": 0.95
+      },
+      {
+        "id": "RYAN_MCINERNEY",
+        "name": "Ryan McInerney",
+        "type": "person",
+        "importance_score": 0.55,
+        "confidence": 0.95
+      },
+      {
+        "id": "COLETTE_KRESS",
+        "name": "Colette Kress",
+        "type": "person",
+        "importance_score": 0.5,
+        "confidence": 0.95
+      },
+      {
+        "id": "THOMAS_KURIAN",
+        "name": "Thomas Kurian",
+        "type": "person",
+        "importance_score": 0.45,
+        "confidence": 0.95
+      },
+      {
+        "id": "SCOTT_GUTHRIE",
+        "name": "Scott Guthrie",
+        "type": "person",
+        "importance_score": 0.48,
+        "confidence": 0.95
+      },
+      {
+        "id": "AMY_HOOD",
+        "name": "Amy Hood",
+        "type": "person",
+        "importance_score": 0.42,
+        "confidence": 0.95
+      },
+      {
+        "id": "NEAL_MOHAN",
+        "name": "Neal Mohan",
+        "type": "person",
+        "importance_score": 0.4,
+        "confidence": 0.95
+      },
+      {
+        "id": "ANDREW_BOSWORTH",
+        "name": "Andrew Bosworth",
+        "type": "person",
+        "importance_score": 0.4,
+        "confidence": 0.95
+      },
+      {
+        "id": "KIRSTEN_SPEARS",
+        "name": "Kirsten Spears",
+        "type": "person",
+        "importance_score": 0.35,
+        "confidence": 0.9
+      },
+      {
+        "id": "BRICE_HILL",
+        "name": "Brice Hill",
+        "type": "person",
+        "importance_score": 0.35,
+        "confidence": 0.95
+      },
+      {
+        "id": "CHRIS_SUH",
+        "name": "Chris Suh",
+        "type": "person",
+        "importance_score": 0.35,
+        "confidence": 0.9
+      },
+      {
+        "id": "STACY_RASGON",
+        "name": "Stacy Rasgon",
+        "type": "person",
+        "importance_score": 0.4,
+        "confidence": 0.95
+      },
+      {
+        "id": "MARK_MAHANEY",
+        "name": "Mark Mahaney",
+        "type": "person",
+        "importance_score": 0.38,
+        "confidence": 0.95
+      },
+      {
+        "id": "KIRK_MATERNE",
+        "name": "Kirk Materne",
+        "type": "person",
+        "importance_score": 0.35,
+        "confidence": 0.9
+      },
+      {
+        "id": "DAVID_RISINGER",
+        "name": "David Risinger",
+        "type": "person",
+        "importance_score": 0.35,
+        "confidence": 0.9
+      },
+      {
+        "id": "JOHN_DINSDALE",
+        "name": "John Dinsdale",
+        "type": "person",
+        "importance_score": 0.35,
+        "confidence": 0.95
+      },
+      {
+        "id": "MANDY_XU",
+        "name": "Mandy Xu",
+        "type": "person",
+        "importance_score": 0.33,
+        "confidence": 0.95
+      },
+      {
+        "id": "ROCKY_FISHMAN",
+        "name": "Rocky Fishman",
+        "type": "person",
+        "importance_score": 0.3,
+        "confidence": 0.9
+      },
+      {
+        "id": "C_C_WEI",
+        "name": "C.C. Wei",
+        "type": "person",
+        "importance_score": 0.35,
+        "confidence": 0.95
+      },
+      {
+        "id": "SANJAY_MEHROTRA",
+        "name": "Sanjay Mehrotra",
+        "type": "person",
+        "importance_score": 0.33,
+        "confidence": 0.95
+      },
+      {
+        "id": "JACK_FORESTELL",
+        "name": "Jack Forestell",
+        "type": "person",
+        "importance_score": 0.3,
+        "confidence": 0.9
+      },
+      {
+        "id": "MIKE_MASON",
+        "name": "Mike Mason",
+        "type": "person",
+        "importance_score": 0.32,
+        "confidence": 0.9
+      },
+      {
+        "id": "CORE_SATELLITE_STRATEGY",
+        "name": "Core-Satellite Portfolio Architecture",
+        "type": "strategy",
+        "importance_score": 0.85,
+        "confidence": 0.95
+      },
+      {
+        "id": "ALPHA_SATELLITE",
+        "name": "Alpha Satellite Sleeve",
+        "type": "strategy",
+        "importance_score": 0.78,
+        "confidence": 0.95
+      },
+      {
+        "id": "DEFENSIVE_BALLAST",
+        "name": "Defensive Bond Ballast",
+        "type": "strategy",
+        "importance_score": 0.65,
+        "confidence": 0.95
+      },
+      {
+        "id": "DIVERSIFIERS",
+        "name": "Diversifiers Sleeve",
+        "type": "strategy",
+        "importance_score": 0.5,
+        "confidence": 0.95
+      }
+    ],
+    "edges": [
+      {
+        "source": "SPY",
+        "target": "SP500",
+        "relationship_type": "tracks",
+        "strength": 0.95
+      },
+      {
+        "source": "VOO",
+        "target": "SP500",
+        "relationship_type": "tracks",
+        "strength": 0.95
+      },
+      {
+        "source": "CORE_SATELLITE_STRATEGY",
+        "target": "SPY",
+        "relationship_type": "uses",
+        "strength": 0.8
+      },
+      {
+        "source": "CORE_SATELLITE_STRATEGY",
+        "target": "VOO",
+        "relationship_type": "uses",
+        "strength": 0.8
+      },
+      {
+        "source": "CORE_SATELLITE_STRATEGY",
+        "target": "ALPHA_SATELLITE",
+        "relationship_type": "includes",
+        "strength": 0.95
+      },
+      {
+        "source": "CORE_SATELLITE_STRATEGY",
+        "target": "DEFENSIVE_BALLAST",
+        "relationship_type": "includes",
+        "strength": 0.95
+      },
+      {
+        "source": "CORE_SATELLITE_STRATEGY",
+        "target": "DIVERSIFIERS",
+        "relationship_type": "includes",
+        "strength": 0.95
+      },
+      {
+        "source": "CORE_SATELLITE_STRATEGY",
+        "target": "OPTIONS_OVERLAY",
+        "relationship_type": "includes",
+        "strength": 0.9
+      },
+      {
+        "source": "OPTIONS_OVERLAY",
+        "target": "PROTECTIVE_PUT_SPREAD",
+        "relationship_type": "composed_of",
+        "strength": 0.8
+      },
+      {
+        "source": "OPTIONS_OVERLAY",
+        "target": "COLLAR",
+        "relationship_type": "composed_of",
+        "strength": 0.8
+      },
+      {
+        "source": "OPTIONS_OVERLAY",
+        "target": "COVERED_CALLS",
+        "relationship_type": "composed_of",
+        "strength": 0.6
+      },
+      {
+        "source": "OPTIONS_OVERLAY",
+        "target": "TAIL_RISK_PUT_SPREAD",
+        "relationship_type": "composed_of",
+        "strength": 0.6
+      },
+      {
+        "source": "DEFENSIVE_BALLAST",
+        "target": "UST_2_5Y",
+        "relationship_type": "allocates_to",
+        "strength": 0.85
+      },
+      {
+        "source": "DEFENSIVE_BALLAST",
+        "target": "TIPS",
+        "relationship_type": "allocates_to",
+        "strength": 0.85
+      },
+      {
+        "source": "DIVERSIFIERS",
+        "target": "GOLD",
+        "relationship_type": "allocates_to",
+        "strength": 0.8
+      },
+      {
+        "source": "DIVERSIFIERS",
+        "target": "TBILLS",
+        "relationship_type": "allocates_to",
+        "strength": 0.8
+      },
+      {
+        "source": "MSFT",
+        "target": "TECHNOLOGY",
+        "relationship_type": "operates_in",
+        "strength": 0.95
+      },
+      {
+        "source": "MSFT",
+        "target": "AI_INFRASTRUCTURE",
+        "relationship_type": "benefits_from",
+        "strength": 0.85
+      },
+      {
+        "source": "MSFT",
+        "target": "CLOUD_COMPUTING",
+        "relationship_type": "leader_in",
+        "strength": 0.85
+      },
+      {
+        "source": "NVDA",
+        "target": "SEMICONDUCTORS",
+        "relationship_type": "operates_in",
+        "strength": 0.95
+      },
+      {
+        "source": "NVDA",
+        "target": "AI_INFRASTRUCTURE",
+        "relationship_type": "enables",
+        "strength": 0.95
+      },
+      {
+        "source": "NVDA",
+        "target": "NETWORKING_TREND",
+        "relationship_type": "expanding_into",
+        "strength": 0.7
+      },
+      {
+        "source": "NVDA",
+        "target": "TSMC",
+        "relationship_type": "manufactured_by",
+        "strength": 0.85
+      },
+      {
+        "source": "NVDA",
+        "target": "SK_HYNIX",
+        "relationship_type": "supplied_by",
+        "strength": 0.7
+      },
+      {
+        "source": "NVDA",
+        "target": "MICRON",
+        "relationship_type": "supplied_by",
+        "strength": 0.6
+      },
+      {
+        "source": "AMZN",
+        "target": "CLOUD_COMPUTING",
+        "relationship_type": "leader_in",
+        "strength": 0.9
+      },
+      {
+        "source": "AMZN",
+        "target": "AI_INFRASTRUCTURE",
+        "relationship_type": "invests_in",
+        "strength": 0.75
+      },
+      {
+        "source": "GOOGL",
+        "target": "CLOUD_COMPUTING",
+        "relationship_type": "expanding_in",
+        "strength": 0.75
+      },
+      {
+        "source": "GOOGL",
+        "target": "SEARCH_ADS",
+        "relationship_type": "owns",
+        "strength": 0.9
+      },
+      {
+        "source": "GOOGL",
+        "target": "YOUTUBE",
+        "relationship_type": "owns",
+        "strength": 0.9
+      },
+      {
+        "source": "META",
+        "target": "REELS",
+        "relationship_type": "owns",
+        "strength": 0.8
+      },
+      {
+        "source": "META",
+        "target": "REALITY_LABS",
+        "relationship_type": "operates",
+        "strength": 0.6
+      },
+      {
+        "source": "AVGO",
+        "target": "CUSTOM_SILICON",
+        "relationship_type": "leader_in",
+        "strength": 0.7
+      },
+      {
+        "source": "AVGO",
+        "target": "NETWORKING_TREND",
+        "relationship_type": "leader_in",
+        "strength": 0.75
+      },
+      {
+        "source": "AVGO",
+        "target": "INFRA_SOFTWARE",
+        "relationship_type": "owns",
+        "strength": 0.6
+      },
+      {
+        "source": "LLY",
+        "target": "GLP1_THERAPIES",
+        "relationship_type": "leader_in",
+        "strength": 0.9
+      },
+      {
+        "source": "LLY",
+        "target": "OBESITY_TREATMENT",
+        "relationship_type": "owns",
+        "strength": 0.8
+      },
+      {
+        "source": "NOW",
+        "target": "WORKFLOW_AUTOMATION",
+        "relationship_type": "leader_in",
+        "strength": 0.85
+      },
+      {
+        "source": "AMAT",
+        "target": "WAFER_FAB_EQUIPMENT",
+        "relationship_type": "leader_in",
+        "strength": 0.85
+      },
+      {
+        "source": "AMAT",
+        "target": "HBM_PACKAGING",
+        "relationship_type": "benefits_from",
+        "strength": 0.7
+      },
+      {
+        "source": "V",
+        "target": "DIGITAL_PAYMENTS",
+        "relationship_type": "leader_in",
+        "strength": 0.9
+      },
+      {
+        "source": "V",
+        "target": "CROSS_BORDER_TRAVEL",
+        "relationship_type": "benefits_from",
+        "strength": 0.7
+      },
+      {
+        "source": "RATES",
+        "target": "SP500",
+        "relationship_type": "negatively_impacts",
+        "strength": 0.7
+      },
+      {
+        "source": "INFLATION",
+        "target": "TIPS",
+        "relationship_type": "hedged_by",
+        "strength": 0.8
+      },
+      {
+        "source": "REGULATORY_RISK",
+        "target": "MSFT",
+        "relationship_type": "exposes",
+        "strength": 0.5
+      },
+      {
+        "source": "REGULATORY_RISK",
+        "target": "GOOGL",
+        "relationship_type": "exposes",
+        "strength": 0.7
+      },
+      {
+        "source": "REGULATORY_RISK",
+        "target": "META",
+        "relationship_type": "exposes",
+        "strength": 0.65
+      },
+      {
+        "source": "EARNINGS_RECESSION",
+        "target": "SP500",
+        "relationship_type": "negatively_impacts",
+        "strength": 0.65
+      },
+      {
+        "source": "US_CONSUMER",
+        "target": "SP500",
+        "relationship_type": "supports",
+        "strength": 0.6
+      },
+      {
+        "source": "MSFT",
+        "target": "AZURE",
+        "relationship_type": "owns",
+        "strength": 0.95
+      },
+      {
+        "source": "MSFT",
+        "target": "MICROSOFT_COPILOT",
+        "relationship_type": "owns",
+        "strength": 0.9
+      },
+      {
+        "source": "AMZN",
+        "target": "AWS",
+        "relationship_type": "owns",
+        "strength": 0.95
+      },
+      {
+        "source": "GOOGL",
+        "target": "GOOGLE_CLOUD",
+        "relationship_type": "owns",
+        "strength": 0.95
+      },
+      {
+        "source": "SATYA_NADELLA",
+        "target": "MSFT",
+        "relationship_type": "leads",
+        "strength": 0.95
+      },
+      {
+        "source": "JENSEN_HUANG",
+        "target": "NVDA",
+        "relationship_type": "leads",
+        "strength": 0.95
+      },
+      {
+        "source": "ANDY_JASSY",
+        "target": "AMZN",
+        "relationship_type": "leads",
+        "strength": 0.95
+      },
+      {
+        "source": "MATT_GARMAN",
+        "target": "AWS",
+        "relationship_type": "leads",
+        "strength": 0.8
+      },
+      {
+        "source": "SUNDAR_PICHAI",
+        "target": "GOOGL",
+        "relationship_type": "leads",
+        "strength": 0.95
+      },
+      {
+        "source": "ANAT_ASHKENAZI",
+        "target": "GOOGL",
+        "relationship_type": "executive_at",
+        "strength": 0.8
+      },
+      {
+        "source": "MARK_ZUCKERBERG",
+        "target": "META",
+        "relationship_type": "leads",
+        "strength": 0.95
+      },
+      {
+        "source": "HOCK_TAN",
+        "target": "AVGO",
+        "relationship_type": "leads",
+        "strength": 0.95
+      },
+      {
+        "source": "DAVID_RICKS",
+        "target": "LLY",
+        "relationship_type": "leads",
+        "strength": 0.95
+      },
+      {
+        "source": "BILL_MCDERMOTT",
+        "target": "NOW",
+        "relationship_type": "leads",
+        "strength": 0.95
+      },
+      {
+        "source": "GARY_DICKERSON",
+        "target": "AMAT",
+        "relationship_type": "leads",
+        "strength": 0.95
+      },
+      {
+        "source": "RYAN_MCINERNEY",
+        "target": "V",
+        "relationship_type": "leads",
+        "strength": 0.95
+      },
+      {
+        "source": "COLETTE_KRESS",
+        "target": "NVDA",
+        "relationship_type": "executive_at",
+        "strength": 0.9
+      },
+      {
+        "source": "THOMAS_KURIAN",
+        "target": "GOOGLE_CLOUD",
+        "relationship_type": "leads",
+        "strength": 0.85
+      },
+      {
+        "source": "SCOTT_GUTHRIE",
+        "target": "AZURE",
+        "relationship_type": "oversees",
+        "strength": 0.85
+      },
+      {
+        "source": "AMY_HOOD",
+        "target": "MSFT",
+        "relationship_type": "executive_at",
+        "strength": 0.9
+      },
+      {
+        "source": "NEAL_MOHAN",
+        "target": "YOUTUBE",
+        "relationship_type": "leads",
+        "strength": 0.85
+      },
+      {
+        "source": "ANDREW_BOSWORTH",
+        "target": "REALITY_LABS",
+        "relationship_type": "oversees",
+        "strength": 0.8
+      },
+      {
+        "source": "KIRSTEN_SPEARS",
+        "target": "AVGO",
+        "relationship_type": "executive_at",
+        "strength": 0.85
+      },
+      {
+        "source": "BRICE_HILL",
+        "target": "AMAT",
+        "relationship_type": "executive_at",
+        "strength": 0.85
+      },
+      {
+        "source": "CHRIS_SUH",
+        "target": "V",
+        "relationship_type": "executive_at",
+        "strength": 0.85
+      },
+      {
+        "source": "AMAT",
+        "target": "TSMC",
+        "relationship_type": "supplier_to",
+        "strength": 0.7
+      },
+      {
+        "source": "AMAT",
+        "target": "SK_HYNIX",
+        "relationship_type": "supplier_to",
+        "strength": 0.6
+      },
+      {
+        "source": "AMAT",
+        "target": "MICRON",
+        "relationship_type": "supplier_to",
+        "strength": 0.6
+      },
+      {
+        "source": "RATES",
+        "target": "OPTIONS_OVERLAY",
+        "relationship_type": "influences",
+        "strength": 0.6
+      },
+      {
+        "source": "AI_INFRASTRUCTURE",
+        "target": "SEMICONDUCTORS",
+        "relationship_type": "drives_demand_for",
+        "strength": 0.85
+      },
+      {
+        "source": "AI_INFRASTRUCTURE",
+        "target": "CLOUD_COMPUTING",
+        "relationship_type": "accelerates",
+        "strength": 0.8
+      },
+      {
+        "source": "GLP1_THERAPIES",
+        "target": "HEALTHCARE",
+        "relationship_type": "reshapes",
+        "strength": 0.75
+      },
+      {
+        "source": "DIGITAL_PAYMENTS",
+        "target": "FIN_SERVICES",
+        "relationship_type": "transforms",
+        "strength": 0.7
+      },
+      {
+        "source": "STACY_RASGON",
+        "target": "NVDA",
+        "relationship_type": "analyzes",
+        "strength": 0.6
+      },
+      {
+        "source": "MARK_MAHANEY",
+        "target": "AMZN",
+        "relationship_type": "analyzes",
+        "strength": 0.55
+      },
+      {
+        "source": "KIRK_MATERNE",
+        "target": "NOW",
+        "relationship_type": "analyzes",
+        "strength": 0.55
+      },
+      {
+        "source": "DAVID_RISINGER",
+        "target": "LLY",
+        "relationship_type": "analyzes",
+        "strength": 0.55
+      },
+      {
+        "source": "JOHN_DINSDALE",
+        "target": "CLOUD_COMPUTING",
+        "relationship_type": "tracks",
+        "strength": 0.6
+      },
+      {
+        "source": "MANDY_XU",
+        "target": "OPTIONS_OVERLAY",
+        "relationship_type": "expert_on",
+        "strength": 0.6
+      },
+      {
+        "source": "ROCKY_FISHMAN",
+        "target": "OPTIONS_OVERLAY",
+        "relationship_type": "expert_on",
+        "strength": 0.55
+      },
+      {
+        "source": "MIKE_MASON",
+        "target": "LLY",
+        "relationship_type": "executive_at",
+        "strength": 0.8
+      },
+      {
+        "source": "C_C_WEI",
+        "target": "TSMC",
+        "relationship_type": "leads",
+        "strength": 0.9
+      },
+      {
+        "source": "SANJAY_MEHROTRA",
+        "target": "MICRON",
+        "relationship_type": "leads",
+        "strength": 0.9
+      }
+    ],
+    "metrics": {
+      "nodes_count": 95,
+      "edges_count": 92,
+      "density": 0.010302351623740201,
+      "average_clustering": 0.01751044277360067,
+      "centrality_measures": {
+        "degree_centrality": [
+          [
+            "NVDA",
+            0.09574468085106383
+          ],
+          [
+            "OPTIONS_OVERLAY",
+            0.0851063829787234
+          ],
+          [
+            "MSFT",
+            0.0851063829787234
+          ],
+          [
+            "GOOGL",
+            0.07446808510638298
+          ],
+          [
+            "AMAT",
+            0.07446808510638298
+          ]
+        ],
+        "betweenness_centrality": [
+          [
+            "NVDA",
+            0.0024021962937542897
+          ],
+          [
+            "MSFT",
+            0.0020018302447952414
+          ],
+          [
+            "OPTIONS_OVERLAY",
+            0.0018302447952413636
+          ],
+          [
+            "GOOGL",
+            0.00131548844657973
+          ],
+          [
+            "AI_INFRASTRUCTURE",
+            0.0012582932967284376
+          ]
+        ],
+        "closeness_centrality": [
+          [
+            "CLOUD_COMPUTING",
+            0.09078014184397162
+          ],
+          [
+            "AI_INFRASTRUCTURE",
+            0.0677491601343785
+          ],
+          [
+            "SEMICONDUCTORS",
+            0.05673758865248226
+          ],
+          [
+            "SP500",
+            0.054711246200607896
+          ],
+          [
+            "TSMC",
+            0.05237315875613748
+          ]
+        ]
+      }
+    }
+  },
+  "networking_plan": "Below is a focused, OSINT-driven networking strategy designed to surface investable insights and build durable access across AI/cloud, semis, enterprise software, healthcare (GLP-1), payments, and derivatives/overlays.\n\n1) Specific networking action plan (workstreams, targets, goals, scripts)\nOrganize outreach in six parallel workstreams that map to your alpha theses and the named opportunities.\n\nA. AI/Cloud Monetization (Azure, AWS, Google Cloud)\n- Objectives: Triangulate AI attach rates (Copilot, Bedrock, Vertex/GenAI), margin trajectory, capex mix shift from infra to services, and enterprise AI adoption blockers.\n- Priority targets: Scott Guthrie (MSFT), Matt Garman (AWS), Thomas Kurian (Google Cloud); lieutenants: Scott Guthrie’s org (Azure AI, Developer, Infra), AWS Bedrock/Alliances, GCP Industry Solutions; analysts: John Dinsdale (Synergy Research).\n- Actions:\n  • Host a 6–8 person private virtual roundtable: “AI attach-rate reality vs. roadmap” with one senior cloud PMM and 2–3 enterprise CIOs who’ve piloted Copilot/Bedrock. Offer anonymized synthesis to participants.\n  • 1:1s with Azure/AWS/GCP partner leaders to quantify channel-led AI wins and services pull-through.\n- Sample opener (DM/InMail):\n  “Noticed your recent comments on AI service monetization. I’m mapping how attach rates vary by workload (Copilot vs. Bedrock apps) and what drives conversion from pilots to paid seats. Happy to share a short, anonymized dataset from 30+ CIO convos if helpful—could I get 15 minutes to compare notes?”\n\nB. Semiconductors and Supply Chain (NVDA, TSMC, SK hynix, Micron, AMAT, AVGO)\n- Objectives: Lead-time and yield inflections (HBM, advanced packaging), networking bottlenecks, WFE order cadence, custom silicon mix.\n- Priority targets: Jensen Huang, Colette Kress (NVDA); C.C. Wei (TSMC); Hock Tan (Broadcom); Gary Dickerson (Applied Materials); Sanjay Mehrotra (Micron) org level; analysts: Stacy Rasgon (semi), supply-chain PMs at OSATs/packaging forums.\n- Actions:\n  • Build a monthly “HBM & packaging dashboard” from supplier commentary, job postings, and capex disclosures. Use it as a give-to-get artifact for meetings.\n  • Organize a packaging mini-salon at a major conference (SEMICON/IMAPS) with 10 operators and one analyst to debate CoWoS/SoIC throughput constraints and HBM4 timing.\n- Sample opener:\n  “We’re tracking a granular HBM/advanced packaging throughput dashboard across TSMC/OSAT nodes and seeing divergence between cycle times and backlog. Could share the latest cuts and would value your read on where networking (Ethernet/Infiniband alternatives, XNIC) is the real limiter this quarter.”\n\nC. Enterprise Software and Workflow Automation (ServiceNow, Microsoft Copilot ecosystem)\n- Objectives: Seat expansion drivers, cross-suite upsell paths, AI co-pilot ROI proof points.\n- Priority targets: Bill McDermott (ServiceNow) and product/alliances leaders; Microsoft field leaders (Scott Guthrie org).\n- Actions:\n  • 10-customer mini-survey (CIOs, app owners) on Copilot/Now Assist productivity outcomes. Package a 1-pager insight brief to trade for product exec time.\n- Sample opener:\n  “We’re comparing realized ROI of Now Assist vs. Copilot in service workflows. I can share early findings from 10 enterprise deployments—are you open to a quick call to validate where expansion momentum is strongest?”\n\nD. Healthcare (GLP-1: Eli Lilly)\n- Objectives: Capacity expansions (drug substance/fill-finish), payer coverage dynamics, real-world adherence, and competitor ramp.\n- Priority targets: David Ricks, Anat Ashkenazi successors, manufacturing ops leaders; external: payers/PBM policy leads; analysts: David Risinger (HC).\n- Actions:\n  • Convene a payer-policy roundtable with one PBM medical director and 2 large employer benefits leads on coverage criteria and expected 12–24 month changes.\n- Sample opener:\n  “We’re mapping step-edit and coverage trends for GLP-1s across large employer plans and PBMs. Happy to share a de-identified view of prior-auth criteria shifts we’re seeing—could we compare notes on where capacity or coverage is the gating factor?”\n\nE. Payments (Visa)\n- Objectives: Cross-border volume elasticity, tokenization/contactless adoption, FX sensitivity.\n- Priority targets: Jack Forestell (Visa product), Ryan McInerney org leaders; external: top acquirer partnership leads, OTA/T&E merchants.\n- Actions:\n  • Build a cross-border checkpoint with 5 OTA/TMC/T&E merchants each quarter; trade the insights with Visa product managers for roadmap chatter.\n- Sample opener:\n  “We track a merchant panel on cross-border mix and auth rates; seeing strength in [region] and softness in [route]. If useful, I can share an anonymized chartbook—would value your perspective on tokenization’s impact on approvals.”\n\nF. Options Overlays and Risk (Systematic equity, tail hedging)\n- Objectives: Institutional overlay adoption, SPX skew regimes, cost/yield of collars and put spreads, flows context.\n- Priority targets: Mandy Xu, Rocky Fishman; overlay PMs at Parametric, Gateway, Neuberger; Cboe research.\n- Actions:\n  • Host a quarterly “Overlay Pulse” call synthesizing skew, VVIX, dealer positioning, and institutional flows; invite 2 strategists and 5 allocators.\n- Sample opener:\n  “We run a quarterly Overlay Pulse summarizing skew, charm/vanna impacts, and demand for collar vs. put-spread overlays among pensions. Would you join a 30-minute session to sanity-check our take on higher-for-longer rate regimes?”\n\n2) LinkedIn connection strategies\n- Target mapping and sequencing\n  • Tier 1 (CXOs named in Opportunities): Follow > Comment substantively on 2–3 posts > Send micro-value InMail (attach 1-pager dashboard) > Request 15-min call.\n  • Tier 2 (VP/Director product, finance, alliances): Connect with note referencing a specific product release, earnings quote, or hiring signal; offer to feature them in a private roundtable.\n  • Tier 3 (Analysts/strategists: Rasgon, Mahaney, Dinsdale, Xu): Engage via post summaries and graphics, then invite to co-brief your internal team (paid honorarium if needed).\n\n- Message templates (keep to 80–120 words)\n  • Value-first template: “Sharing a concise dashboard on [HBM yields/AI attach rates/SPX skew]. 1 slide attached. If useful, happy to walk you through the methodology and hear what we might be missing.”\n  • Mutual-interest template: “Your [talk/post] on [topic] aligns with our research on [X]. Could we trade notes for 15 minutes? I can share [specific dataset/roundtable notes].”\n  • Warm-intro ask: Identify 2nd-degree connectors (board, alumni, prior employers). Provide a 3-line forwardable blurb highlighting your give-to-get artifact.\n\n- Content cadence to draw in targets\n  • Weekly post: “Signal Board” (cloud AI attach, HBM milestones, GLP-1 scripts, Visa cross-border, SPX skew) with one chart and one insight.\n  • Biweekly: Event takeaways with 3 bullets and one “watch next” metric.\n  • Monthly: 600–800 word note comparing expectations vs. realized data.\n\n- Groups/newsletters to engage\n  • Cloud/AI: FinOps Foundation, KubeCon circles, Microsoft MVP/AI communities.\n  • Semis/packaging: IMAPS, SPIE lithography communities, Semi industry forums.\n  • Options: Cboe institutional, OIC professional groups.\n  • Payments: Money20/20 community, MRC (Merchant Risk Council).\n  • Healthcare: Endocrine/ADA professional communities.\n\n3) Industry event recommendations (attend with a plan)\n- AI/Cloud\n  • NVIDIA GTC; Microsoft Build/Ignite; AWS re:Invent/re:Inforce; Google Cloud Next; KubeCon + CloudNativeCon; FinOps X.\n  • Tactics: Pre-book 10 meetings; host an 8-person breakfast; attend product roadmap sessions on AI services and usage-based pricing.\n\n- Semiconductors/Advanced Packaging/WFE\n  • TSMC Technology Symposium/OIP; SEMICON West/Taiwan; IMAPS Device Packaging; IEEE ECTC; SPIE Advanced Lithography; Hot Chips; Micron Insight; ASML/AMAT investor events.\n  • Tactics: Use exhibitor lists to target OSATs and substrate suppliers; ask for cycle-time and yield anecdotes (no NDAs).\n\n- Enterprise Software\n  • ServiceNow Knowledge; Microsoft Inspire (partner GTM); SaaStr Annual.\n  • Tactics: Meet partner ecosystem leads to quantify co-sell momentum.\n\n- Payments/Fintech\n  • Money20/20; Sibos; ETA TRANSACT; MRC Vegas/Europe.\n  • Tactics: Merchant side meetings to triangulate cross-border trends.\n\n- Healthcare (GLP-1)\n  • JPM Healthcare; ADA Scientific Sessions; EASD; ObesityWeek; BIO International.\n  • Tactics: Manufacturing/CMC side sessions to gauge capacity expansions and fill-finish constraints.\n\n- Options/Overlays\n  • Cboe Risk Management Conference; Global EQD; OIC Conference.\n  • Tactics: Seek overlay PMs, pensions, insurers; compare collar costs vs. put spreads under current skew and rate regimes.\n\n4) Relationship building timeline (90-day cadence, then ongoing)\n- Weeks 1–2: Warm-up\n  • Follow and engage with Tier 1–2 targets; publish your first “Signal Board.”\n  • Send 10 tailored InMails with a 1-pager asset (HBM or AI attach). Aim for 30% response.\n\n- Weeks 3–6: First conversations\n  • Hold 8–12 short calls; keep to 15 minutes; capture 3 datapoints each (e.g., attach rate %, HBM lead times, GLP-1 coverage tier).\n  • Schedule a cross-vertical virtual roundtable (6–8 people). Offer anonymized synthesis to participants.\n\n- Weeks 7–10: Deepen and reciprocate\n  • Share a cleaned excerpt of your aggregated insights back to each contact with 1 follow-up question.\n  • Make 3 introductions that help your contacts (partner lead to merchant, PM to analyst, etc.).\n\n- Weeks 11–12: Broaden and institutionalize\n  • Invite top 6 contacts to a small dinner at a major conference.\n  • Build a quarterly “Insight Pulse” mailer (one page) and ask for opt-in.\n\n- Ongoing (quarterly)\n  • Quarterly touch: Send updated dashboards and 1 bespoke note referencing their domain.\n  • Annual: Offer to brief their team; ask for feedback topics they care about next year.\n\n5) Information gathering techniques and approaches\n- Structured “Signal Board” and trackers\n  • AI/Cloud: Track job postings with keywords (“generative AI,” “Copilot,” “Bedrock,” “Vertex AI”), ARR disclosures, partner case studies, usage-based pricing notes from earnings.\n  • Semis/packaging: Aggregate lead times from integrators, capacity announcements, HBM node migrations, substrate constraints; monitor supplier earnings for tool shipment mix (etch/deposition/metrology).\n  • Healthcare GLP-1: Follow weekly prescription trends (IQVIA commentary), payer coverage bulletins, manufacturing expansion milestones, fill-finish announcements.\n  • Payments: Monitor Visa/Mastercard monthly/quarterly volume updates, travel data points from OTAs/TMCs, issuer commentary on tokenization/contactless.\n  • Options/Overlays: Track SPX skew term-structure, VVIX, put-call ratios, Cboe flow reports; capture collar vs. put-spread cost under realized vol.\n\n- OSINT tools/process\n  • Earnings and filings: 10-Q/K, 8-K, investor days, transcripts; parse for numeric targets (attach %, capex, capacity).\n  • Product velocity: Release notes, roadmap keynotes, changelogs, partner blog posts; maintain a release calendar by provider.\n  • Social proof signals: Executive LinkedIn posts, job requisitions, engineering blogs, GitHub stars/commits for relevant SDKs, conference CFP acceptances.\n  • Channel checks: Short, structured merchant/carrier/CIO interviews (10–15 min), standardized question sets with quantifiable fields.\n  • Comparison panels: Maintain fixed cohorts (e.g., 20 enterprises piloting AI assistants) for time-series comparability.\n  • Policy/regulatory watch: Antitrust/privacy/AI safety updates; set alerts for FTC/DOJ/EC actions and company statements.\n\n- Data hygiene and ethics\n  • Use only publicly available information and consensual interviews; respect site ToS.\n  • Anonymize and aggregate before sharing; no MNPI.\n  • Keep a CRM for provenance: source, date, confidence score, and corroboration count.\n\nConversation starters tailored to named opportunities (use one precise hook + one question)\n- Jensen Huang (NVDA): “On the path from training to inference, where do you see networking and memory as the binding constraint in the next 2 quarters? Any early read on system-level designs that ease the HBM bottleneck?”\n- Colette Kress (NVDA CFO): “How are you thinking about balancing allocation to top hyperscalers vs. sovereign/DC customers as supply improves, and what are you watching to gauge the pace of AI service monetization?”\n- Scott Guthrie (MSFT): “What’s driving the highest Copilot attach—SKU design, partner co-sell, or ROI proof points—and how is the cost curve for inference evolving inside Azure?”\n- Matt Garman (AWS): “Where are Bedrock workloads converting fastest to paid, and what patterns are you seeing in Graviton/Inferentia adoption that change unit economics for AI services?”\n- Thomas Kurian (Google Cloud): “Which industry solutions are showing repeatable GenAI wins, and how do you frame the path to sustained GCP margin expansion?”\n- Bill McDermott (ServiceNow): “In AI-assisted workflows, which modules have the clearest time-to-value, and what’s unlocking multi-suite expansion in 2025 budgets?”\n- Hock Tan (Broadcom): “How does custom silicon and networking mix shape your AI datacenter exposure, and where do you see merchant vs. custom trade-offs landing?”\n- Gary Dickerson (AMAT): “Which WFE segments are most levered to advanced packaging scale-up, and what leading indicators do you watch for sustained tool order durability?”\n- David Ricks (Eli Lilly): “What’s the latest on capacity and fill-finish expansions, and how are payer coverage dynamics shaping the slope of demand?”\n- Jack Forestell (Visa): “What are you seeing in cross-border recovery by corridor, and how is tokenization impacting approval rates and fraud trends?”\n- Stacy Rasgon (Semis analyst): “How do you reconcile HBM/packaging constraints with semi margin resilience into the next node, and what could crack the story?”\n- Mark Mahaney (Internet analyst): “Where do you see AI driving measurable revenue inflection in ads and commerce this year vs. narrative only?”\n- John Dinsdale (Cloud analyst): “Which regions and verticals are driving the next leg of cloud share shifts as AI services scale?”\n- Mandy Xu (Derivatives strategist): “How is persistent buy-write demand vs. tail-hedge demand showing up in skew and term-structure, and what breaks this regime?”\n- C.C. Wei (TSMC): “How quickly can advanced packaging throughput step up on CoWoS/SoIC, and where are the gating materials or steps?”\n\nHow to connect each and why (value proposition)\n- Executives (Huang, Guthrie, Garman, Kurian, McDermott, Tan, Dickerson, Ricks, Forestell, Wei): Offer a concise, anonymized insight pack relevant to their priority (AI attach rates, HBM throughput, GLP-1 payer coverage, cross-border elasticity).\n- CFO/IR (Kress): Provide a synthesized customer/integrator sentiment note ahead of earnings; ask one clarifying question.\n- Analysts/strategists (Rasgon, Mahaney, Dinsdale, Xu): Co-create a short note or webinar; offer your proprietary panel data to compare with their coverage.\n\nMeasurement and accountability\n- Set targets: 40 tailored outreaches per month; 12 calls; 2 small salons; 1 insight artifact published monthly.\n- Score quality: Track “insight density” (new, corroborated datapoints per meeting) and “conversion to ongoing dialog” (% with a second touch scheduled).\n- Refresh quarterly: Re-rank contacts by value and engagement; adjust event plan accordingly.\n\nIf you want, I can turn this into a 90-day calendar with weekly tasks and 3 message templates per persona.",
+  "summary": {
+    "total_entities": 95,
+    "total_relationships": 92,
+    "networking_opportunities": 15,
+    "key_insights_count": 10
+  }
+}

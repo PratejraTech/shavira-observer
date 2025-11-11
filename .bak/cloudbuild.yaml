@@ -1,0 +1,47 @@
+# Google Cloud Build configuration for PILAR System deployment
+steps:
+  # Build the container image
+  - name: 'gcr.io/cloud-builders/docker'
+    args: [
+      'build', 
+      '-t', 'gcr.io/$PROJECT_ID/pilar-team-dynamics-advisor:$COMMIT_SHA',
+      '-t', 'gcr.io/$PROJECT_ID/pilar-team-dynamics-advisor:latest',
+      '.'
+    ]
+    dir: '.'
+
+  # Push the container image to Container Registry
+  - name: 'gcr.io/cloud-builders/docker'
+    args: ['push', 'gcr.io/$PROJECT_ID/pilar-team-dynamics-advisor:$COMMIT_SHA']
+
+  - name: 'gcr.io/cloud-builders/docker'
+    args: ['push', 'gcr.io/$PROJECT_ID/pilar-team-dynamics-advisor:latest']
+
+  # Deploy container image to Cloud Run
+  - name: 'gcr.io/google.com/cloudsdktool/cloud-sdk'
+    entrypoint: gcloud
+    args: [
+      'run', 'deploy', 'pilar-team-dynamics-advisor',
+      '--image', 'gcr.io/$PROJECT_ID/pilar-team-dynamics-advisor:$COMMIT_SHA',
+      '--region', 'us-central1',
+      '--platform', 'managed',
+      '--allow-unauthenticated',
+      '--memory', '2Gi',
+      '--cpu', '2',
+      '--timeout', '900',
+      '--concurrency', '10',
+      '--max-instances', '10',
+      '--port', '8080',
+      '--set-env-vars', 'ENVIRONMENT=production'
+    ]
+
+# Store images in Container Registry
+images:
+  - 'gcr.io/$PROJECT_ID/pilar-team-dynamics-advisor:$COMMIT_SHA'
+  - 'gcr.io/$PROJECT_ID/pilar-team-dynamics-advisor:latest'
+
+# Build options
+options:
+  machineType: 'E2_HIGHCPU_8'
+  diskSizeGb: 100
+  logging: CLOUD_LOGGING_ONLY

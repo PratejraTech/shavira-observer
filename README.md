@@ -1,107 +1,289 @@
-# LangGraph ReAct Agent Template
+# 🤖 Sophisticated Multi-Agent System with LangGraph
 
-[![CI](https://github.com/langchain-ai/react-agent/actions/workflows/unit-tests.yml/badge.svg)](https://github.com/langchain-ai/react-agent/actions/workflows/unit-tests.yml)
-[![Open in - LangGraph Studio](https://img.shields.io/badge/Open_in-LangGraph_Studio-00324d.svg?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4NS4zMzMiIGhlaWdodD0iODUuMzMzIiB2ZXJzaW9uPSIxLjAiIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTEzIDcuOGMtNi4zIDMuMS03LjEgNi4zLTYuOCAyNS43LjQgMjQuNi4zIDI0LjUgMjUuOSAyNC41QzU3LjUgNTggNTggNTcuNSA1OCAzMi4zIDU4IDcuMyA1Ni43IDYgMzIgNmMtMTIuOCAwLTE2LjEuMy0xOSAxLjhtMzcuNiAxNi42YzIuOCAyLjggMy40IDQuMiAzLjQgNy42cy0uNiA0LjgtMy40IDcuNkw0Ny4yIDQzSDE2LjhsLTMuNC0zLjRjLTQuOC00LjgtNC44LTEwLjQgMC0xNS4ybDMuNC0zLjRoMzAuNHoiLz48cGF0aCBkPSJNMTguOSAyNS42Yy0xLjEgMS4zLTEgMS43LjQgMi41LjkuNiAxLjcgMS44IDEuNyAyLjcgMCAxIC43IDIuOCAxLjYgNC4xIDEuNCAxLjkgMS40IDIuNS4zIDMuMi0xIC42LS42LjkgMS40LjkgMS41IDAgMi43LS41IDIuNy0xIDAtLjYgMS4xLS44IDIuNi0uNGwyLjYuNy0xLjgtMi45Yy01LjktOS4zLTkuNC0xMi4zLTExLjUtOS44TTM5IDI2YzAgMS4xLS45IDIuNS0yIDMuMi0yLjQgMS41LTIuNiAzLjQtLjUgNC4yLjguMyAyIDEuNyAyLjUgMy4xLjYgMS41IDEuNCAyLjMgMiAyIDEuNS0uOSAxLjItMy41LS40LTMuNS0yLjEgMC0yLjgtMi44LS44LTMuMyAxLjYtLjQgMS42LS41IDAtLjYtMS4xLS4xLTEuNS0uNi0xLjItMS42LjctMS43IDMuMy0yLjEgMy41LS41LjEuNS4yIDEuNi4zIDIuMiAwIC43LjkgMS40IDEuOSAxLjYgMi4xLjQgMi4zLTIuMy4yLTMuMi0uOC0uMy0yLTEuNy0yLjUtMy4xLTEuMS0zLTMtMy4zLTMtLjUiLz48L3N2Zz4=)](https://langgraph-studio.vercel.app/templates/open?githubUrl=https://github.com/langchain-ai/react-agent)
+A comprehensive multi-agent system built with LangGraph that demonstrates advanced AI agent coordination, intelligent workflows, and sophisticated orchestration capabilities.
 
-This template showcases a [ReAct agent](https://arxiv.org/abs/2210.03629) implemented using [LangGraph](https://github.com/langchain-ai/langgraph), designed for [LangGraph Studio](https://github.com/langchain-ai/langgraph-studio). ReAct agents are uncomplicated, prototypical agents that can be flexibly extended to many tools.
+## 🚀 Features
 
-![Graph view in LangGraph studio UI](./static/studio_ui.png)
+### Advanced Multi-Agent Architecture
+- **Specialized Agents**: Researcher, Analyst, Writer, Critic, and Coordinator agents with distinct roles
+- **Intelligent Coordination**: Dynamic routing and conditional logic for agent interactions
+- **Parallel Processing**: Support for concurrent agent execution and parallel workflows
+- **Adaptive Workflows**: Intelligent workflow adaptation based on requirements and performance
 
-The core logic, defined in `src/react_agent/graph.py`, demonstrates a flexible ReAct agent that iteratively reasons about user queries and executes actions, showcasing the power of this approach for complex problem-solving tasks.
+### Sophisticated State Management
+- **Comprehensive State Models**: Rich state management with memory and context sharing
+- **Inter-Agent Communication**: Structured messaging system for agent coordination
+- **Task Management**: Advanced task tracking with dependencies and priorities
+- **Performance Metrics**: Real-time monitoring and analytics
 
-## What it does
+### Advanced Orchestration
+- **Workflow Orchestrator**: Intelligent coordination of multi-agent workflows
+- **Dynamic Routing**: Conditional logic for optimal agent selection and sequencing
+- **Error Handling**: Robust error handling and recovery mechanisms
+- **Optimization**: Performance optimization and efficiency scoring
 
-The ReAct agent:
+### Monitoring & Observability
+- **Real-time Monitoring**: Comprehensive performance tracking and analytics
+- **Agent Performance**: Individual agent performance metrics and optimization
+- **Workflow Analytics**: Detailed workflow execution analysis
+- **Export Capabilities**: Data export for further analysis and reporting
 
-1. Takes a user **query** as input
-2. Reasons about the query and decides on an action
-3. Executes the chosen action using available tools
-4. Observes the result of the action
-5. Repeats steps 2-4 until it can provide a final answer
+## 🏗️ Architecture
 
-By default, it's set up with a basic set of tools, but can be easily extended with custom tools to suit various use cases.
+### Core Components
 
-## Getting Started
+```
+src/
+├── models.py              # Advanced data models and schemas
+├── agents.py              # Specialized agent implementations
+├── multi_agent_graph.py   # Multi-agent graph orchestration
+├── orchestrator.py        # Workflow orchestration and coordination
+├── monitoring.py          # Monitoring and observability system
+├── demo_app.py           # Interactive demo application
+├── app.py                # Main application entry point
+├── tools.py              # External tools and integrations
+├── llm.py                # LLM configuration and setup
+└── langsrc.py            # Shared utilities and configuration
+```
 
-Assuming you have already [installed LangGraph Studio](https://github.com/langchain-ai/langgraph-studio?tab=readme-ov-file#download), to set up:
+### Agent Specializations
 
-1. Create a `.env` file.
+1. **Researcher Agent**: Information gathering and research
+2. **Analyst Agent**: Data analysis and pattern recognition
+3. **Writer Agent**: Content creation and writing
+4. **Critic Agent**: Quality assurance and critique
+5. **Coordinator Agent**: Workflow coordination and management
 
+### Workflow Types
+
+- **Sequential**: Linear workflow execution
+- **Parallel**: Concurrent agent processing
+- **Adaptive**: Intelligent workflow adaptation
+- **Collaborative**: Multi-agent collaboration
+
+## 🛠️ Installation
+
+### Prerequisites
+- Python 3.11+
+- Required API keys (see Configuration section)
+
+### Setup
 ```bash
+# Clone the repository
+git clone <repository-url>
+cd agent-rag
+
+# Install dependencies
+pip install -e .
+
+# Set up environment variables
 cp .env.example .env
+# Edit .env with your API keys
 ```
 
-2. Define required API keys in your `.env` file.
+### Configuration
 
-The primary [search tool](./src/react_agent/tools.py) [^1] used is [Tavily](https://tavily.com/). Create an API key [here](https://app.tavily.com/sign-in).
+Create a `.env` file with the following variables:
+```env
+# LLM Provider
+NEBIUS_API_KEY=your_nebius_api_key
 
-### Setup Model
+# LangChain
+LANGCHAIN_API_KEY=your_langchain_api_key
+LANGCHAIN_TRACING_V2=true
+LANGCHAIN_PROJECT=Multi-Agent-System
 
-The defaults values for `model` are shown below:
-
-```yaml
-model: claude-sonnet-4-5-20250929
+# Search
+TAVILY_API_KEY=your_tavily_api_key
 ```
 
-Follow the instructions below to get set up, or pick one of the additional options.
+## 🚀 Usage
 
-#### Anthropic
-
-To use Anthropic's chat models:
-
-1. Sign up for an [Anthropic API key](https://console.anthropic.com/) if you haven't already.
-2. Once you have your API key, add it to your `.env` file:
-
-```
-ANTHROPIC_API_KEY=your-api-key
-```
-#### OpenAI
-
-To use OpenAI's chat models:
-
-1. Sign up for an [OpenAI API key](https://platform.openai.com/signup).
-2. Once you have your API key, add it to your `.env` file:
-```
-OPENAI_API_KEY=your-api-key
-```
-
-3. Customize whatever you'd like in the code.
-4. Open the folder LangGraph Studio!
-
-## PILAR System Overview
-
-The default LangGraph network implements the **PILAR Supervisor** pattern:
-
-- Five traced behavioral subgraphs (Prospector, Connector, Challenger, Analyst, Realist) analyse the incoming scenario text from their archetypal lens.
-- The Supervisor node weights their confidence scores, synthesises empathy–clarity–actionability guidance with an LLM (or deterministic fallback), records LangSmith-friendly traces, and adaptively boosts subgraphs when any pillar scores below 0.7.
-- Outputs are returned as a structured payload containing the narrative synthesis, original and adjusted weights, per-pillar metrics, and any LLM fallbacks.
-
-You can extend the system by editing the individual subgraph heuristics in `src/react_agent/subgraphs/` or by swapping the supervisor prompt in `src/react_agent/graph.py`.
-
-## How to customize
-
-1. **Add or refine subgraphs**: Extend the agent's capabilities by adding new archetypes or enriching existing ones inside [subgraphs/](./src/react_agent/subgraphs/).
-2. **Select a different model**: Override the `--model` flag or `Context` with your preferred provider/model identifier (for example `openai/gpt-4o-mini`).
-3. **Customize the supervisor prompt**: Tune the synthesis prompt in [graph.py](./src/react_agent/graph.py) or supply a new template via `--system-prompt`.
-
-## Running the agent locally
-
-1. Export the appropriate API keys for your selected model provider (for example `OPENAI_API_KEY`) and optional tooling such as `TAVILY_API_KEY`.
-2. (Optional) Set `LANGSMITH_API_KEY` and `LANGSMITH_PROJECT` to stream traces to LangSmith; without them, runs stay local.
-3. Execute the CLI with your prompt:
+### Command Line Interface
 
 ```bash
-python main.py --model openai/gpt-4o-mini "Summarize the latest release notes."
+# Run simple demo
+python main.py demo
+
+# Run interactive demo
+python main.py interactive
+
+# Run performance tests
+python main.py performance
+
+# Show help
+python main.py help
 ```
 
-## Development
+### Interactive Demo
 
-While iterating on your graph, you can edit past state and rerun your app from past states to debug specific nodes. Local changes will be automatically applied via hot reload. Try adding an interrupt before the agent calls tools, updating the default system message in `src/react_agent/context.py` to take on a persona, or adding additional nodes and edges!
+The interactive demo provides a comprehensive showcase of all capabilities:
 
-Follow up requests will be appended to the same thread. You can create an entirely new thread, clearing previous history, using the `+` button in the top right.
+```bash
+python main.py interactive
+```
 
-You can find the latest (under construction) docs on [LangGraph](https://github.com/langchain-ai/langgraph) here, including examples and other references. Using those guides can help you pick the right patterns to adapt here for your use case.
+Features:
+- Single scenario execution
+- Batch workflow processing
+- Custom workflow creation
+- System analytics
+- Performance comparison
+- Real-time dashboard
+- Data export
+- Optimization recommendations
 
-LangGraph Studio also integrates with [LangSmith](https://smith.langchain.com/) for more in-depth tracing and collaboration with teammates.
+### Programmatic Usage
 
-[^1]: https://python.langchain.com/docs/concepts/#tools
+```python
+from src.orchestrator import WorkflowOrchestrator
+from src.models import WorkflowConfig, WorkflowType, WorkflowPriority
+
+# Create orchestrator
+orchestrator = WorkflowOrchestrator()
+
+# Configure workflow
+config = WorkflowConfig(
+    workflow_type=WorkflowType.ADAPTIVE,
+    priority=WorkflowPriority.HIGH,
+    enable_monitoring=True,
+    enable_optimization=True
+)
+
+# Create and execute workflow
+workflow_id = orchestrator.create_workflow(
+    "Research the latest AI developments",
+    config
+)
+
+result = orchestrator.execute_workflow(workflow_id, stream=True)
+```
+
+## 📊 Monitoring & Analytics
+
+### Real-time Dashboard
+```python
+from src.monitoring import RealTimeDashboard, agent_monitor
+
+dashboard = RealTimeDashboard(agent_monitor)
+dashboard.start()  # Start real-time monitoring
+```
+
+### Performance Metrics
+- Workflow duration and efficiency
+- Agent performance statistics
+- Task completion rates
+- System resource utilization
+- Cost and token tracking
+
+### Export Capabilities
+```python
+# Export workflow data
+orchestrator.export_workflow_data("workflow_data.json")
+
+# Export monitoring metrics
+agent_monitor.export_metrics("metrics.json")
+```
+
+## 🧪 Testing
+
+### Run Tests
+```bash
+# Unit tests
+pytest tests/unit_tests/
+
+# Integration tests
+pytest tests/integration_tests/
+
+# All tests with coverage
+pytest --cov=src --cov-report=html
+```
+
+### Test Categories
+- **Unit Tests**: Individual component testing
+- **Integration Tests**: Multi-agent workflow testing
+- **Performance Tests**: Workflow performance benchmarking
+- **End-to-End Tests**: Complete workflow validation
+
+## 🔧 Development
+
+### Code Quality
+```bash
+# Format code
+black src/
+
+# Lint code
+ruff check src/
+
+# Type checking
+mypy src/
+```
+
+### Pre-commit Hooks
+```bash
+# Install pre-commit hooks
+pre-commit install
+
+# Run all hooks
+pre-commit run --all-files
+```
+
+## 📈 Performance Optimization
+
+### Workflow Optimization
+- Automatic performance analysis
+- Optimization recommendations
+- Efficiency scoring
+- Resource utilization tracking
+
+### Agent Optimization
+- Individual agent performance metrics
+- Task-specific optimization
+- Load balancing and scaling
+- Cost optimization
+
+## 🔒 Security & Best Practices
+
+### Security Considerations
+- API key management
+- Secure environment variable handling
+- Input validation and sanitization
+- Error handling and logging
+
+### Best Practices
+- Comprehensive error handling
+- Structured logging
+- Performance monitoring
+- Code documentation
+- Type safety
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Add tests
+5. Run quality checks
+6. Submit a pull request
+
+## 📄 License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
+
+## 🙏 Acknowledgments
+
+- LangGraph team for the excellent framework
+- LangChain community for tools and integrations
+- Rich library for beautiful terminal interfaces
+- Pydantic for robust data validation
+
+## 📞 Support
+
+For questions, issues, or contributions:
+- Create an issue on GitHub
+- Check the documentation
+- Review the examples in `demo_app.py`
+
+---
+
+**Built with ❤️ using LangGraph, LangChain, and Python**

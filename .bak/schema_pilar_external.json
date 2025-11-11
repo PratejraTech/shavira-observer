@@ -1,0 +1,150 @@
+{
+  "class": "PILARRAG",
+  "description": "500-entry PILAR/EUCRM RAG corpus for collaboration knowledge.",
+  "vectorizer": "none",
+  "properties": [
+    {
+      "name": "id_alias",
+      "dataType": [
+        "text"
+      ],
+      "description": "Original row id (pilar-rag-0001).",
+      "indexSearchable": false,
+      "indexFilterable": true
+    },
+    {
+      "name": "theme",
+      "dataType": [
+        "text"
+      ],
+      "description": "Topic bucket.",
+      "indexSearchable": true,
+      "indexFilterable": true
+    },
+    {
+      "name": "question",
+      "dataType": [
+        "text"
+      ],
+      "description": "User-facing question.",
+      "indexSearchable": true,
+      "indexFilterable": false
+    },
+    {
+      "name": "answer",
+      "dataType": [
+        "text"
+      ],
+      "description": "Grounded answer.",
+      "indexSearchable": true,
+      "indexFilterable": false
+    },
+    {
+      "name": "context",
+      "dataType": [
+        "text"
+      ],
+      "description": "Short retrieval context.",
+      "indexSearchable": true,
+      "indexFilterable": false
+    },
+    {
+      "name": "source_docs",
+      "dataType": [
+        "text"
+      ],
+      "description": "Primary source filename(s).",
+      "indexSearchable": true,
+      "indexFilterable": true
+    },
+    {
+      "name": "citations",
+      "dataType": [
+        "text[]"
+      ],
+      "description": "Inline file citations.",
+      "indexSearchable": false,
+      "indexFilterable": false
+    },
+    {
+      "name": "created_at",
+      "dataType": [
+        "text"
+      ],
+      "description": "ISO timestamp.",
+      "indexSearchable": false,
+      "indexFilterable": true
+    },
+    {
+      "name": "split",
+      "dataType": [
+        "text"
+      ],
+      "description": "train/dev/test.",
+      "indexSearchable": false,
+      "indexFilterable": true
+    },
+    {
+      "name": "metadata_doc_type",
+      "dataType": [
+        "text"
+      ],
+      "indexFilterable": true
+    },
+    {
+      "name": "metadata_embedding_model",
+      "dataType": [
+        "text"
+      ],
+      "indexFilterable": true
+    },
+    {
+      "name": "metadata_token_estimate",
+      "dataType": [
+        "int"
+      ],
+      "indexFilterable": true
+    },
+    {
+      "name": "metadata_difficulty",
+      "dataType": [
+        "text"
+      ],
+      "indexFilterable": true
+    },
+    {
+      "name": "metadata_relevance_score",
+      "dataType": [
+        "number"
+      ],
+      "indexFilterable": true
+    },
+    {
+      "name": "metadata_retrieval_chunk_id",
+      "dataType": [
+        "text"
+      ],
+      "indexFilterable": true
+    },
+    {
+      "name": "metadata_pipeline_version",
+      "dataType": [
+        "text"
+      ],
+      "indexFilterable": true
+    },
+    {
+      "name": "metadata_export_timestamp",
+      "dataType": [
+        "text"
+      ],
+      "indexFilterable": true
+    }
+  ],
+  "invertedIndexConfig": {
+    "bm25": {
+      "k1": 1.2,
+      "b": 0.75
+    }
+  }
+}

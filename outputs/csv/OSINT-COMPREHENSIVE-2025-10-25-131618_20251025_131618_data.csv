@@ -1,0 +1,33 @@
+Type,Name,Email,Company,Position,Confidence,Source
+Person,Admi N,admin@mensgroup.com,mensgroup.com,,0.7,email_discovery
+Person,Inf O,info@mensgroup.com,mensgroup.com,,0.7,email_discovery
+Person,Suppor T,support@mensgroup.com,mensgroup.com,,0.7,email_discovery
+Person,Contac T,contact@mensgroup.com,mensgroup.com,,0.7,email_discovery
+Person,Sea N,sean@mensgroup.com,mensgroup.com,,0.7,email_discovery
+Person,Tea M,team@mensgroup.com,mensgroup.com,,0.7,email_discovery
+Person,Hell O,hello@mensgroup.com,mensgroup.com,,0.7,email_discovery
+Person,Privacy Protection Service,privacy@example.com,Privacy Protection Service,Registrant,0.8,company_info
+Asset,admin@mensgroup.com,,,email,0.8,the_harvester
+Asset,info@mensgroup.com,,,email,0.8,the_harvester
+Asset,support@mensgroup.com,,,email,0.8,the_harvester
+Asset,contact@mensgroup.com,,,email,0.8,the_harvester
+Asset,sean@mensgroup.com,,,email,0.8,the_harvester
+Asset,team@mensgroup.com,,,email,0.8,the_harvester
+Asset,hello@mensgroup.com,,,email,0.8,the_harvester
+Asset,www.mensgroup.com,,,subdomain,0.9,the_harvester
+Asset,mail.mensgroup.com,,,subdomain,0.9,the_harvester
+Asset,blog.mensgroup.com,,,subdomain,0.9,the_harvester
+Asset,forum.mensgroup.com,,,subdomain,0.9,the_harvester
+Asset,api.mensgroup.com,,,subdomain,0.9,the_harvester
+Asset,dev.mensgroup.com,,,subdomain,0.9,the_harvester
+Asset,staging.mensgroup.com,,,subdomain,0.9,the_harvester
+Asset,admin.mensgroup.com,,,subdomain,0.9,the_harvester
+Asset,www.mensgroup.com,,,subdomain,0.9,the_harvester
+Asset,mail.mensgroup.com,,,subdomain,0.9,the_harvester
+Asset,ssh.mensgroup.com,,,subdomain,0.9,the_harvester
+Asset,192.168.1.100,,,ip,0.7,the_harvester
+Asset,10.0.0.50,,,ip,0.7,the_harvester
+Asset,172.16.0.25,,,ip,0.7,the_harvester
+Asset,192.168.1.100,,,ip,0.7,the_harvester
+Asset,192.168.1.101,,,ip,0.7,the_harvester
+Asset,192.168.1.102,,,ip,0.7,the_harvester

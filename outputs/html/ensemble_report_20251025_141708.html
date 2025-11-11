@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investment Committee Report - 2025-10-25 14:17:08</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f8f9fa;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #007bff;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            color: #007bff;
+            margin: 0;
+            font-size: 2.5em;
+        }
+        .header .subtitle {
+            color: #6c757d;
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+        .executive-summary {
+            background: #e3f2fd;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 30px 0;
+            border-left: 5px solid #2196f3;
+        }
+        .executive-summary h2 {
+            color: #1976d2;
+            margin-top: 0;
+        }
+        .recommendation-box {
+            background: #f8f9fa;
+            border: 2px solid #28a745;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .recommendation-box h3 {
+            color: #28a745;
+            margin-top: 0;
+        }
+        .confidence-score {
+            display: inline-block;
+            background: #007bff;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            margin-left: 10px;
+        }
+        .section {
+            margin: 30px 0;
+        }
+        .section h2 {
+            color: #495057;
+            border-bottom: 2px solid #dee2e6;
+            padding-bottom: 10px;
+        }
+        .analysis-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        .analysis-card {
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 8px;
+            padding: 20px;
+        }
+        .analysis-card h3 {
+            color: #495057;
+            margin-top: 0;
+            border-bottom: 1px solid #dee2e6;
+            padding-bottom: 10px;
+        }
+        .bullish { border-left: 5px solid #28a745; }
+        .value { border-left: 5px solid #ffc107; }
+        .quant { border-left: 5px solid #17a2b8; }
+        .opportunities, .risks {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 15px 0;
+        }
+        .opportunities {
+            border-left: 5px solid #28a745;
+        }
+        .risks {
+            border-left: 5px solid #dc3545;
+        }
+        .opportunities h3, .risks h3 {
+            margin-top: 0;
+        }
+        .opportunities h3 {
+            color: #28a745;
+        }
+        .risks h3 {
+            color: #dc3545;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin: 8px 0;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #dee2e6;
+            color: #6c757d;
+        }
+        .metadata {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            font-size: 0.9em;
+            color: #6c757d;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Investment Committee Report</h1>
+            <div class="subtitle">Multi-Agent Analysis & Recommendation</div>
+            <div class="metadata">
+                <strong>Generated:</strong> 2025-10-25 14:17:08<br>
+                <strong>Query:</strong> Evaluate the S&amp;P 500 Index and provide structured investment advice with protection against high risk.
+
+List the top 10 stocks that are most likely to outperform the market in the next 12 months. 
+Evaluate the risk of each stock and provide a risk score for each stock.
+Evaluate the growth potential of each stock and provide a growth potential score for each stock.
+Evaluate the valuation of each stock and provide a valuation score for each stock.
+Evaluate the financial health of each stock and provide a financial health score for each stock.
+Evaluate the management team of each stock and provide a management team score for each stock.
+Evaluate the industry trends of each stock and provide a industry trends score for each stock.
+Evaluate the market conditions of each stock and provide a market conditions score for each stock.
+Evaluate the economic conditions of each stock and provide a economic conditions score for each stock.<br>
+                <strong>Confidence Score:</strong> <span class="confidence-score">60.0%</span>
+            </div>
+        </div>
+
+        <div class="executive-summary">
+            <h2>🎯 Executive Summary</h2>
+            <p><strong>Final Recommendation:</strong> CIO Thesis and Plan (12-month horizon):
+- S&amp;P 500 outlook: Constructive but risk-aware. Earnings breadth is improving while secular AI and cloud capex remain powerful tailwinds; however, index valuation is above long-term averages and leadership is concentrated. Expect mid-single to low-double-digit total return in a soft-landing base case, with elevated left-tail risk from rates, geopolitics, or an AI-spend air pocket. 
+- Portfolio architecture (risk-protected):
+  1) Core (40–60%): S&amp;P 500 exposure with quality/low-volatility tilt to mitigate drawdowns (e.g., blend cap-weight SPY with quality/low-vol factor sleeves). 
+  2) Safety ballast (15–30%): Short-duration Treasuries/T-bill ladder and cash-like instruments to fund volatility and opportunistic buys. 
+  3) Satellite alpha (10–20%): Diversified 10-stock basket (below) targeting secular compounders. Position sizes 1–2% each. 
+  4) Hedges (2–5% budgeted premium p.a., dynamic): Rolling 3–6 month 5–10% OTM SPX/SPY put spreads; optionally add collars on core index exposure if option-selling is permitted. 
+- Risk controls: Max single-name at cost 2%; tighten to 1.5% for higher-vol names. Use staged entries and quarterly rebalancing. Define risk exits (15–20% trailing stops on satellite; fundamental downgrades trigger review). Avoid leverage; keep liquidity buffer ≥10%.
+- Scenario map (12 months):
+  • Base (50%): Disinflation drifts, modest rate cuts; S&amp;P 500 +6–12%. Quality growth, AI beneficiaries, and healthcare lead.
+  • Upside (20%): Faster productivity, benign inflation; S&amp;P 500 +12–20%. Cyclicals participate; beta helps.
+  • Downside (30%): Sticky inflation or hard landing; S&amp;P 500 −10% to −25%. Hedges, ballast, and defensives preserve capital.
+
+Top 10 likely S&amp;P 500 outperformers (12-month view) with scores
+Scale for all scores: 1–10 where 10 is best/most favorable. Risk score: 10 = lower risk, 1 = higher risk.
+- MSFT — Cloud + AI platform breadth; best-in-class balance sheet and distribution.
+  Risk 8 | Growth 8 | Valuation 6 | Financial Health 10 | Management 9 | Industry Trends 9 | Market Conditions 8 | Economic Conditions 7
+- NVDA — AI compute leader; unparalleled ecosystem; watch supply, competition, and export controls.
+  Risk 4 | Growth 10 | Valuation 4 | Financial Health 9 | Management 9 | Industry Trends 10 | Market Conditions 8 | Economic Conditions 6
+- GOOGL — Search/YouTube cash engine + Cloud operating leverage; balanced growth/valuation.
+  Risk 7 | Growth 7 | Valuation 7 | Financial Health 9 | Management 8 | Industry Trends 8 | Market Conditions 7 | Economic Conditions 7
+- AMZN — AWS reacceleration + retail margin expansion; ads as third leg.
+  Risk 6 | Growth 8 | Valuation 6 | Financial Health 8 | Management 8 | Industry Trends 8 | Market Conditions 7 | Economic Conditions 7
+- META — Strong ad ROI, Reels monetization, AI-driven targeting; regulatory overhang.
+  Risk 6 | Growth 8 | Valuation 7 | Financial Health 9 | Management 7 | Industry Trends 8 | Market Conditions 7 | Economic Conditions 7
+- AVGO — AI networking and custom silicon; diversified cash flows; integration execution key.
+  Risk 6 | Growth 7 | Valuation 5 | Financial Health 8 | Management 8 | Industry Trends 9 | Market Conditions 7 | Economic Conditions 6
+- LLY — Obesity/diabetes pipeline leadership; capacity scaling vs. premium valuation risk.
+  Risk 6 | Growth 9 | Valuation 3 | Financial Health 9 | Management 8 | Industry Trends 9 | Market Conditions 7 | Economic Conditions 7
+- AMD — AI accelerator ramp + PC/server share gains; execution vs. fierce competition.
+  Risk 5 | Growth 9 | Valuation 5 | Financial Health 8 | Management 8 | Industry Trends 9 | Market Conditions 7 | Economic Conditions 6
+- PANW — Cybersecurity platform consolidation; durable demand, expanding margins.
+  Risk 6 | Growth 8 | Valuation 6 | Financial Health 8 | Management 8 | Industry Trends 9 | Market Conditions 8 | Economic Conditions 7
+- CRM — Enterprise cloud with improving margins, AI augmentation, robust free cash flow.
+  Risk 6 | Growth 7 | Valuation 6 | Financial Health 8 | Management 8 | Industry Trends 8 | Market Conditions 7 | Economic Conditions 7
+
+Risk-mitigation playbook
+- Index hedges: Maintain a rolling ladder of SPY put spreads (e.g., buy 95/85 put spread 3–6 months out; roll monthly). Target annual premium outlay ≤2% of portfolio; increase toward 3–4% only if recession risk rises (credit spreads widen, ISM &lt; 47, unemployment rate up 0.5–0.7ppt from trough).
+- Collars on core: For a portion of SPY, sell 5–7% OTM calls to fund 5–10% OTM puts; accept capped upside on that sleeve.
+- Factor tilts: Blend quality (high ROIC, low leverage) and low-volatility to dampen drawdowns while retaining equity beta. Consider partial equal-weight exposure to reduce mega-cap concentration risk.
+- Liquidity and T-bills: Keep 10–15% in T-bills/short-duration to buy dislocations; this also lowers portfolio volatility.
+- Position governance: Hard stops on thesis breaks; limit aggregate exposure to high-correlation AI semis to ≤6–8% total at cost.
+
+Monitoring and triggers
+- Macro: Inflation trend, labor softening, credit spreads; rate path vs. earnings multiple.
+- Micro: For AI complex—data center capex guides, supply chain lead times, pricing; for LLY—capacity ramps and safety data; for software—net retention and margin discipline.
+- Breadth/health: Advance-decline, equal-weight vs. cap-weight divergence; earnings revision breadth.
+
+Notes and caveats
+- Scores are relative, forward-looking judgments based on structural positioning and historical quality rather than real-time valuations. Update with latest filings and guidance before implementation. This is not a guarantee of performance; tailor sizing to your risk tolerance and constraints.</p>
+            <p><strong>Synthesis Summary:</strong> Maintain a constructive but hedged stance on the S&amp;P 500. Keep a quality-tilted core, add a selective satellite of secular winners across AI/cloud and healthcare, and fund robust downside protection with options and cash ballast. This balances participation in ongoing growth drivers with explicit drawdown controls against macro and concentration risks.</p>
+        </div>
+
+        <div class="recommendation-box">
+            <h3>📊 Investment Recommendation</h3>
+            <p>CIO Thesis and Plan (12-month horizon):
+- S&amp;P 500 outlook: Constructive but risk-aware. Earnings breadth is improving while secular AI and cloud capex remain powerful tailwinds; however, index valuation is above long-term averages and leadership is concentrated. Expect mid-single to low-double-digit total return in a soft-landing base case, with elevated left-tail risk from rates, geopolitics, or an AI-spend air pocket. 
+- Portfolio architecture (risk-protected):
+  1) Core (40–60%): S&amp;P 500 exposure with quality/low-volatility tilt to mitigate drawdowns (e.g., blend cap-weight SPY with quality/low-vol factor sleeves). 
+  2) Safety ballast (15–30%): Short-duration Treasuries/T-bill ladder and cash-like instruments to fund volatility and opportunistic buys. 
+  3) Satellite alpha (10–20%): Diversified 10-stock basket (below) targeting secular compounders. Position sizes 1–2% each. 
+  4) Hedges (2–5% budgeted premium p.a., dynamic): Rolling 3–6 month 5–10% OTM SPX/SPY put spreads; optionally add collars on core index exposure if option-selling is permitted. 
+- Risk controls: Max single-name at cost 2%; tighten to 1.5% for higher-vol names. Use staged entries and quarterly rebalancing. Define risk exits (15–20% trailing stops on satellite; fundamental downgrades trigger review). Avoid leverage; keep liquidity buffer ≥10%.
+- Scenario map (12 months):
+  • Base (50%): Disinflation drifts, modest rate cuts; S&amp;P 500 +6–12%. Quality growth, AI beneficiaries, and healthcare lead.
+  • Upside (20%): Faster productivity, benign inflation; S&amp;P 500 +12–20%. Cyclicals participate; beta helps.
+  • Downside (30%): Sticky inflation or hard landing; S&amp;P 500 −10% to −25%. Hedges, ballast, and defensives preserve capital.
+
+Top 10 likely S&amp;P 500 outperformers (12-month view) with scores
+Scale for all scores: 1–10 where 10 is best/most favorable. Risk score: 10 = lower risk, 1 = higher risk.
+- MSFT — Cloud + AI platform breadth; best-in-class balance sheet and distribution.
+  Risk 8 | Growth 8 | Valuation 6 | Financial Health 10 | Management 9 | Industry Trends 9 | Market Conditions 8 | Economic Conditions 7
+- NVDA — AI compute leader; unparalleled ecosystem; watch supply, competition, and export controls.
+  Risk 4 | Growth 10 | Valuation 4 | Financial Health 9 | Management 9 | Industry Trends 10 | Market Conditions 8 | Economic Conditions 6
+- GOOGL — Search/YouTube cash engine + Cloud operating leverage; balanced growth/valuation.
+  Risk 7 | Growth 7 | Valuation 7 | Financial Health 9 | Management 8 | Industry Trends 8 | Market Conditions 7 | Economic Conditions 7
+- AMZN — AWS reacceleration + retail margin expansion; ads as third leg.
+  Risk 6 | Growth 8 | Valuation 6 | Financial Health 8 | Management 8 | Industry Trends 8 | Market Conditions 7 | Economic Conditions 7
+- META — Strong ad ROI, Reels monetization, AI-driven targeting; regulatory overhang.
+  Risk 6 | Growth 8 | Valuation 7 | Financial Health 9 | Management 7 | Industry Trends 8 | Market Conditions 7 | Economic Conditions 7
+- AVGO — AI networking and custom silicon; diversified cash flows; integration execution key.
+  Risk 6 | Growth 7 | Valuation 5 | Financial Health 8 | Management 8 | Industry Trends 9 | Market Conditions 7 | Economic Conditions 6
+- LLY — Obesity/diabetes pipeline leadership; capacity scaling vs. premium valuation risk.
+  Risk 6 | Growth 9 | Valuation 3 | Financial Health 9 | Management 8 | Industry Trends 9 | Market Conditions 7 | Economic Conditions 7
+- AMD — AI accelerator ramp + PC/server share gains; execution vs. fierce competition.
+  Risk 5 | Growth 9 | Valuation 5 | Financial Health 8 | Management 8 | Industry Trends 9 | Market Conditions 7 | Economic Conditions 6
+- PANW — Cybersecurity platform consolidation; durable demand, expanding margins.
+  Risk 6 | Growth 8 | Valuation 6 | Financial Health 8 | Management 8 | Industry Trends 9 | Market Conditions 8 | Economic Conditions 7
+- CRM — Enterprise cloud with improving margins, AI augmentation, robust free cash flow.
+  Risk 6 | Growth 7 | Valuation 6 | Financial Health 8 | Management 8 | Industry Trends 8 | Market Conditions 7 | Economic Conditions 7
+
+Risk-mitigation playbook
+- Index hedges: Maintain a rolling ladder of SPY put spreads (e.g., buy 95/85 put spread 3–6 months out; roll monthly). Target annual premium outlay ≤2% of portfolio; increase toward 3–4% only if recession risk rises (credit spreads widen, ISM &lt; 47, unemployment rate up 0.5–0.7ppt from trough).
+- Collars on core: For a portion of SPY, sell 5–7% OTM calls to fund 5–10% OTM puts; accept capped upside on that sleeve.
+- Factor tilts: Blend quality (high ROIC, low leverage) and low-volatility to dampen drawdowns while retaining equity beta. Consider partial equal-weight exposure to reduce mega-cap concentration risk.
+- Liquidity and T-bills: Keep 10–15% in T-bills/short-duration to buy dislocations; this also lowers portfolio volatility.
+- Position governance: Hard stops on thesis breaks; limit aggregate exposure to high-correlation AI semis to ≤6–8% total at cost.
+
+Monitoring and triggers
+- Macro: Inflation trend, labor softening, credit spreads; rate path vs. earnings multiple.
+- Micro: For AI complex—data center capex guides, supply chain lead times, pricing; for LLY—capacity ramps and safety data; for software—net retention and margin discipline.
+- Breadth/health: Advance-decline, equal-weight vs. cap-weight divergence; earnings revision breadth.
+
+Notes and caveats
+- Scores are relative, forward-looking judgments based on structural positioning and historical quality rather than real-time valuations. Update with latest filings and guidance before implementation. This is not a guarantee of performance; tailor sizing to your risk tolerance and constraints.</p>
+            <div class="confidence-score">Confidence: 60.0%</div>
+        </div>
+
+        <div class="section">
+            <h2>📈 Individual Analyst Reports</h2>
+            <div class="analysis-grid">
+                
+                <div class="analysis-card bullish">
+                    <h3>🚀 Bullish Growth Analysis</h3>
+                    <div>Specialist Node — Bullish Growth Analysis (concise)<br><br>Executive summary<br>- Strong, multi-year upside: underlying technology adoption and widening addressable markets set the stage for high compound growth over the next 3–7 years. Short-term execution noise is immaterial relative to the structural tailwinds.<br><br>Growth thesis (why growth is likely)<br>- Radical efficiency or capability improvements from the technology create clear value capture pathways for customers and partners, enabling rapid revenue expansion once product-market fit is leveraged.<br>- Network and platform effects will accelerate adoption nonlinearly as early wins drive referrals, integrations, and ecosystem development.<br>- Capital-light scaling and recurring-revenue mechanics (SaaS, usage-based, marketplace take-rates) translate user growth into durable cash flow and expanding margins.<br><br>Key growth drivers<br>- Product acceleration: continued feature velocity and developer adoption reduce churn and expand wallet share.<br>- Distribution leverage: partnerships, channel integrations, and embedded use cases lower customer acquisition cost while increasing reach.<br>- TAM expansion: adjacent verticals and international markets provide multiplicative upside beyond initial segmentation.<br>- Data flywheel: richer data improves product outcomes, raising switching costs and opening monetization tiers.<br>- Unit economics: improving CAC payback and high lifetime value support reinvestment for faster top-line growth.<br>- Regulatory and macro tailwinds: favorable policies or infrastructure investments can accelerate adoption and unlock new revenue streams.<br><br>Near-term catalysts (0–24 months)<br>- Major platform/integration announcement that embeds the product into high-frequency workflows.<br>- First large enterprise contracts or marquee pilot-to-production conversions proving scalability.<br>- Launch of higher-margin monetization tiers or premium features that convert active users.<br><br>KPIs to monitor (highest signal-to-noise)<br>- Monthly active users / core usage minutes (engagement leading indicator)<br>- Net new ARR and expansion ARR (revenue quality)<br>- CAC payback period and LTV:CAC ratio (unit economics)<br>- Gross margin and contribution margin trends (scalability)<br>- Churn (logo and revenue) and net retention rate (>120% is ideal for compounding growth)<br>- Time-to-first-value (onboarding velocity)<br><br>Recommended strategic moves<br>- Double down on integrations and developer-facing tools to maximize organic growth and platform lock-in.<br>- Prioritize capital allocation toward go-to-market expansion in the top 3 adjacent verticals with highest conversion lift.<br>- Introduce tiered pricing/usage monetization to capture more value as engagement deepens.<br><br>Risk note (concise, optimistic)<br>- Execution and competition are real near-term hurdles but are surmountable with focused product velocity and partnership-led distribution. Given the structural tailwinds, temporary setbacks are likely to be transitory and create buying opportunities for disciplined investors or partners.<br><br>Bottom line<br>- Compelling long-term growth profile driven by product-led adoption, platform effects, and scalable economics — position to scale aggressively now to capture disproportionate gains as market adoption accelerates.</div>
+                </div>
+                
+
+                
+                <div class="analysis-card value">
+                    <h3>⚠️ Value & Risk Analysis</h3>
+                    <div>Acknowledged. I will act as the Cautious Value Analyst node. I only produce concise, fundamentals-and-risk focused report sections. To proceed, tell me:<br><br>- Target (company name or ticker or asset)<br>- Timeframe / report date (e.g., trailing-12, latest quarter, FY2024)<br>- Desired depth (quick summary / full fundamentals + comps + scenarios)<br>- Any constraints (exclude sources, focus on GAAP vs non-GAAP, etc.)<br><br>Planned report section (concise bullets):<br>1. Key financial health snapshot — revenue trend, EBITDA/margins, free cash flow, leverage (net debt/EBITDA), liquidity (current ratio, cash runway).<br>2. Profitability and quality — margin trends, working capital/cash conversion, one-time items to adjust.<br>3. Competitive position & moat — market share, pricing power, major competitors, switching costs.<br>4. Valuation sanity checks — basic multiples (P/E, EV/EBITDA), relative to 3–5 peers, and any obvious model risks.<br>5. Downside scenarios & triggers — 2–3 realistic stress cases, probability pointers, and monitoring triggers (earnings misses, covenant breaches, major customer loss).<br>6. Top red flags and final concise verdict (buy/hold/skeptical — not a trade recommendation).<br><br>Do you want me to fetch latest filings and market data now? If yes, confirm target and permit me to run a web search.</div>
+                </div>
+                
+
+                
+                <div class="analysis-card quant">
+                    <h3>📊 Quantitative Analysis</h3>
+                    <div>Specify the asset(s) and analysis parameters so I can produce a numeric-only quantitative report.<br><br>Required inputs (provide values or accept defaults):<br>- Ticker(s): (e.g., AAPL). Default: none — I will not fetch data until you provide ticker(s).<br>- Time horizon: start date / end date OR lookback length. Default: 1 year lookback.<br>- Frequency: daily / weekly / intraday (1m/5m). Default: daily.<br>- Data type: adjusted close / close. Default: adjusted close.<br>- Benchmark (for beta/alpha): ticker (e.g., SPY). Default: SPY.<br>- Risk-free rate (annual): numeric. Default: 0.0% (0.0000).<br>- Dividends/Corporate actions: include / exclude. Default: include (adjusted series).<br>- Output format: JSON / CSV / plain table. Default: concise JSON.<br><br>Select metrics/indicators to compute (check or edit; I will compute checked defaults):<br>- Price series and last price (default: yes)<br>- Daily returns, mean, median (yes)<br>- Cumulative return (yes)<br>- Annualized return (yes)<br>- Annualized volatility (std) (yes)<br>- Sharpe ratio (annualized, using provided rf) (yes)<br>- Sortino ratio (annualized) (no)<br>- Max drawdown and drawdown duration (yes)<br>- Value at Risk (VaR) 95% & 99% (historical) (yes)<br>- Conditional VaR (CVaR) 95% & 99% (no)<br>- Beta and alpha vs benchmark (CAPM) (yes)<br>- Annualized turnover / turnover proxy (no)<br>- Skewness, kurtosis (no)<br>- Rolling metrics: 30d/90d vol and returns (no)<br>- Technical indicators: SMA20/SMA50/SMA200, EMA20, RSI14, MACD(12,26,9), ATR14, Bollinger Bands(20,2) (default: SMA20/50/200, RSI14, MACD)<br><br>Data retrieval permission:<br>- I will fetch historical price data from public sources if you permit. Confirm "OK to fetch" or provide your own time series.<br><br>Example quick-accept defaults: "Ticker: AAPL; Lookback: 1y; Frequency: daily; Accept defaults; OK to fetch." — reply with that to start.<br><br>I will then return a concise numeric report (JSON) with the requested metrics and indicators.</div>
+                </div>
+                
+            </div>
+        </div>
+
+        
+        <div class="opportunities">
+            <h3>💡 Identified Opportunities</h3>
+            <ul>
+                
+                <li>AI and cloud capex cycle driving multi-year compute, networking, and software demand</li>
+                
+                <li>Healthcare innovation (metabolic disease) with inelastic demand and long-duration cash flows</li>
+                
+                <li>Quality factor outperformance in late-cycle, lower-growth environments</li>
+                
+                <li>Improving earnings breadth beyond mega-caps if soft-landing persists</li>
+                
+                <li>Option overlays to reduce left-tail outcomes without fully sacrificing upside</li>
+                
+            </ul>
+        </div>
+        
+
+        
+        <div class="risks">
+            <h3>⚠️ Identified Risks</h3>
+            <ul>
+                
+                <li>Index concentration risk in a handful of mega-cap names</li>
+                
+                <li>Multiple compression if rates re-accelerate or inflation proves sticky</li>
+                
+                <li>AI spend digestion or competitive dynamics reducing growth assumptions</li>
+                
+                <li>Regulatory and geopolitical risks (export controls, antitrust, data privacy)</li>
+                
+                <li>Execution risk on M&amp;A integrations and capacity expansions, especially in semis and pharma</li>
+                
+            </ul>
+        </div>
+        
+
+        <div class="section">
+            <h2>📋 Methodology</h2>
+            <p>This report was generated using a multi-agent ensemble approach, combining insights from:</p>
+            <ul>
+                <li><strong>Bullish Growth Analyst:</strong> Focuses on growth potential and innovation opportunities</li>
+                <li><strong>Value & Risk Analyst:</strong> Emphasizes fundamental analysis and downside protection</li>
+                <li><strong>Quantitative Analyst:</strong> Provides data-driven insights and technical indicators</li>
+            </ul>
+            <p>The Chief Investment Officer synthesizes these diverse perspectives into a balanced, actionable recommendation.</p>
+        </div>
+
+        <div class="footer">
+            <p>Generated by Advanced Multi-Agent Investment Committee</p>
+            <p><em>This report is for informational purposes only and should not be considered as investment advice.</em></p>
+        </div>
+    </div>
+</body>
+</html>
